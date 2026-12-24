@@ -1,11 +1,14 @@
 package com.aincrad.launcher.media
 
+import android.app.ActivityOptions
 import android.content.Context
+import android.content.Intent
 import android.graphics.Bitmap
 import android.media.MediaMetadata
 import android.media.session.MediaController
 import android.media.session.MediaSessionManager
 import android.media.session.PlaybackState
+import android.os.Build
 import android.os.Handler
 import android.os.Looper
 import android.os.SystemClock
@@ -66,10 +69,8 @@ class MediaHudController(
 
     init {
         cardView.setOnClickListener {
-            try {
-                activeController?.sessionActivity?.send()
-            } catch (_: Throwable) {
-            }
+            val ctrl = activeController ?: return@setOnClickListener
+            openMediaApp(ctrl)
         }
         btnPlayPause.setOnClickListener {
             val ctrl = activeController ?: return@setOnClickListener
@@ -82,6 +83,33 @@ class MediaHudController(
         }
         btnNext.setOnClickListener {
             activeController?.transportControls?.skipToNext()
+        }
+    }
+
+    private fun openMediaApp(ctrl: MediaController) {
+        val sessionActivity = ctrl.sessionActivity
+        if (sessionActivity != null) {
+            try {
+                if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.UPSIDE_DOWN_CAKE) {
+                    val options = ActivityOptions.makeBasic()
+                        .setPendingIntentBackgroundActivityStartMode(
+                            ActivityOptions.MODE_BACKGROUND_ACTIVITY_START_ALLOWED
+                        )
+                    sessionActivity.send(appContext, 0, null, null, null, null, options.toBundle())
+                } else {
+                    sessionActivity.send()
+                }
+                return
+            } catch (_: Throwable) {
+            }
+        }
+
+        val pkg = ctrl.packageName ?: return
+        val launchIntent = appContext.packageManager.getLaunchIntentForPackage(pkg) ?: return
+        launchIntent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+        try {
+            appContext.startActivity(launchIntent)
+        } catch (_: Throwable) {
         }
     }
 
