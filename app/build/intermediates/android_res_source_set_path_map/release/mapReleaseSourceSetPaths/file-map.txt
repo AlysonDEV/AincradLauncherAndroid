@@ -1,0 +1,9 @@
+com.aincrad.launcher.app-pngs-0 D:\Aincrad\Development\AincradLauncher\app\build\generated\res\pngs\release
+com.aincrad.launcher.app-updated_navigation_xml-1 D:\Aincrad\Development\AincradLauncher\app\build\generated\updated_navigation_xml\release
+com.aincrad.launcher.app-packageReleaseResources-2 D:\Aincrad\Development\AincradLauncher\app\build\intermediates\incremental\release\packageReleaseResources\merged.dir
+com.aincrad.launcher.app-packageReleaseResources-3 D:\Aincrad\Development\AincradLauncher\app\build\intermediates\incremental\release\packageReleaseResources\stripped.dir
+com.aincrad.launcher.app-merged-not-compiled-resources-4 D:\Aincrad\Development\AincradLauncher\app\build\intermediates\merged-not-compiled-resources\release
+com.aincrad.launcher.app-release-5 D:\Aincrad\Development\AincradLauncher\app\build\intermediates\merged_res\release\mergeReleaseResources
+com.aincrad.launcher.app-main-6 D:\Aincrad\Development\AincradLauncher\app\src\main\res
+com.aincrad.launcher.app-release-7 D:\Aincrad\Development\AincradLauncher\app\src\release\res
+gradleHome-0 C:\Users\HOME\.gradle

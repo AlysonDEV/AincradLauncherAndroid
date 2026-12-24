@@ -1,0 +1,16 @@
+-keep class androidx.core.app.CoreComponentFactory { <init>(); }
+-keep class androidx.profileinstaller.ProfileInstallReceiver { <init>(); }
+-keep class androidx.startup.InitializationProvider { <init>(); }
+-keep class com.aincrad.launcher.MainActivity { <init>(); }
+-keep class com.aincrad.launcher.SettingsActivity { <init>(); }
+-keep class com.aincrad.launcher.WhatsNewActivity { <init>(); }
+-keep class com.aincrad.launcher.media.MediaNotificationListenerService { <init>(); }
+-keep class com.aincrad.launcher.service.ScreenLockAccessibilityService { <init>(); }
+-keep class androidx.recyclerview.widget.RecyclerView { <init>(android.content.Context, android.util.AttributeSet); }
+
+-keep class com.aincrad.launcher.ui.SwipeStackFrameLayout { <init>(android.content.Context, android.util.AttributeSet); }
+
+-keep class com.aincrad.launcher.ui.WaveAlphabetView { <init>(android.content.Context, android.util.AttributeSet); }
+
+-keep class com.aincrad.launcher.ui.clock.MultiStyleClockView { <init>(android.content.Context, android.util.AttributeSet); }
+

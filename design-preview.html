@@ -1,0 +1,3785 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="aincrad-slate" data-font="sans" data-icon-style="squircle" data-wallpaper="aincrad-grid">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AincradLauncher v3.02 — UI/UX Interactive Spec (Realme C61)</title>
+  <style>
+    :root {
+      --font-active: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      --font-weight-base: 400;
+      --font-weight-medium: 500;
+      --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+      /* 1. Aincrad Slate (Default) */
+      --surface-primary: #14181F;
+      --surface-elevated: #1E242E;
+      --surface-card: rgba(30, 36, 46, 0.88);
+      --on-surface-primary: #ECEFF4;
+      --on-surface-secondary: #94A0B2;
+      --on-surface-muted: #5C6778;
+      --accent-primary: #5CE1E6;
+      --accent-soft: rgba(92, 225, 230, 0.14);
+      --accent-on: #0D1418;
+      --border-subtle: rgba(236, 239, 244, 0.09);
+      --border-strong: rgba(236, 239, 244, 0.18);
+      --scrim-rgb: 14, 18, 24;
+      --scrim-alpha: 0.55;
+      --popup-overlay: rgba(8, 10, 14, 0.78);
+      --kbd-bg: #11151B;
+      --kbd-key: #1F2530;
+      --kbd-key-active: #2B3342;
+      --danger: #F87171;
+    }
+
+    html[data-theme="niagara-midnight"] {
+      --surface-primary: #0F141E;
+      --surface-elevated: #192130;
+      --surface-card: rgba(25, 33, 48, 0.88);
+      --on-surface-primary: #E3E8F2;
+      --on-surface-secondary: #8F9BB3;
+      --on-surface-muted: #57637A;
+      --accent-primary: #A8C7FA;
+      --accent-soft: rgba(168, 199, 250, 0.15);
+      --accent-on: #0C1422;
+      --border-subtle: rgba(227, 232, 242, 0.09);
+      --border-strong: rgba(227, 232, 242, 0.18);
+      --scrim-rgb: 10, 14, 22;
+    }
+
+    html[data-theme="obsidian-mono"] {
+      --surface-primary: #0D0F12;
+      --surface-elevated: #161A20;
+      --surface-card: rgba(22, 26, 32, 0.90);
+      --on-surface-primary: #ECEFF4;
+      --on-surface-secondary: #8E97A4;
+      --on-surface-muted: #555D69;
+      --accent-primary: #D8DEE9;
+      --accent-soft: rgba(216, 222, 233, 0.14);
+      --accent-on: #0D0F12;
+      --border-subtle: rgba(236, 239, 244, 0.10);
+      --border-strong: rgba(236, 239, 244, 0.20);
+      --scrim-rgb: 8, 10, 12;
+    }
+
+    html[data-theme="sakura-dusk"] {
+      --surface-primary: #1A1419;
+      --surface-elevated: #261D24;
+      --surface-card: rgba(38, 29, 36, 0.88);
+      --on-surface-primary: #F5EAEF;
+      --on-surface-secondary: #B49CA8;
+      --on-surface-muted: #76606C;
+      --accent-primary: #F4B8C4;
+      --accent-soft: rgba(244, 184, 196, 0.16);
+      --accent-on: #241219;
+      --border-subtle: rgba(245, 234, 239, 0.09);
+      --border-strong: rgba(245, 234, 239, 0.18);
+      --scrim-rgb: 20, 14, 19;
+    }
+
+    html[data-theme="claro-ips"] {
+      --surface-primary: #F2F4F8;
+      --surface-elevated: #FFFFFF;
+      --surface-card: rgba(255, 255, 255, 0.92);
+      --on-surface-primary: #14181F;
+      --on-surface-secondary: #525E70;
+      --on-surface-muted: #8B96A7;
+      --accent-primary: #008B99;
+      --accent-soft: rgba(0, 139, 153, 0.12);
+      --accent-on: #FFFFFF;
+      --border-subtle: rgba(20, 24, 31, 0.09);
+      --border-strong: rgba(20, 24, 31, 0.18);
+      --scrim-rgb: 242, 244, 248;
+      --popup-overlay: rgba(20, 24, 31, 0.44);
+      --kbd-bg: #E5E9F0;
+      --kbd-key: #FFFFFF;
+      --kbd-key-active: #D8DEE9;
+      --danger: #DC2626;
+    }
+
+    html[data-theme="material-you"] {
+      --surface-primary: #181C16;
+      --surface-elevated: #22281F;
+      --surface-card: rgba(34, 40, 31, 0.88);
+      --on-surface-primary: #E8EFE3;
+      --on-surface-secondary: #A5B39C;
+      --on-surface-muted: #6C7864;
+      --accent-primary: #9FD679;
+      --accent-soft: rgba(159, 214, 121, 0.16);
+      --accent-on: #131B0E;
+      --border-subtle: rgba(232, 239, 227, 0.09);
+      --border-strong: rgba(232, 239, 227, 0.18);
+      --scrim-rgb: 18, 22, 16;
+    }
+
+    html[data-font="sans"] {
+      --font-active: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      --font-weight-base: 400;
+      --font-weight-medium: 500;
+    }
+
+    html[data-font="sans-light"] {
+      --font-active: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      --font-weight-base: 300;
+      --font-weight-medium: 300;
+    }
+
+    html[data-font="mono"] {
+      --font-active: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      --font-weight-base: 400;
+      --font-weight-medium: 500;
+    }
+
+    html[data-font="serif"] {
+      --font-active: Georgia, "Times New Roman", Cambria, serif;
+      --font-weight-base: 400;
+      --font-weight-medium: 500;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background: #0B0D12;
+      color: #ECEFF4;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      line-height: 1.38;
+    }
+
+    /* ==================== TOOLBAR ==================== */
+    .toolbar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(15, 18, 24, 0.94);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.09);
+      padding: 10px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px 14px;
+      backdrop-filter: blur(10px);
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .brand-mark {
+      width: 28px;
+      height: 28px;
+      border-radius: 7px;
+      border: 1.5px solid var(--accent-primary);
+      display: grid;
+      place-items: center;
+      color: var(--accent-primary);
+      font-weight: 700;
+      font-size: 13px;
+    }
+
+    .brand-title {
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    .brand-sub {
+      font-size: 11px;
+      color: #8E9BAE;
+      font-family: var(--font-mono);
+    }
+
+    .toolbar-groups {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px 12px;
+    }
+
+    .ctrl-group {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .ctrl-label {
+      font-family: var(--font-mono);
+      font-size: 10px;
+      color: #8E9BAE;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .segmented {
+      display: inline-flex;
+      flex-wrap: wrap;
+      background: #171C24;
+      border: 1px solid rgba(255, 255, 255, 0.09);
+      border-radius: 9px;
+      padding: 2px;
+      gap: 2px;
+    }
+
+    .seg-btn {
+      background: transparent;
+      border: none;
+      color: #9AA5B4;
+      font-size: 11px;
+      font-weight: 500;
+      padding: 5px 8px;
+      border-radius: 7px;
+      cursor: pointer;
+      transition: background 140ms ease, color 140ms ease;
+    }
+
+    .seg-btn:hover {
+      color: #ECEFF4;
+    }
+
+    .seg-btn.active {
+      background: var(--accent-primary);
+      color: var(--accent-on);
+      font-weight: 600;
+    }
+
+    .toolbar-select {
+      background: #171C24;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      color: #ECEFF4;
+      font-size: 11px;
+      font-weight: 500;
+      padding: 5px 10px;
+      border-radius: 8px;
+      outline: none;
+      cursor: pointer;
+    }
+
+    /* ==================== STAGE & PHONE FRAME ==================== */
+    .stage {
+      flex: 1;
+      padding: 24px 18px 44px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(368px, 1fr));
+      justify-items: center;
+      gap: 30px 22px;
+      max-width: 1920px;
+      width: 100%;
+      margin: 0 auto;
+    }
+
+    .screen-slot {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .screen-caption {
+      width: 360px;
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 0 4px;
+    }
+
+    .screen-caption h2 {
+      font-size: 13px;
+      font-weight: 600;
+      color: #E5E9F0;
+    }
+
+    .screen-caption span {
+      font-size: 11px;
+      color: #8E9BAE;
+      font-family: var(--font-mono);
+    }
+
+    .phone-bezel {
+      padding: 8px;
+      border-radius: 34px;
+      background: #07090C;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      box-shadow: 0 24px 56px rgba(0, 0, 0, 0.55);
+    }
+
+    .phone-screen {
+      position: relative;
+      width: 360px;
+      height: 800px;
+      border-radius: 26px;
+      overflow: hidden;
+      background-color: var(--surface-primary);
+      color: var(--on-surface-primary);
+      font-family: var(--font-active);
+      font-weight: var(--font-weight-base);
+      display: flex;
+      flex-direction: column;
+      user-select: none;
+      transition: background-color 180ms ease, color 180ms ease;
+    }
+
+    /* 5 Wallpapers Aincrad reais */
+    .wallpaper {
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+      pointer-events: none;
+      background-color: var(--surface-primary);
+    }
+
+    html[data-wallpaper="aincrad-grid"] .wallpaper {
+      background-image:
+        radial-gradient(280px 320px at 82% 20%, rgba(92, 225, 230, 0.15), transparent 70%),
+        radial-gradient(280px 360px at 18% 76%, rgba(74, 124, 255, 0.10), transparent 72%),
+        linear-gradient(to right, rgba(236, 239, 244, 0.035) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(236, 239, 244, 0.035) 1px, transparent 1px);
+      background-size: 100% 100%, 100% 100%, 24px 24px, 24px 24px;
+    }
+
+    html[data-wallpaper="floor-75-dusk"] .wallpaper {
+      background-image:
+        radial-gradient(300px 320px at 78% 22%, rgba(244, 184, 196, 0.22), transparent 70%),
+        radial-gradient(320px 380px at 20% 78%, rgba(114, 92, 184, 0.24), transparent 74%),
+        linear-gradient(160deg, rgba(26, 20, 38, 0.55) 0%, rgba(18, 22, 34, 0.72) 100%);
+    }
+
+    html[data-wallpaper="glacier-cyan"] .wallpaper {
+      background-image:
+        radial-gradient(320px 340px at 70% 18%, rgba(92, 225, 230, 0.28), transparent 68%),
+        radial-gradient(300px 360px at 15% 84%, rgba(18, 92, 114, 0.34), transparent 72%),
+        linear-gradient(170deg, rgba(12, 32, 42, 0.45) 0%, rgba(10, 18, 26, 0.8) 100%);
+    }
+
+    html[data-wallpaper="obsidian-mono"] .wallpaper {
+      background-image:
+        radial-gradient(260px 300px at 50% 24%, rgba(236, 239, 244, 0.08), transparent 70%),
+        linear-gradient(180deg, rgba(12, 14, 18, 0.4) 0%, rgba(8, 10, 13, 0.85) 100%);
+    }
+
+    .dunes-svg-layer {
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+      pointer-events: none;
+      display: none;
+    }
+
+    html[data-wallpaper="monochrome-dunes"] .dunes-svg-layer {
+      display: block;
+    }
+
+    .wallpaper::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: 2;
+      background: rgba(var(--scrim-rgb), var(--scrim-alpha));
+      transition: background 140ms ease;
+    }
+
+    /* Status Bar & Gesture Bar */
+    .status-bar {
+      position: relative;
+      z-index: 20;
+      height: 30px;
+      padding: 0 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 11px;
+      font-weight: 600;
+      font-variant-numeric: tabular-nums;
+      flex-shrink: 0;
+    }
+
+    .punch-hole {
+      position: absolute;
+      left: 50%;
+      top: 8px;
+      transform: translateX(-50%);
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background: #040507;
+      border: 1px solid rgba(255, 255, 255, 0.09);
+    }
+
+    .status-icons {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .gesture-bar-wrap {
+      position: relative;
+      z-index: 25;
+      height: 16px;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+
+    .gesture-bar {
+      width: 108px;
+      height: 4px;
+      border-radius: 99px;
+      background: var(--on-surface-primary);
+      opacity: 0.32;
+    }
+
+    .screen-body {
+      position: relative;
+      z-index: 10;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      min-height: 0;
+    }
+
+    /* ==================== APP ICONS (4 ESTILOS REAIS) ==================== */
+    .app-icon-box {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      background: var(--surface-elevated);
+      border: 1px solid var(--border-subtle);
+      display: grid;
+      place-items: center;
+      color: var(--on-surface-primary);
+      flex-shrink: 0;
+      position: relative;
+      transition: border-radius 140ms ease, background 140ms ease, border-color 140ms ease;
+    }
+
+    .app-icon-box .icon-svg {
+      display: grid;
+      place-items: center;
+    }
+
+    .app-icon-box .icon-dot {
+      display: none;
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background: var(--dot-color, var(--accent-primary));
+    }
+
+    html[data-icon-style="squircle"] .app-icon-box {
+      border-radius: 10px;
+    }
+    html[data-icon-style="squircle"] .app-icon-box.has-brand {
+      background: var(--brand-bg, var(--surface-elevated));
+      color: #FFFFFF;
+      border-color: rgba(255, 255, 255, 0.14);
+    }
+
+    html[data-icon-style="circle"] .app-icon-box {
+      border-radius: 50%;
+    }
+    html[data-icon-style="circle"] .app-icon-box.has-brand {
+      background: var(--brand-bg, var(--surface-elevated));
+      color: #FFFFFF;
+      border-color: rgba(255, 255, 255, 0.14);
+    }
+
+    html[data-icon-style="mono-hud"] .app-icon-box {
+      border-radius: 10px;
+      background: var(--accent-soft);
+      color: var(--accent-primary);
+      border-color: var(--border-subtle);
+    }
+
+    html[data-icon-style="minimal-dots"] .app-icon-box {
+      width: 24px;
+      background: transparent;
+      border-color: transparent;
+    }
+    html[data-icon-style="minimal-dots"] .app-icon-box .icon-svg {
+      display: none;
+    }
+    html[data-icon-style="minimal-dots"] .app-icon-box .icon-dot {
+      display: block;
+    }
+    html[data-icon-style="minimal-dots"] .app-icon-box.has-notif .icon-dot {
+      box-shadow: 0 0 0 3px var(--accent-soft), 0 0 0 4.5px var(--accent-primary);
+    }
+
+    /* ==================== TELA 1: HOME LIMPA ==================== */
+    .home-v3 {
+      position: relative;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      padding: 0 32px 22px 22px;
+      min-height: 0;
+    }
+
+    .left-edge-zone {
+      position: absolute;
+      left: 0;
+      top: 144px;
+      bottom: 22px;
+      width: 14px;
+      z-index: 18;
+      cursor: pointer;
+    }
+
+    .left-edge-zone::after {
+      content: "";
+      position: absolute;
+      left: 3px;
+      top: 38%;
+      bottom: 38%;
+      width: 2px;
+      border-radius: 99px;
+      background: var(--accent-primary);
+      opacity: 0.28;
+      transition: opacity 140ms ease;
+    }
+
+    .left-edge-zone:hover::after {
+      opacity: 0.85;
+    }
+
+    .home-top-spacer {
+      height: 144px;
+      flex-shrink: 0;
+    }
+
+    .clock-slot {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      min-height: 44px;
+    }
+
+    .clock-mode {
+      display: none;
+      align-items: center;
+    }
+
+    .clock-mode.active {
+      display: flex;
+    }
+
+    .cm-hud {
+      gap: 9px;
+    }
+
+    .cm-hud-num {
+      font-size: 44px;
+      font-weight: var(--font-weight-base);
+      line-height: 1;
+      letter-spacing: -0.025em;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .hud-square {
+      width: 6px;
+      height: 6px;
+      background: var(--accent-primary);
+      border-radius: 1.5px;
+    }
+
+    .cm-tall {
+      font-size: 46px;
+      font-weight: 600;
+      line-height: 0.92;
+      letter-spacing: -2px;
+      transform: scaleY(1.22);
+      transform-origin: left bottom;
+      font-variant-numeric: tabular-nums;
+      margin-bottom: 4px;
+    }
+
+    .cm-editorial {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 4px;
+    }
+
+    .cm-editorial-day {
+      font-size: 36px;
+      font-weight: 300;
+      letter-spacing: 8px;
+      line-height: 1;
+    }
+
+    .cm-editorial-bar {
+      width: 110px;
+      height: 1.5px;
+      background: var(--accent-primary);
+    }
+
+    .cm-stacked {
+      font-size: 36px;
+      font-weight: 300;
+      line-height: 0.9;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .cm-compact {
+      font-size: 24px;
+      font-weight: 500;
+      line-height: 1.05;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .cm-dotmatrix {
+      gap: 4px;
+      align-items: center;
+    }
+
+    .dm-digit {
+      display: grid;
+      grid-template-columns: repeat(3, 5px);
+      gap: 2px;
+    }
+
+    .dm-dot {
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: rgba(236, 239, 244, 0.14);
+    }
+
+    .dm-dot.on {
+      background: var(--on-surface-primary);
+    }
+
+    .cm-hollow {
+      font-size: 44px;
+      font-weight: 700;
+      line-height: 1;
+      color: transparent;
+      -webkit-text-stroke: 1.6px var(--on-surface-primary);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .cm-word {
+      font-size: 20px;
+      font-weight: 400;
+      line-height: 1.15;
+    }
+
+    .cm-word strong {
+      color: var(--accent-primary);
+      font-weight: 600;
+    }
+
+    .cm-flap {
+      gap: 6px;
+    }
+
+    .flap-card {
+      background: var(--surface-elevated);
+      border: 1px solid var(--border-strong);
+      border-radius: 8px;
+      padding: 5px 10px;
+      font-size: 28px;
+      font-weight: 600;
+      font-variant-numeric: tabular-nums;
+      position: relative;
+    }
+
+    .flap-card::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: 50%;
+      height: 1px;
+      background: rgba(0, 0, 0, 0.45);
+    }
+
+    .cm-binary {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 5px;
+    }
+
+    .bin-row {
+      display: flex;
+      gap: 6px;
+    }
+
+    .bin-bit {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: var(--border-strong);
+    }
+
+    .bin-bit.on {
+      background: var(--accent-primary);
+    }
+
+    .hud-subtitle {
+      margin-top: 6px;
+      font-size: 13px;
+      font-weight: var(--font-weight-medium);
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: var(--on-surface-secondary);
+    }
+
+    /* Widget Stack */
+    .widget-stack-wrap {
+      margin-top: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+
+    .widget-stack-card {
+      height: 58px;
+      background: var(--surface-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 13px;
+      padding: 0 11px;
+      display: flex;
+      align-items: center;
+      position: relative;
+      overflow: hidden;
+      cursor: grab;
+    }
+
+    .stack-slide {
+      display: none;
+      align-items: center;
+      justify-content: space-between;
+      width: 100%;
+      gap: 10px;
+    }
+
+    .stack-slide.active {
+      display: flex;
+    }
+
+    .media-cover {
+      width: 40px;
+      height: 40px;
+      border-radius: 8px;
+      background: linear-gradient(135deg, var(--accent-soft), rgba(74, 124, 255, 0.25));
+      border: 1px solid var(--border-subtle);
+      display: grid;
+      place-items: center;
+      color: var(--accent-primary);
+      flex-shrink: 0;
+    }
+
+    .media-text {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .media-title {
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--on-surface-primary);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .media-artist {
+      font-size: 11px;
+      color: var(--on-surface-secondary);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .media-ctrl-btn {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      border: none;
+      background: var(--accent-soft);
+      color: var(--accent-primary);
+      display: grid;
+      place-items: center;
+      cursor: pointer;
+    }
+
+    .media-progress-bar {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 2px;
+      background: var(--border-subtle);
+    }
+
+    .media-progress-fill {
+      width: 64%;
+      height: 100%;
+      background: var(--accent-primary);
+    }
+
+    .stack-dots {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+    }
+
+    .stack-dot {
+      width: 5px;
+      height: 5px;
+      border-radius: 99px;
+      background: var(--on-surface-muted);
+      border: none;
+      padding: 0;
+      cursor: pointer;
+      transition: width 140ms ease, background 140ms ease;
+    }
+
+    .stack-dot.active {
+      width: 14px;
+      background: var(--accent-primary);
+    }
+
+    .fav-header {
+      margin-top: 14px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+
+    .fav-header-label {
+      font-family: var(--font-mono);
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      color: var(--on-surface-secondary);
+    }
+
+    .fav-header-line {
+      flex: 1;
+      height: 1px;
+      background: var(--border-subtle);
+    }
+
+    .fav-list {
+      flex: 1;
+      margin-top: 6px;
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      overflow: hidden;
+    }
+
+    .fav-row {
+      height: 46px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 0 6px;
+      border-radius: 11px;
+      cursor: pointer;
+      transition: background 120ms ease;
+    }
+
+    .fav-row:hover {
+      background: var(--accent-soft);
+    }
+
+    .fav-row-text {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .fav-row-name {
+      font-size: 14px;
+      font-weight: var(--font-weight-medium);
+      color: var(--on-surface-primary);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .fav-row-notif {
+      font-size: 11px;
+      color: var(--on-surface-secondary);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .fav-dot-right {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--accent-primary);
+      opacity: 0.85;
+      flex-shrink: 0;
+    }
+
+    .folder-pill-tag {
+      font-family: var(--font-mono);
+      font-size: 9px;
+      font-weight: 700;
+      color: var(--accent-primary);
+      background: var(--accent-soft);
+      padding: 2px 6px;
+      border-radius: 6px;
+      flex-shrink: 0;
+    }
+
+    .alpha-rail-static {
+      position: absolute;
+      right: 6px;
+      top: 152px;
+      bottom: 22px;
+      width: 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      font-family: var(--font-mono);
+      font-size: 8.5px;
+      font-weight: 600;
+      color: var(--on-surface-muted);
+      pointer-events: none;
+    }
+
+    .home-folder-backdrop {
+      position: absolute;
+      inset: 0;
+      z-index: 40;
+      background: var(--popup-overlay);
+      display: none;
+      flex-direction: column;
+      justify-content: flex-end;
+      padding: 16px 16px 48px;
+    }
+
+    .home-folder-backdrop.open {
+      display: flex;
+    }
+
+    .home-folder-card {
+      background: var(--surface-elevated);
+      border: 1px solid var(--accent-primary);
+      border-radius: 18px;
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .folder-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    /* ==================== TELA 2: WAVE & LISTA EM TELA INTEIRA (OFFSET 20% + REVEAL 240ms) ==================== */
+    .wave-fullscreen {
+      position: relative;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      padding: 8px 34px 12px 20px;
+      min-height: 0;
+    }
+
+    .wave-top-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border-subtle);
+      flex-shrink: 0;
+    }
+
+    .wave-mode-label {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      color: var(--accent-primary);
+    }
+
+    .wave-fav-btn {
+      border: 1px solid var(--border-strong);
+      background: var(--surface-card);
+      color: var(--on-surface-primary);
+      font-family: var(--font-mono);
+      font-size: 10px;
+      font-weight: 600;
+      padding: 4px 9px;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    .wave-apps-scroll {
+      flex: 1;
+      overflow-y: auto;
+      padding-top: 4px;
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      scrollbar-width: none;
+      transition: padding-top 240ms cubic-bezier(0.2, 0.8, 0.2, 1);
+    }
+
+    .wave-apps-scroll.wave-scrubbing {
+      padding-top: 142px;
+    }
+
+    .wave-reveal-above {
+      animation: waveRevealAbove 260ms cubic-bezier(0.2, 0.8, 0.2, 1) both;
+    }
+
+    .wave-reveal-below {
+      animation: waveRevealBelow 260ms cubic-bezier(0.2, 0.8, 0.2, 1) both;
+    }
+
+    @keyframes waveRevealAbove {
+      from {
+        opacity: 0;
+        transform: translateY(-16px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes waveRevealBelow {
+      from {
+        opacity: 0;
+        transform: translateY(16px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .wave-apps-scroll::-webkit-scrollbar {
+      display: none;
+    }
+
+    .letter-section-header {
+      padding: 12px 4px 4px;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--accent-primary);
+      letter-spacing: 0.05em;
+    }
+
+    .letter-section-header:first-child {
+      padding-top: 4px;
+    }
+
+    .wave-app-item {
+      height: 44px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 0 6px;
+      border-radius: 10px;
+      flex-shrink: 0;
+    }
+
+    .wave-app-item.highlight {
+      background: var(--accent-soft);
+    }
+
+    .wave-interactive-rail {
+      position: absolute;
+      right: 4px;
+      top: 46px;
+      bottom: 22px;
+      width: 26px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      z-index: 30;
+      cursor: ns-resize;
+      touch-action: none;
+    }
+
+    .wave-char {
+      font-family: var(--font-mono);
+      font-size: 8.5px;
+      font-weight: 600;
+      color: var(--on-surface-muted);
+      transition: transform 90ms ease, color 90ms ease;
+      pointer-events: none;
+      line-height: 1;
+    }
+
+    .wave-char.active {
+      color: var(--accent-primary);
+      font-weight: 700;
+    }
+
+    /* ==================== TELA 3: POP-UP & MODAL ACESSIBILIDADE ==================== */
+    .popup-stage {
+      position: relative;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      padding: 16px 16px 48px;
+      background: var(--popup-overlay);
+    }
+
+    .popup-top-trigger {
+      position: absolute;
+      top: 14px;
+      right: 14px;
+      border: 1px solid var(--border-strong);
+      background: var(--surface-elevated);
+      color: var(--accent-primary);
+      font-family: var(--font-mono);
+      font-size: 10px;
+      font-weight: 600;
+      padding: 6px 10px;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    .popup-sheet {
+      background: var(--surface-elevated);
+      border: 1px solid var(--border-strong);
+      border-radius: 18px;
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      box-shadow: 0 20px 44px rgba(0, 0, 0, 0.45);
+    }
+
+    .popup-app-head {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .popup-app-icon-32 {
+      width: 32px;
+      height: 32px;
+    }
+
+    .popup-app-title {
+      font-size: 15px;
+      font-weight: 600;
+    }
+
+    .popup-app-pkg {
+      font-family: var(--font-mono);
+      font-size: 10px;
+      color: var(--on-surface-secondary);
+    }
+
+    .popup-action-row {
+      padding: 9px 8px;
+      border-radius: 10px;
+      font-size: 13px;
+      font-weight: var(--font-weight-medium);
+      color: var(--on-surface-primary);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      cursor: pointer;
+    }
+
+    .popup-action-row:hover {
+      background: var(--accent-soft);
+    }
+
+    .popup-action-row.shortcut {
+      color: var(--on-surface-secondary);
+      font-size: 12.5px;
+      padding-left: 14px;
+    }
+
+    .popup-action-row.danger {
+      color: var(--danger);
+    }
+
+    .popup-divider {
+      height: 1px;
+      background: var(--border-subtle);
+      margin: 2px 0;
+    }
+
+    .a11y-modal-backdrop {
+      position: absolute;
+      inset: 0;
+      z-index: 45;
+      background: rgba(6, 8, 12, 0.72);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .a11y-modal-backdrop.open {
+      display: flex;
+    }
+
+    .a11y-modal {
+      width: 100%;
+      background: var(--surface-elevated);
+      border: 1px solid var(--border-strong);
+      border-radius: 20px;
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .a11y-badge {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: var(--accent-soft);
+      color: var(--accent-primary);
+      display: grid;
+      place-items: center;
+    }
+
+    .a11y-title {
+      font-size: 16px;
+      font-weight: 600;
+    }
+
+    .a11y-desc {
+      font-size: 12.5px;
+      color: var(--on-surface-secondary);
+      line-height: 1.45;
+    }
+
+    .a11y-actions {
+      display: flex;
+      justify-content: flex-end;
+      gap: 8px;
+      margin-top: 4px;
+    }
+
+    .btn-ghost {
+      border: none;
+      background: transparent;
+      color: var(--on-surface-secondary);
+      font-size: 12.5px;
+      font-weight: 500;
+      padding: 8px 12px;
+      border-radius: 9px;
+      cursor: pointer;
+    }
+
+    .btn-primary {
+      border: none;
+      background: var(--accent-primary);
+      color: var(--accent-on);
+      font-size: 12.5px;
+      font-weight: 600;
+      padding: 8px 16px;
+      border-radius: 9px;
+      cursor: pointer;
+    }
+
+    /* ==================== TELA 4: PESQUISA ESTILO NIAGARA ==================== */
+    .niagara-search-screen {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      min-height: 0;
+    }
+
+    .niagara-search-top {
+      padding: 12px 14px 8px;
+      flex-shrink: 0;
+    }
+
+    .niagara-search-pill {
+      height: 46px;
+      background: var(--surface-elevated);
+      border: 1px solid var(--border-strong);
+      border-radius: 999px;
+      padding: 0 14px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.22);
+    }
+
+    .niagara-search-pill input {
+      flex: 1;
+      min-width: 0;
+      border: none;
+      background: transparent;
+      outline: none;
+      color: var(--on-surface-primary);
+      font-family: var(--font-active);
+      font-weight: var(--font-weight-base);
+      font-size: 14px;
+    }
+
+    .niagara-search-pill input::placeholder {
+      color: var(--on-surface-muted);
+    }
+
+    .pill-clear-btn {
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      border: none;
+      background: var(--surface-primary);
+      color: var(--on-surface-secondary);
+      font-size: 12px;
+      display: none;
+      place-items: center;
+      cursor: pointer;
+    }
+
+    .pill-clear-btn.visible {
+      display: grid;
+    }
+
+    .pill-menu-btn {
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      border: none;
+      background: transparent;
+      color: var(--on-surface-secondary);
+      display: grid;
+      place-items: center;
+      cursor: pointer;
+    }
+
+    .niagara-results-topdown {
+      flex: 1;
+      overflow-y: auto;
+      padding: 6px 16px 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      scrollbar-width: none;
+    }
+
+    .niagara-results-topdown::-webkit-scrollbar {
+      display: none;
+    }
+
+    .search-section-title {
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--on-surface-secondary);
+      padding: 4px 4px 6px;
+    }
+
+    .search-result-row {
+      height: 46px;
+      padding: 0 8px;
+      border-radius: 11px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      cursor: pointer;
+    }
+
+    .search-result-row:hover {
+      background: var(--accent-soft);
+    }
+
+    .calc-card {
+      margin: 2px 0 6px;
+      background: var(--accent-soft);
+      border: 1px solid var(--accent-primary);
+      border-radius: 13px;
+      padding: 10px 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .calc-expr {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--on-surface-secondary);
+    }
+
+    .calc-res {
+      font-family: var(--font-mono);
+      font-size: 19px;
+      font-weight: 700;
+      color: var(--accent-primary);
+    }
+
+    .web-search-row {
+      margin-top: 4px;
+      height: 44px;
+      padding: 0 10px;
+      border-radius: 11px;
+      border: 1px dashed var(--border-strong);
+      background: var(--surface-card);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 13px;
+      color: var(--on-surface-primary);
+      cursor: pointer;
+    }
+
+    .virtual-kbd {
+      background: var(--kbd-bg);
+      border-top: 1px solid var(--border-subtle);
+      padding: 7px 6px;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      flex-shrink: 0;
+    }
+
+    .kbd-row {
+      display: flex;
+      justify-content: center;
+      gap: 4px;
+    }
+
+    .kbd-key {
+      flex: 1;
+      max-width: 32px;
+      height: 33px;
+      border-radius: 7px;
+      border: none;
+      background: var(--kbd-key);
+      color: var(--on-surface-primary);
+      font-size: 13px;
+      font-weight: 500;
+      display: grid;
+      place-items: center;
+      cursor: pointer;
+    }
+
+    .kbd-key.wide {
+      max-width: 52px;
+      flex: 1.45;
+      font-size: 11px;
+      color: var(--on-surface-secondary);
+    }
+
+    .kbd-key.space {
+      max-width: 140px;
+      flex: 4;
+      font-size: 10.5px;
+      color: var(--on-surface-muted);
+    }
+
+    .kbd-key.accent {
+      background: var(--accent-primary);
+      color: var(--accent-on);
+      font-weight: 700;
+    }
+
+    /* ==================== TELA 5: CONFIGURAÇÕES v3.01 ==================== */
+    .settings-v3 {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      min-height: 0;
+    }
+
+    .settings-topbar {
+      padding: 10px 14px;
+      border-bottom: 1px solid var(--border-subtle);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+
+    .settings-top-left {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+    }
+
+    .settings-back {
+      width: 30px;
+      height: 30px;
+      border-radius: 9px;
+      border: 1px solid var(--border-subtle);
+      background: var(--surface-card);
+      color: var(--on-surface-primary);
+      display: grid;
+      place-items: center;
+      cursor: pointer;
+    }
+
+    .settings-top-title {
+      font-size: 15px;
+      font-weight: 600;
+    }
+
+    .settings-whatsnew-tag {
+      font-family: var(--font-mono);
+      font-size: 9px;
+      font-weight: 700;
+      color: var(--accent-primary);
+      background: var(--accent-soft);
+      border: 1px solid var(--accent-primary);
+      padding: 4px 7px;
+      border-radius: 7px;
+      cursor: pointer;
+    }
+
+    .settings-scroll {
+      flex: 1;
+      overflow-y: auto;
+      padding: 10px 12px 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      scrollbar-width: thin;
+      scrollbar-color: var(--border-strong) transparent;
+    }
+
+    .settings-card {
+      background: var(--surface-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 13px;
+      padding: 11px 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+
+    .settings-card.role-active {
+      border-color: var(--accent-primary);
+    }
+
+    .card-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .card-title {
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    .card-sub {
+      font-size: 11px;
+      color: var(--on-surface-secondary);
+    }
+
+    .status-pill {
+      font-family: var(--font-mono);
+      font-size: 9.5px;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 99px;
+      background: rgba(246, 173, 85, 0.16);
+      color: #F6AD55;
+      border: 1px solid rgba(246, 173, 85, 0.35);
+    }
+
+    .settings-card.role-active .status-pill {
+      background: var(--accent-soft);
+      color: var(--accent-primary);
+      border-color: var(--accent-primary);
+    }
+
+    .full-btn {
+      height: 32px;
+      border-radius: 9px;
+      border: none;
+      background: var(--accent-primary);
+      color: var(--accent-on);
+      font-size: 11.5px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .settings-card.role-active .full-btn {
+      background: var(--surface-elevated);
+      color: var(--on-surface-primary);
+      border: 1px solid var(--border-strong);
+    }
+
+    .one-tap-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 7px;
+    }
+
+    .one-tap-card {
+      background: var(--surface-elevated);
+      border: 1.5px solid var(--border-subtle);
+      border-radius: 10px;
+      padding: 6px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      cursor: pointer;
+      text-align: left;
+    }
+
+    .one-tap-card.active {
+      border-color: var(--accent-primary);
+    }
+
+    .one-tap-thumb {
+      width: 26px;
+      height: 34px;
+      border-radius: 6px;
+      flex-shrink: 0;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .one-tap-name {
+      font-size: 10.5px;
+      font-weight: 600;
+      color: var(--on-surface-primary);
+      line-height: 1.2;
+    }
+
+    .wp-presets-5 {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 5px;
+    }
+
+    .wp-preset-btn {
+      height: 32px;
+      border-radius: 8px;
+      border: 1.5px solid var(--border-subtle);
+      cursor: pointer;
+    }
+
+    .wp-preset-btn.active {
+      border-color: var(--accent-primary);
+      box-shadow: 0 0 0 1px var(--accent-primary);
+    }
+
+    .wp-btn-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 6px;
+    }
+
+    .outline-btn {
+      height: 30px;
+      border-radius: 8px;
+      border: 1px solid var(--border-strong);
+      background: var(--surface-elevated);
+      color: var(--on-surface-primary);
+      font-size: 11px;
+      font-weight: 500;
+      cursor: pointer;
+    }
+
+    .slider-head {
+      display: flex;
+      justify-content: space-between;
+      font-size: 11.5px;
+    }
+
+    .slider-val {
+      font-family: var(--font-mono);
+      color: var(--accent-primary);
+      font-weight: 600;
+    }
+
+    .hud-slider {
+      width: 100%;
+      accent-color: var(--accent-primary);
+      cursor: pointer;
+    }
+
+    .s-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding-top: 7px;
+      border-top: 1px solid var(--border-subtle);
+    }
+
+    .s-row:first-child {
+      padding-top: 0;
+      border-top: none;
+    }
+
+    .s-left-preview {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      min-width: 0;
+    }
+
+    .mini-swatch {
+      width: 24px;
+      height: 24px;
+      border-radius: 7px;
+      border: 1.5px solid var(--accent-primary);
+      background: var(--surface-primary);
+      flex-shrink: 0;
+      display: grid;
+      place-items: center;
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--accent-primary);
+    }
+
+    .chip-btn {
+      font-family: var(--font-mono);
+      font-size: 10px;
+      font-weight: 600;
+      color: var(--accent-primary);
+      background: var(--accent-soft);
+      border: 1px solid var(--border-subtle);
+      padding: 4px 8px;
+      border-radius: 7px;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+
+    .hud-switch {
+      position: relative;
+      width: 36px;
+      height: 20px;
+      border-radius: 99px;
+      border: 1px solid var(--border-strong);
+      background: var(--surface-primary);
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+
+    .hud-switch::after {
+      content: "";
+      position: absolute;
+      top: 2px;
+      left: 2px;
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      background: var(--on-surface-secondary);
+      transition: transform 140ms ease, background 140ms ease;
+    }
+
+    .hud-switch[aria-checked="true"] {
+      background: var(--accent-soft);
+      border-color: var(--accent-primary);
+    }
+
+    .hud-switch[aria-checked="true"]::after {
+      transform: translateX(16px);
+      background: var(--accent-primary);
+    }
+
+    .hidden-app-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 11.5px;
+      padding: 4px 0;
+    }
+
+    .restore-btn {
+      border: 1px solid var(--border-strong);
+      background: var(--surface-elevated);
+      color: var(--accent-primary);
+      font-family: var(--font-mono);
+      font-size: 9.5px;
+      font-weight: 700;
+      padding: 3px 7px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    .whatsnew-overlay {
+      position: absolute;
+      inset: 0;
+      z-index: 50;
+      background: var(--surface-primary);
+      display: none;
+      flex-direction: column;
+      padding: 16px 14px 14px;
+      gap: 10px;
+    }
+
+    .whatsnew-overlay.open {
+      display: flex;
+    }
+
+    .wn-card {
+      background: var(--surface-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 12px;
+      padding: 10px 12px;
+      opacity: 0;
+      transform: translateY(14px);
+      transition: opacity 260ms ease, transform 260ms ease;
+    }
+
+    .whatsnew-overlay.open .wn-card.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .wn-card-title {
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--accent-primary);
+    }
+
+    .wn-card-desc {
+      font-size: 11px;
+      color: var(--on-surface-secondary);
+      margin-top: 2px;
+    }
+  </style>
+</head>
+<body>
+  <header class="toolbar">
+    <div class="brand">
+      <div class="brand-mark">A</div>
+      <div>
+        <div class="brand-title">AincradLauncher v3.02 — UI/UX Interactive Spec</div>
+        <div class="brand-sub">Realme C61 • 360×800 • # A–Z • Offset 20% Wave</div>
+      </div>
+    </div>
+
+    <div class="toolbar-groups">
+      <div class="ctrl-group">
+        <span class="ctrl-label">Tema</span>
+        <div class="segmented" id="toolbarThemes">
+          <button class="seg-btn active" data-theme="aincrad-slate">Slate</button>
+          <button class="seg-btn" data-theme="niagara-midnight">Midnight</button>
+          <button class="seg-btn" data-theme="obsidian-mono">Obsidian</button>
+          <button class="seg-btn" data-theme="sakura-dusk">Sakura</button>
+          <button class="seg-btn" data-theme="claro-ips">Claro</button>
+          <button class="seg-btn" data-theme="material-you">Mat.You</button>
+        </div>
+      </div>
+
+      <div class="ctrl-group">
+        <span class="ctrl-label">Fonte</span>
+        <div class="segmented" id="toolbarFonts">
+          <button class="seg-btn active" data-font="sans">Sans</button>
+          <button class="seg-btn" data-font="sans-light">Light</button>
+          <button class="seg-btn" data-font="mono">Mono</button>
+          <button class="seg-btn" data-font="serif">Serif</button>
+        </div>
+      </div>
+
+      <div class="ctrl-group">
+        <span class="ctrl-label">Ícones</span>
+        <div class="segmented" id="toolbarIcons">
+          <button class="seg-btn active" data-icon-style="squircle">Squircle</button>
+          <button class="seg-btn" data-icon-style="circle">Círculo</button>
+          <button class="seg-btn" data-icon-style="mono-hud">Mono</button>
+          <button class="seg-btn" data-icon-style="minimal-dots">Dots</button>
+        </div>
+      </div>
+
+      <div class="ctrl-group">
+        <span class="ctrl-label">Fundo</span>
+        <div class="segmented" id="toolbarWallpapers">
+          <button class="seg-btn active" data-wp="aincrad-grid">Grid</button>
+          <button class="seg-btn" data-wp="floor-75-dusk">Floor75</button>
+          <button class="seg-btn" data-wp="glacier-cyan">Glacier</button>
+          <button class="seg-btn" data-wp="obsidian-mono">Obsidian</button>
+          <button class="seg-btn" data-wp="monochrome-dunes">Dunes</button>
+        </div>
+      </div>
+
+      <div class="ctrl-group">
+        <span class="ctrl-label">Relógio</span>
+        <select class="toolbar-select" id="toolbarClockSelect" aria-label="Estilo do Relógio">
+          <option value="hud">1. Minimal HUD</option>
+          <option value="tall">2. Condensed Tall</option>
+          <option value="editorial">3. Editorial Day</option>
+          <option value="stacked">4. Stacked</option>
+          <option value="analog">5. Minimal Analog</option>
+          <option value="compact">6. Compacto</option>
+          <option value="dotmatrix">7. Dot Matrix</option>
+          <option value="hollow">8. Hollow Outline</option>
+          <option value="word">9. Word Clock</option>
+          <option value="flap">10. Split-Flap</option>
+          <option value="arc">11. Concentric Arc</option>
+          <option value="binary">12. Binary Dots</option>
+          <option value="hidden">Oculto</option>
+        </select>
+      </div>
+    </div>
+  </header>
+
+  <main class="stage">
+    <!-- ==================== TELA 1: HOME LIMPA ==================== -->
+    <section class="screen-slot">
+      <div class="screen-caption">
+        <h2>Tela 1 — Home Limpa (v3.02)</h2>
+        <span># A–Z • 12 Relógios • Stack</span>
+      </div>
+      <div class="phone-bezel">
+        <div class="phone-screen">
+          <div class="wallpaper"></div>
+          <svg class="dunes-svg-layer" viewBox="0 0 360 800" preserveAspectRatio="none">
+            <defs>
+              <linearGradient id="dSky" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#DCE2EA"/><stop offset="42%" stop-color="#B8C2CE"/><stop offset="68%" stop-color="#7D8794"/>
+              </linearGradient>
+            </defs>
+            <rect width="360" height="800" fill="url(#dSky)"/>
+            <path d="M0,290 C90,250 210,310 360,265 L360,800 L0,800 Z" fill="#4A5462"/>
+            <path d="M0,430 C110,470 240,390 360,425 L360,800 L0,800 Z" fill="#2B323D"/>
+            <path d="M0,580 C120,545 245,610 360,565 L360,800 L0,800 Z" fill="#14171C"/>
+          </svg>
+
+          <div class="status-bar">
+            <span>23:40</span>
+            <div class="punch-hole"></div>
+            <div class="status-icons">
+              <svg width="13" height="11" viewBox="0 0 16 12" fill="currentColor"><rect x="1" y="8" width="2.5" height="4" rx="0.6"/><rect x="5" y="5.5" width="2.5" height="6.5" rx="0.6"/><rect x="9" y="3" width="2.5" height="9" rx="0.6"/><rect x="13" y="0.5" width="2.5" height="11.5" rx="0.6"/></svg>
+              <span>84%</span>
+            </div>
+          </div>
+
+          <div class="screen-body">
+            <div class="home-v3">
+              <div class="left-edge-zone" title="Zona de toque na borda esquerda"></div>
+              <div class="home-top-spacer"></div>
+
+              <div class="clock-slot" id="homeClockSlot">
+                <div class="clock-mode cm-hud active" data-cm="hud">
+                  <span class="cm-hud-num">23:40</span><span class="hud-square"></span>
+                </div>
+                <div class="clock-mode cm-tall" data-cm="tall">23 40</div>
+                <div class="clock-mode cm-editorial" data-cm="editorial">
+                  <span class="cm-editorial-day">SEG</span><span class="cm-editorial-bar"></span>
+                </div>
+                <div class="clock-mode cm-stacked" data-cm="stacked">23<br/>40</div>
+                <div class="clock-mode" data-cm="analog">
+                  <svg width="64" height="64" viewBox="0 0 68 68">
+                    <circle cx="34" cy="34" r="30" fill="none" stroke="var(--border-strong)" stroke-width="1.6"/>
+                    <line x1="34" y1="34" x2="23" y2="22" stroke="var(--on-surface-primary)" stroke-width="2.4" stroke-linecap="round"/>
+                    <line x1="34" y1="34" x2="49" y2="21" stroke="var(--accent-primary)" stroke-width="1.6" stroke-linecap="round"/>
+                    <circle cx="34" cy="34" r="2.5" fill="var(--accent-primary)"/>
+                  </svg>
+                </div>
+                <div class="clock-mode cm-compact" data-cm="compact">23:40</div>
+                <div class="clock-mode cm-dotmatrix" data-cm="dotmatrix" id="homeDotMatrix"></div>
+                <div class="clock-mode cm-hollow" data-cm="hollow">23:40</div>
+                <div class="clock-mode cm-word" data-cm="word">vinte e três<br/><strong>e quarenta</strong></div>
+                <div class="clock-mode cm-flap" data-cm="flap">
+                  <span class="flap-card">23</span><span class="flap-card">40</span>
+                </div>
+                <div class="clock-mode" data-cm="arc">
+                  <svg width="66" height="66" viewBox="0 0 68 68">
+                    <circle cx="34" cy="34" r="29" fill="none" stroke="var(--border-strong)" stroke-width="3.5"/>
+                    <circle cx="34" cy="34" r="29" fill="none" stroke="var(--accent-primary)" stroke-width="3.5" stroke-dasharray="120 62" transform="rotate(-90 34 34)" stroke-linecap="round"/>
+                    <circle cx="34" cy="34" r="21" fill="none" stroke="var(--border-subtle)" stroke-width="3.5"/>
+                    <circle cx="34" cy="34" r="21" fill="none" stroke="var(--on-surface-primary)" stroke-width="3.5" stroke-dasharray="95 36" transform="rotate(-90 34 34)" stroke-linecap="round"/>
+                    <text x="34" y="38" text-anchor="middle" font-size="11" font-weight="600" fill="var(--on-surface-primary)">23:40</text>
+                  </svg>
+                </div>
+                <div class="clock-mode cm-binary" data-cm="binary">
+                  <div class="bin-row"><span class="bin-bit on"></span><span class="bin-bit"></span><span class="bin-bit on"></span><span class="bin-bit on"></span><span class="bin-bit on"></span></div>
+                  <div class="bin-row"><span class="bin-bit on"></span><span class="bin-bit"></span><span class="bin-bit on"></span><span class="bin-bit"></span><span class="bin-bit"></span><span class="bin-bit"></span></div>
+                </div>
+              </div>
+
+              <div class="hud-subtitle">DOM, 20 DEZ • AINCRAD HUD</div>
+
+              <div class="widget-stack-wrap">
+                <div class="widget-stack-card" id="homeWidgetStack">
+                  <div class="stack-slide active" data-slide="0">
+                    <div class="media-cover">
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+                    </div>
+                    <div class="media-text">
+                      <div class="media-title">Crossing Field (Lo-Fi)</div>
+                      <div class="media-artist">Sora Acoustics</div>
+                    </div>
+                    <button type="button" class="media-ctrl-btn" id="homePlayBtn" aria-label="Play/Pause">
+                      <svg id="homePlayIcon" width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="4" width="4" height="16" rx="1"/><rect x="14" y="4" width="4" height="16" rx="1"/></svg>
+                    </button>
+                    <div class="media-progress-bar"><div class="media-progress-fill"></div></div>
+                  </div>
+
+                  <div class="stack-slide" data-slide="1">
+                    <div class="media-cover">
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2"/></svg>
+                    </div>
+                    <div class="media-text">
+                      <div class="media-title">Boa noite • Bateria 84%</div>
+                      <div class="media-artist">Toque para abrir a Agenda</div>
+                    </div>
+                    <span class="folder-pill-tag">RESUMO</span>
+                  </div>
+
+                  <div class="stack-slide" data-slide="2">
+                    <div class="media-cover">
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8"/></svg>
+                    </div>
+                    <div class="media-text">
+                      <div class="media-title">NOTAS RÁPIDAS</div>
+                      <div class="media-artist">Revisar build v3.02 no Realme C61</div>
+                    </div>
+                    <span class="folder-pill-tag">NOTA</span>
+                  </div>
+                </div>
+
+                <div class="stack-dots" id="homeStackDots">
+                  <button type="button" class="stack-dot active" data-idx="0" aria-label="Mídia"></button>
+                  <button type="button" class="stack-dot" data-idx="1" aria-label="Resumo"></button>
+                  <button type="button" class="stack-dot" data-idx="2" aria-label="Notas"></button>
+                </div>
+              </div>
+
+              <div class="fav-header">
+                <span class="fav-header-label">FAVORITOS</span>
+                <span class="fav-header-line"></span>
+              </div>
+
+              <div class="fav-list" id="homeFavList"></div>
+
+              <div class="alpha-rail-static" id="homeAlphaRail" aria-hidden="true"></div>
+            </div>
+
+            <div class="home-folder-backdrop" id="homeFolderBackdrop">
+              <div class="home-folder-card">
+                <div class="folder-head">
+                  <span style="font-size:14px;font-weight:600;color:var(--accent-primary);">Comunicação</span>
+                  <button type="button" class="chip-btn" id="closeHomeFolderBtn">Fechar</button>
+                </div>
+                <div class="fav-row"><div class="app-icon-box has-brand" style="--brand-bg:#1D9B56;--dot-color:#4ADE80;"><span class="icon-svg"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg></span><span class="icon-dot"></span></div><span class="fav-row-name">WhatsApp</span></div>
+                <div class="fav-row"><div class="app-icon-box has-brand" style="--brand-bg:#0EA5E9;--dot-color:#38BDF8;"><span class="icon-svg"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg></span><span class="icon-dot"></span></div><span class="fav-row-name">Telegram</span></div>
+                <div class="fav-row"><div class="app-icon-box has-brand" style="--brand-bg:#4F46E5;--dot-color:#818CF8;"><span class="icon-svg"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/></svg></span><span class="icon-dot"></span></div><span class="fav-row-name">Discord</span></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="gesture-bar-wrap"><div class="gesture-bar"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TELA 2: WAVE & LISTA EM TELA INTEIRA ==================== -->
+    <section class="screen-slot">
+      <div class="screen-caption">
+        <h2>Tela 2 — Lista em Tela Inteira &amp; Wave</h2>
+        <span># A–Z • Offset 20% ao segurar</span>
+      </div>
+      <div class="phone-bezel">
+        <div class="phone-screen">
+          <div class="wallpaper"></div>
+          <svg class="dunes-svg-layer" viewBox="0 0 360 800" preserveAspectRatio="none">
+            <rect width="360" height="800" fill="url(#dSky)"/>
+            <path d="M0,290 C90,250 210,310 360,265 L360,800 L0,800 Z" fill="#4A5462"/>
+            <path d="M0,430 C110,470 240,390 360,425 L360,800 L0,800 Z" fill="#2B323D"/>
+            <path d="M0,580 C120,545 245,610 360,565 L360,800 L0,800 Z" fill="#14171C"/>
+          </svg>
+
+          <div class="status-bar">
+            <span>23:40</span>
+            <div class="punch-hole"></div>
+            <div class="status-icons">
+              <svg width="13" height="11" viewBox="0 0 16 12" fill="currentColor"><rect x="1" y="8" width="2.5" height="4" rx="0.6"/><rect x="5" y="5.5" width="2.5" height="6.5" rx="0.6"/><rect x="9" y="3" width="2.5" height="9" rx="0.6"/><rect x="13" y="0.5" width="2.5" height="11.5" rx="0.6"/></svg>
+              <span>84%</span>
+            </div>
+          </div>
+
+          <div class="screen-body">
+            <div class="wave-fullscreen">
+              <div class="left-edge-zone" id="waveLeftEdge" style="top:44px;" title="Borda esquerda também navega"></div>
+
+              <div class="wave-top-bar">
+                <span class="wave-mode-label" id="waveModeLabel">TODOS OS APPS</span>
+                <button type="button" class="wave-fav-btn" id="waveResetBtn">VER FAVORITOS</button>
+              </div>
+
+              <div class="wave-apps-scroll" id="waveAppsScroll"></div>
+
+              <div class="wave-interactive-rail" id="waveInteractiveRail"></div>
+            </div>
+          </div>
+
+          <div class="gesture-bar-wrap"><div class="gesture-bar"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TELA 3: POP-UP & MODAL ACESSIBILIDADE ==================== -->
+    <section class="screen-slot">
+      <div class="screen-caption">
+        <h2>Tela 3 — Pop-up &amp; Acessibilidade</h2>
+        <span>Toque Longo • margin-bottom: 48px</span>
+      </div>
+      <div class="phone-bezel">
+        <div class="phone-screen">
+          <div class="wallpaper"></div>
+          <div class="status-bar">
+            <span>23:40</span>
+            <div class="punch-hole"></div>
+            <div class="status-icons">
+              <svg width="13" height="11" viewBox="0 0 16 12" fill="currentColor"><rect x="1" y="8" width="2.5" height="4" rx="0.6"/><rect x="5" y="5.5" width="2.5" height="6.5" rx="0.6"/><rect x="9" y="3" width="2.5" height="9" rx="0.6"/><rect x="13" y="0.5" width="2.5" height="11.5" rx="0.6"/></svg>
+              <span>84%</span>
+            </div>
+          </div>
+
+          <div class="screen-body">
+            <div class="popup-stage">
+              <button type="button" class="popup-top-trigger" id="openA11yModalBtn">Modal Acessibilidade ›</button>
+
+              <div class="popup-sheet">
+                <div class="popup-app-head">
+                  <div class="app-icon-box popup-app-icon-32 has-brand" style="--brand-bg:#1D9B56;--dot-color:#25D366;">
+                    <span class="icon-svg"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg></span>
+                    <span class="icon-dot"></span>
+                  </div>
+                  <div>
+                    <div class="popup-app-title">WhatsApp</div>
+                    <div class="popup-app-pkg">com.whatsapp</div>
+                  </div>
+                </div>
+
+                <div class="popup-action-row" id="popupFavToggle">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <span id="popupFavLabel">Remover dos Favoritos</span>
+                </div>
+
+                <div class="popup-action-row">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg>
+                  <span>Mover para Pasta</span>
+                </div>
+
+                <div class="popup-divider"></div>
+                <div class="popup-action-row shortcut">↳ Nova conversa</div>
+                <div class="popup-action-row shortcut">↳ Câmera rápida</div>
+                <div class="popup-divider"></div>
+
+                <div class="popup-action-row">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+                  <span>Informações do app</span>
+                </div>
+
+                <div class="popup-action-row danger">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94"/><path d="M1 1l22 22"/></svg>
+                  <span>Ocultar App</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="a11y-modal-backdrop" id="a11yModalBackdrop">
+              <div class="a11y-modal">
+                <div class="a11y-badge">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                </div>
+                <div class="a11y-title">Bloquear tela com duplo toque</div>
+                <div class="a11y-desc">
+                  Para desligar a tela com um toque duplo, o AincradLauncher precisa da permissão de Acessibilidade do Android.<br><br>
+                  Esse recurso é usado exclusivamente para bloquear a tela. Nenhum dado pessoal é lido ou coletado.
+                </div>
+                <div class="a11y-actions">
+                  <button type="button" class="btn-ghost" id="a11yDismissBtn">Manter desativado</button>
+                  <button type="button" class="btn-primary" id="a11yEnableBtn">Ativar</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="gesture-bar-wrap"><div class="gesture-bar"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TELA 4: PESQUISA ESTILO NIAGARA ==================== -->
+    <section class="screen-slot">
+      <div class="screen-caption">
+        <h2>Tela 4 — Pesquisa estilo Niagara</h2>
+        <span>Pílula no topo • Top-Down + Web</span>
+      </div>
+      <div class="phone-bezel">
+        <div class="phone-screen">
+          <div class="wallpaper"></div>
+          <div class="status-bar">
+            <span>23:40</span>
+            <div class="punch-hole"></div>
+            <div class="status-icons">
+              <svg width="13" height="11" viewBox="0 0 16 12" fill="currentColor"><rect x="1" y="8" width="2.5" height="4" rx="0.6"/><rect x="5" y="5.5" width="2.5" height="6.5" rx="0.6"/><rect x="9" y="3" width="2.5" height="9" rx="0.6"/><rect x="13" y="0.5" width="2.5" height="11.5" rx="0.6"/></svg>
+              <span>84%</span>
+            </div>
+          </div>
+
+          <div class="screen-body">
+            <div class="niagara-search-screen">
+              <div class="niagara-search-top">
+                <div class="niagara-search-pill">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="color:var(--accent-primary);flex-shrink:0;"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.35-4.35"/></svg>
+                  <input type="text" id="niagaraSearchInput" placeholder="Pesquisar aplicativos" autocomplete="off" />
+                  <button type="button" class="pill-clear-btn" id="niagaraClearBtn" aria-label="Limpar">×</button>
+                  <button type="button" class="pill-menu-btn" aria-label="Opções">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="5" r="1.7"/><circle cx="12" cy="12" r="1.7"/><circle cx="12" cy="19" r="1.7"/></svg>
+                  </button>
+                </div>
+              </div>
+
+              <div class="niagara-results-topdown" id="niagaraResultsTopDown"></div>
+
+              <div class="virtual-kbd" id="virtualKbd"></div>
+            </div>
+          </div>
+
+          <div class="gesture-bar-wrap"><div class="gesture-bar"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TELA 5: CONFIGURAÇÕES ORGANIZADAS (v3.06) ==================== -->
+    <section class="screen-slot" id="settingsSlot">
+      <style>
+        .settings-org {
+          flex: 1;
+          display: flex;
+          flex-direction: column;
+          min-height: 0;
+          position: relative;
+        }
+
+        .s-topbar {
+          padding: 10px 14px;
+          border-bottom: 1px solid var(--border-subtle);
+          display: flex;
+          align-items: center;
+          justify-content: space-between;
+          gap: 8px;
+          flex-shrink: 0;
+        }
+
+        .s-top-left {
+          display: flex;
+          align-items: center;
+          gap: 9px;
+          min-width: 0;
+        }
+
+        .s-back-btn {
+          width: 30px;
+          height: 30px;
+          border-radius: 9px;
+          border: 1px solid var(--border-subtle);
+          background: var(--surface-card);
+          color: var(--on-surface-primary);
+          display: grid;
+          place-items: center;
+          cursor: pointer;
+          flex-shrink: 0;
+        }
+
+        .s-top-title {
+          font-size: 15px;
+          font-weight: 600;
+          white-space: nowrap;
+          overflow: hidden;
+          text-overflow: ellipsis;
+        }
+
+        .s-news-badge {
+          font-family: var(--font-mono);
+          font-size: 9px;
+          font-weight: 700;
+          color: var(--accent-primary);
+          background: var(--accent-soft);
+          border: 1px solid var(--accent-primary);
+          padding: 4px 8px;
+          border-radius: 8px;
+          cursor: pointer;
+          flex-shrink: 0;
+        }
+
+        .s-page {
+          flex: 1;
+          overflow-y: auto;
+          padding: 12px 14px 16px;
+          display: none;
+          flex-direction: column;
+          gap: 12px;
+          scrollbar-width: thin;
+          scrollbar-color: var(--border-strong) transparent;
+        }
+
+        .s-page.active {
+          display: flex;
+          animation: sPageIn 180ms cubic-bezier(0.2, 0.8, 0.2, 1);
+        }
+
+        @keyframes sPageIn {
+          from { opacity: 0; transform: translateX(10px); }
+          to { opacity: 1; transform: translateX(0); }
+        }
+
+        .s-page::-webkit-scrollbar {
+          width: 3px;
+        }
+
+        .s-page::-webkit-scrollbar-thumb {
+          background: var(--border-strong);
+          border-radius: 99px;
+        }
+
+        /* Card Status Launcher Padrão */
+        .s-role-card {
+          background: var(--surface-card);
+          border: 1px solid var(--border-strong);
+          border-radius: 14px;
+          padding: 11px 12px;
+          display: flex;
+          align-items: center;
+          justify-content: space-between;
+          gap: 10px;
+          cursor: pointer;
+          flex-shrink: 0;
+        }
+
+        .s-role-card.role-active {
+          border-color: var(--accent-primary);
+        }
+
+        .s-role-left {
+          display: flex;
+          align-items: center;
+          gap: 10px;
+          min-width: 0;
+        }
+
+        .s-icon-badge {
+          width: 32px;
+          height: 32px;
+          border-radius: 9px;
+          background: var(--accent-soft);
+          color: var(--accent-primary);
+          border: 1px solid var(--border-subtle);
+          display: grid;
+          place-items: center;
+          flex-shrink: 0;
+        }
+
+        .s-group-label {
+          font-family: var(--font-mono);
+          font-size: 10px;
+          font-weight: 700;
+          letter-spacing: 0.08em;
+          text-transform: uppercase;
+          color: var(--on-surface-secondary);
+          padding: 2px 2px 0;
+          flex-shrink: 0;
+        }
+
+        .s-group-box {
+          background: var(--surface-card);
+          border: 1px solid var(--border-subtle);
+          border-radius: 14px;
+          overflow: hidden;
+          display: flex;
+          flex-direction: column;
+          flex-shrink: 0;
+        }
+
+        .s-nav-row {
+          padding: 10px 12px;
+          display: flex;
+          align-items: center;
+          gap: 11px;
+          border-bottom: 1px solid var(--border-subtle);
+          cursor: pointer;
+          transition: background 120ms ease;
+        }
+
+        .s-nav-row:last-child {
+          border-bottom: none;
+        }
+
+        .s-nav-row:hover {
+          background: var(--accent-soft);
+        }
+
+        .s-nav-text {
+          flex: 1;
+          min-width: 0;
+        }
+
+        .s-nav-title {
+          font-size: 13px;
+          font-weight: 600;
+          color: var(--on-surface-primary);
+        }
+
+        .s-nav-sub {
+          font-size: 11px;
+          color: var(--on-surface-secondary);
+          white-space: nowrap;
+          overflow: hidden;
+          text-overflow: ellipsis;
+        }
+
+        .s-chevron {
+          color: var(--on-surface-muted);
+          flex-shrink: 0;
+        }
+
+        .s-pill-status {
+          font-family: var(--font-mono);
+          font-size: 9px;
+          font-weight: 700;
+          padding: 3px 7px;
+          border-radius: 99px;
+          background: rgba(246, 173, 85, 0.16);
+          color: #F6AD55;
+          border: 1px solid rgba(246, 173, 85, 0.35);
+          flex-shrink: 0;
+        }
+
+        .s-role-card.role-active .s-pill-status {
+          background: var(--accent-soft);
+          color: var(--accent-primary);
+          border-color: var(--accent-primary);
+        }
+
+        /* Controles internos dos sub-painéis */
+        .s-sub-card {
+          background: var(--surface-card);
+          border: 1px solid var(--border-subtle);
+          border-radius: 14px;
+          padding: 12px;
+          display: flex;
+          flex-direction: column;
+          gap: 10px;
+          flex-shrink: 0;
+        }
+
+        .s-ctrl-row {
+          display: flex;
+          align-items: center;
+          justify-content: space-between;
+          gap: 10px;
+          padding-top: 8px;
+          border-top: 1px solid var(--border-subtle);
+        }
+
+        .s-ctrl-row:first-child {
+          padding-top: 0;
+          border-top: none;
+        }
+
+        .s-seg-grid {
+          display: grid;
+          grid-template-columns: 1fr 1fr;
+          gap: 6px;
+        }
+
+        .s-opt-btn {
+          border: 1px solid var(--border-subtle);
+          background: var(--surface-elevated);
+          color: var(--on-surface-primary);
+          font-size: 11px;
+          font-weight: 500;
+          padding: 8px 8px;
+          border-radius: 9px;
+          cursor: pointer;
+          display: flex;
+          align-items: center;
+          gap: 8px;
+          text-align: left;
+        }
+
+        .s-swatch-dual {
+          width: 18px;
+          height: 18px;
+          border-radius: 50%;
+          flex-shrink: 0;
+          border: 1.5px solid rgba(255, 255, 255, 0.22);
+        }
+
+        .s-font-sample {
+          font-size: 14px;
+          line-height: 1;
+          color: var(--accent-primary);
+          flex-shrink: 0;
+        }
+
+        .s-clock-mini {
+          font-family: var(--font-mono);
+          font-size: 11px;
+          font-weight: 700;
+          color: var(--accent-primary);
+          min-width: 34px;
+          text-align: center;
+          flex-shrink: 0;
+        }
+
+        .s-icon-mini {
+          width: 18px;
+          height: 18px;
+          flex-shrink: 0;
+          display: grid;
+          place-items: center;
+        }
+
+        .s-opt-btn.active {
+          border-color: var(--accent-primary);
+          background: var(--accent-soft);
+          color: var(--accent-primary);
+          font-weight: 600;
+        }
+      </style>
+
+      <div class="screen-caption">
+        <h2>Tela 5 — Configurações Organizadas</h2>
+        <span>3 Grupos • Sub-painéis Interativos</span>
+      </div>
+
+      <div class="phone-bezel">
+        <div class="phone-screen">
+          <div class="wallpaper"></div>
+          <svg class="dunes-svg-layer" viewBox="0 0 360 800" preserveAspectRatio="none">
+            <rect width="360" height="800" fill="url(#dSky)"/>
+            <path d="M0,290 C90,250 210,310 360,265 L360,800 L0,800 Z" fill="#4A5462"/>
+            <path d="M0,430 C110,470 240,390 360,425 L360,800 L0,800 Z" fill="#2B323D"/>
+            <path d="M0,580 C120,545 245,610 360,565 L360,800 L0,800 Z" fill="#14171C"/>
+          </svg>
+
+          <div class="status-bar">
+            <span>23:40</span>
+            <div class="punch-hole"></div>
+            <div class="status-icons">
+              <svg width="13" height="11" viewBox="0 0 16 12" fill="currentColor"><rect x="1" y="8" width="2.5" height="4" rx="0.6"/><rect x="5" y="5.5" width="2.5" height="6.5" rx="0.6"/><rect x="9" y="3" width="2.5" height="9" rx="0.6"/><rect x="13" y="0.5" width="2.5" height="11.5" rx="0.6"/></svg>
+              <span>84%</span>
+            </div>
+          </div>
+
+          <div class="screen-body">
+            <div class="settings-org">
+              <!-- Topbar Dinâmica -->
+              <div class="s-topbar">
+                <div class="s-top-left">
+                  <button type="button" class="s-back-btn" id="sOrgBackBtn" aria-label="Voltar">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M15 18l-6-6 6-6"/></svg>
+                  </button>
+                  <span class="s-top-title" id="sOrgTitle">Configurações</span>
+                </div>
+                <button type="button" class="s-news-badge" id="sOrgNewsBtn">Novidades v3.06</button>
+              </div>
+
+              <!-- PÁGINA RAIZ: LISTA ORGANIZADA -->
+              <div class="s-page active" data-s-page="root">
+                <!-- Status Launcher Padrão -->
+                <div class="s-role-card role-active" id="sOrgRoleCard" title="Toque para alternar simulação">
+                  <div class="s-role-left">
+                    <div class="s-icon-badge">
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+                    </div>
+                    <div class="s-nav-text">
+                      <div class="s-nav-title">Launcher Padrão</div>
+                      <div class="s-nav-sub" id="sOrgRoleSub">Ativo no Android 14 • ROLE_HOME</div>
+                    </div>
+                  </div>
+                  <span class="s-pill-status" id="sOrgRolePill">ATIVO</span>
+                </div>
+
+                <!-- Grupo 1: Aparência & Tema -->
+                <div class="s-group-label">Aparência &amp; Tema</div>
+                <div class="s-group-box">
+                  <div class="s-nav-row" data-open-page="themes" data-page-title="Temas Prontos">
+                    <div class="s-icon-badge">
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg>
+                    </div>
+                    <div class="s-nav-text">
+                      <div class="s-nav-title">Temas Prontos (1-Toque)</div>
+                      <div class="s-nav-sub">Monochrome Dunes, Slate, Midnight...</div>
+                    </div>
+                    <svg class="s-chevron" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+                  </div>
+
+                  <div class="s-nav-row" data-open-page="wallpaper" data-page-title="Papel de Parede">
+                    <div class="s-icon-badge">
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
+                    </div>
+                    <div class="s-nav-text">
+                      <div class="s-nav-title">Papel de Parede &amp; Contraste</div>
+                      <div class="s-nav-sub" id="sNavWpSub">Presets, Galeria, Scrim (55%)</div>
+                    </div>
+                    <svg class="s-chevron" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+                  </div>
+
+                  <div class="s-nav-row" data-open-page="typography" data-page-title="Cores, Fonte & Relógio">
+                    <div class="s-icon-badge">
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15 14"/></svg>
+                    </div>
+                    <div class="s-nav-text">
+                      <div class="s-nav-title">Cores, Fonte &amp; Relógio</div>
+                      <div class="s-nav-sub">12 estilos de relógio, letras</div>
+                    </div>
+                    <svg class="s-chevron" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+                  </div>
+
+                  <div class="s-nav-row" data-open-page="icons" data-page-title="Ícones">
+                    <div class="s-icon-badge">
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><circle cx="17.5" cy="17.5" r="3.5"/></svg>
+                    </div>
+                    <div class="s-nav-text">
+                      <div class="s-nav-title">Ícones</div>
+                      <div class="s-nav-sub">Squircle, Dots, Icon Packs</div>
+                    </div>
+                    <svg class="s-chevron" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+                  </div>
+                </div>
+
+                <!-- Grupo 2: Tela Inicial & Widgets -->
+                <div class="s-group-label">Tela Inicial &amp; Widgets</div>
+                <div class="s-group-box">
+                  <div class="s-nav-row" data-open-page="widgets" data-page-title="Widget Stack">
+                    <div class="s-icon-badge">
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="12" rx="3"/><path d="M7 20h10"/></svg>
+                    </div>
+                    <div class="s-nav-text">
+                      <div class="s-nav-title">Widget Stack</div>
+                      <div class="s-nav-sub">Mídia, Resumo, Notas, Ferramentas</div>
+                    </div>
+                    <svg class="s-chevron" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+                  </div>
+
+                  <div class="s-nav-row" data-open-page="notifications" data-page-title="Notificações & Barra">
+                    <div class="s-icon-badge">
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+                    </div>
+                    <div class="s-nav-text">
+                      <div class="s-nav-title">Notificações &amp; Barra de Status</div>
+                      <div class="s-nav-sub">Inline, Ocultar barra</div>
+                    </div>
+                    <svg class="s-chevron" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+                  </div>
+                </div>
+
+                <!-- Grupo 3: Gestos, Fluidez & Foco -->
+                <div class="s-group-label">Gestos, Fluidez &amp; Foco</div>
+                <div class="s-group-box">
+                  <div class="s-nav-row" data-open-page="gestures" data-page-title="Gestos & Bloqueio">
+                    <div class="s-icon-badge">
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 11V6a2 2 0 0 0-4 0v5"/><path d="M14 10V4a2 2 0 0 0-4 0v6"/><path d="M10 10.5V6a2 2 0 0 0-4 0v8"/><path d="M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15"/></svg>
+                    </div>
+                    <div class="s-nav-text">
+                      <div class="s-nav-title">Gestos &amp; Bloqueio</div>
+                      <div class="s-nav-sub">Duplo toque, Swipe</div>
+                    </div>
+                    <svg class="s-chevron" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+                  </div>
+
+                  <div class="s-nav-row" data-open-page="animation" data-page-title="Velocidade da Animação">
+                    <div class="s-icon-badge">
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+                    </div>
+                    <div class="s-nav-text">
+                      <div class="s-nav-title">Velocidade da Animação</div>
+                      <div class="s-nav-sub" id="sNavAnimSub">420 ms ao soltar letra</div>
+                    </div>
+                    <svg class="s-chevron" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+                  </div>
+
+                  <div class="s-nav-row" data-open-page="usage" data-page-title="Usage Breaker">
+                    <div class="s-icon-badge">
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+                    </div>
+                    <div class="s-nav-text">
+                      <div class="s-nav-title">Usage Breaker</div>
+                      <div class="s-nav-sub">Bem-estar digital</div>
+                    </div>
+                    <svg class="s-chevron" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+                  </div>
+
+                  <div class="s-nav-row" data-open-page="hidden" data-page-title="Apps Ocultos">
+                    <div class="s-icon-badge">
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94"/><path d="M1 1l22 22"/></svg>
+                    </div>
+                    <div class="s-nav-text">
+                      <div class="s-nav-title">Apps Ocultos</div>
+                      <div class="s-nav-sub" id="sNavHiddenSub">3 apps ocultos</div>
+                    </div>
+                    <svg class="s-chevron" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+                  </div>
+                </div>
+              </div>
+
+              <!-- SUB-PAINEL: TEMAS PRONTOS (1-TOQUE) -->
+              <div class="s-page" data-s-page="themes">
+                <div class="s-sub-card">
+                  <div class="card-title">Escolha um Tema Completo</div>
+                  <div class="one-tap-grid" id="sOrgOneTapGrid">
+                    <button type="button" class="one-tap-card" data-t="obsidian-mono" data-f="sans" data-i="minimal-dots" data-w="monochrome-dunes">
+                      <span class="one-tap-thumb" style="background:linear-gradient(180deg,#CFD6DF 0%,#464B53 50%,#14171C 100%);"></span>
+                      <span class="one-tap-name">Monochrome Dunes</span>
+                    </button>
+                    <button type="button" class="one-tap-card active" data-t="aincrad-slate" data-f="sans" data-i="squircle" data-w="aincrad-grid">
+                      <span class="one-tap-thumb" style="background:linear-gradient(155deg,#14181F 0%,#1F4452 100%);"></span>
+                      <span class="one-tap-name">Aincrad Slate</span>
+                    </button>
+                    <button type="button" class="one-tap-card" data-t="niagara-midnight" data-f="sans-light" data-i="mono-hud" data-w="glacier-cyan">
+                      <span class="one-tap-thumb" style="background:linear-gradient(155deg,#0F141E 0%,#26406B 100%);"></span>
+                      <span class="one-tap-name">Niagara Midnight</span>
+                    </button>
+                    <button type="button" class="one-tap-card" data-t="sakura-dusk" data-f="serif" data-i="circle" data-w="floor-75-dusk">
+                      <span class="one-tap-thumb" style="background:linear-gradient(155deg,#1A1419 0%,#542D47 100%);"></span>
+                      <span class="one-tap-name">Sakura Dusk</span>
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              <!-- SUB-PAINEL: PAPEL DE PAREDE & CONTRASTE -->
+              <div class="s-page" data-s-page="wallpaper">
+                <div class="s-sub-card">
+                  <div class="card-title">Presets Embutidos</div>
+                  <div class="wp-presets-5" id="sOrgWpPresets">
+                    <button type="button" class="wp-preset-btn active" data-wp="aincrad-grid" title="Aincrad Grid" style="background:linear-gradient(150deg,#14181F,#1E3342);"></button>
+                    <button type="button" class="wp-preset-btn" data-wp="floor-75-dusk" title="Floor 75 Dusk" style="background:linear-gradient(150deg,#1A1426,#43294F);"></button>
+                    <button type="button" class="wp-preset-btn" data-wp="glacier-cyan" title="Glacier Cyan" style="background:linear-gradient(150deg,#0E1E28,#1D5C6E);"></button>
+                    <button type="button" class="wp-preset-btn" data-wp="obsidian-mono" title="Obsidian Mono" style="background:linear-gradient(150deg,#0B0D10,#232830);"></button>
+                    <button type="button" class="wp-preset-btn" data-wp="monochrome-dunes" title="Monochrome Dunes" style="background:linear-gradient(180deg,#DCE2EA 0%,#4A5462 55%,#14171C 100%);"></button>
+                  </div>
+                  <div class="wp-btn-row">
+                    <button type="button" class="outline-btn">Escolher da Galeria</button>
+                    <button type="button" class="outline-btn">Wallpaper do Sistema</button>
+                  </div>
+                </div>
+                <div class="s-sub-card">
+                  <div class="slider-head">
+                    <span class="card-title">Opacidade do Scrim (IPS LCD)</span>
+                    <span class="slider-val" id="sOrgScrimVal">55%</span>
+                  </div>
+                  <input type="range" class="hud-slider" id="sOrgScrimSlider" min="0" max="90" value="55" />
+                </div>
+              </div>
+
+              <!-- SUB-PAINEL: CORES, FONTE & RELÓGIO -->
+              <div class="s-page" data-s-page="typography">
+                <div class="s-sub-card">
+                  <div class="card-title">Paleta de Cores</div>
+                  <div class="s-seg-grid" id="sOrgColorGrid">
+                    <button type="button" class="s-opt-btn active" data-t="aincrad-slate"><span class="s-swatch-dual" style="background:linear-gradient(135deg,#14181F 50%,#5CE1E6 50%);"></span><span>Aincrad Slate</span></button>
+                    <button type="button" class="s-opt-btn" data-t="niagara-midnight"><span class="s-swatch-dual" style="background:linear-gradient(135deg,#0F141E 50%,#A8C7FA 50%);"></span><span>Niagara Midnight</span></button>
+                    <button type="button" class="s-opt-btn" data-t="obsidian-mono"><span class="s-swatch-dual" style="background:linear-gradient(135deg,#0D0F12 50%,#D8DEE9 50%);"></span><span>Obsidian Mono</span></button>
+                    <button type="button" class="s-opt-btn" data-t="sakura-dusk"><span class="s-swatch-dual" style="background:linear-gradient(135deg,#1A1419 50%,#F4B8C4 50%);"></span><span>Sakura Dusk</span></button>
+                    <button type="button" class="s-opt-btn" data-t="claro-ips"><span class="s-swatch-dual" style="background:linear-gradient(135deg,#F2F4F8 50%,#008B99 50%);"></span><span>Claro (IPS)</span></button>
+                    <button type="button" class="s-opt-btn" data-t="material-you"><span class="s-swatch-dual" style="background:linear-gradient(135deg,#181C16 50%,#9FD679 50%);"></span><span>Material You</span></button>
+                  </div>
+                </div>
+                <div class="s-sub-card">
+                  <div class="card-title">Fonte / Letra</div>
+                  <div class="s-seg-grid" id="sOrgFontGrid">
+                    <button type="button" class="s-opt-btn active" data-f="sans"><span class="s-font-sample" style="font-family:system-ui,sans-serif;font-weight:500;">Aa</span><span>Sans-Serif</span></button>
+                    <button type="button" class="s-opt-btn" data-f="sans-light"><span class="s-font-sample" style="font-family:system-ui,sans-serif;font-weight:300;">Aa</span><span>Sans Light</span></button>
+                    <button type="button" class="s-opt-btn" data-f="mono"><span class="s-font-sample" style="font-family:ui-monospace,monospace;">Aa</span><span>Monospace</span></button>
+                    <button type="button" class="s-opt-btn" data-f="serif"><span class="s-font-sample" style="font-family:Georgia,serif;">Aa</span><span>Serif</span></button>
+                  </div>
+                </div>
+                <div class="s-sub-card">
+                  <div class="card-title">Estilo do Relógio (12 opções)</div>
+                  <div class="s-seg-grid" id="sOrgClockGrid">
+                    <button type="button" class="s-opt-btn active" data-c="hud"><span class="s-clock-mini">23:40</span><span>Minimal HUD</span></button>
+                    <button type="button" class="s-opt-btn" data-c="tall"><span class="s-clock-mini" style="transform:scaleY(1.25);letter-spacing:-1px;">17 25</span><span>Condensed Tall</span></button>
+                    <button type="button" class="s-opt-btn" data-c="editorial"><span class="s-clock-mini" style="font-weight:300;letter-spacing:2px;">SEG</span><span>Editorial Day</span></button>
+                    <button type="button" class="s-opt-btn" data-c="stacked"><span class="s-clock-mini" style="line-height:0.85;font-size:9px;">17<br/>30</span><span>Stacked</span></button>
+                    <button type="button" class="s-opt-btn" data-c="analog"><span class="s-clock-mini"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15 14"/></svg></span><span>Minimal Analog</span></button>
+                    <button type="button" class="s-opt-btn" data-c="compact"><span class="s-clock-mini" style="font-size:9.5px;">23:40</span><span>Compacto</span></button>
+                    <button type="button" class="s-opt-btn" data-c="dotmatrix"><span class="s-clock-mini" style="letter-spacing:1px;">:::</span><span>Dot Matrix</span></button>
+                    <button type="button" class="s-opt-btn" data-c="hollow"><span class="s-clock-mini" style="color:transparent;-webkit-text-stroke:1px var(--accent-primary);">23</span><span>Hollow Outline</span></button>
+                    <button type="button" class="s-opt-btn" data-c="word"><span class="s-clock-mini" style="font-size:9px;">vinte</span><span>Word Clock</span></button>
+                    <button type="button" class="s-opt-btn" data-c="flap"><span class="s-clock-mini" style="border:1px solid var(--border-strong);border-radius:3px;padding:1px 3px;">23|40</span><span>Split-Flap</span></button>
+                    <button type="button" class="s-opt-btn" data-c="arc"><span class="s-clock-mini"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3a9 9 0 1 1-6.36 2.64"/><circle cx="12" cy="12" r="4"/></svg></span><span>Concentric Arc</span></button>
+                    <button type="button" class="s-opt-btn" data-c="binary"><span class="s-clock-mini">••◦•</span><span>Binary Dots</span></button>
+                  </div>
+                </div>
+              </div>
+
+              <!-- SUB-PAINEL: ÍCONES -->
+              <div class="s-page" data-s-page="icons">
+                <div class="s-sub-card">
+                  <div class="card-title">Forma &amp; Estilo</div>
+                  <div class="s-seg-grid" id="sOrgIconGrid">
+                    <button type="button" class="s-opt-btn active" data-i="squircle"><span class="s-icon-mini" style="border-radius:5px;background:#1D9B56;"></span><span>Squircle</span></button>
+                    <button type="button" class="s-opt-btn" data-i="circle"><span class="s-icon-mini" style="border-radius:50%;background:#2563EB;"></span><span>Círculo</span></button>
+                    <button type="button" class="s-opt-btn" data-i="mono-hud"><span class="s-icon-mini" style="border-radius:5px;background:var(--accent-soft);border:1px solid var(--accent-primary);"></span><span>Mono HUD</span></button>
+                    <button type="button" class="s-opt-btn" data-i="minimal-dots"><span class="s-icon-mini"><span style="width:9px;height:9px;border-radius:50%;background:var(--accent-primary);display:block;"></span></span><span>Minimal Dots</span></button>
+                  </div>
+                </div>
+                <div class="s-sub-card">
+                  <div class="s-ctrl-row">
+                    <div>
+                      <div class="card-title" style="font-size:12px;">Icon Pack Externo</div>
+                      <div class="card-sub" id="sOrgPackSub">Padrão do Sistema</div>
+                    </div>
+                    <button type="button" class="chip-btn" id="sOrgPackBtn">Selecionar</button>
+                  </div>
+                </div>
+              </div>
+
+              <!-- SUB-PAINEL: WIDGET STACK -->
+              <div class="s-page" data-s-page="widgets">
+                <div class="s-sub-card">
+                  <div class="s-ctrl-row">
+                    <div><div class="card-title" style="font-size:12px;">Mídia HUD</div><div class="card-sub">Player de música compacto</div></div>
+                    <button type="button" class="hud-switch" role="switch" aria-checked="true" data-sw></button>
+                  </div>
+                  <div class="s-ctrl-row">
+                    <div><div class="card-title" style="font-size:12px;">Resumo &amp; Bateria</div><div class="card-sub">Saudação e nível de energia</div></div>
+                    <button type="button" class="hud-switch" role="switch" aria-checked="true" data-sw></button>
+                  </div>
+                  <div class="s-ctrl-row">
+                    <div><div class="card-title" style="font-size:12px;">Notas Rápidas</div><div class="card-sub">Lembrete rápido na Home</div></div>
+                    <button type="button" class="hud-switch" role="switch" aria-checked="true" data-sw></button>
+                  </div>
+                  <div class="s-ctrl-row">
+                    <div><div class="card-title" style="font-size:12px;">Ferramentas</div><div class="card-sub">Atalhos de sistema</div></div>
+                    <button type="button" class="hud-switch" role="switch" aria-checked="false" data-sw></button>
+                  </div>
+                </div>
+              </div>
+
+              <!-- SUB-PAINEL: NOTIFICAÇÕES & BARRA -->
+              <div class="s-page" data-s-page="notifications">
+                <div class="s-sub-card">
+                  <div class="s-ctrl-row">
+                    <div><div class="card-title" style="font-size:12px;">Notificações Inline</div><div class="card-sub">Prévia discreta abaixo do app</div></div>
+                    <button type="button" class="hud-switch" role="switch" aria-checked="true" data-sw></button>
+                  </div>
+                  <div class="s-ctrl-row">
+                    <div><div class="card-title" style="font-size:12px;">Ocultar Barra de Status</div><div class="card-sub">Modo imersivo na Home</div></div>
+                    <button type="button" class="hud-switch" role="switch" aria-checked="false" data-sw></button>
+                  </div>
+                </div>
+              </div>
+
+              <!-- SUB-PAINEL: GESTOS & BLOQUEIO -->
+              <div class="s-page" data-s-page="gestures">
+                <div class="s-sub-card">
+                  <div class="s-ctrl-row">
+                    <div><div class="card-title" style="font-size:12px;">Duplo toque na Home</div><div class="card-sub" id="sOrgDtSub">Bloquear Tela (Acessibilidade)</div></div>
+                    <button type="button" class="chip-btn" id="sOrgDtBtn">Alterar</button>
+                  </div>
+                  <div class="s-ctrl-row">
+                    <div><div class="card-title" style="font-size:12px;">Deslizar para cima</div><div class="card-sub">Abre Busca Rápida</div></div>
+                    <button type="button" class="hud-switch" role="switch" aria-checked="true" data-sw></button>
+                  </div>
+                </div>
+              </div>
+
+              <!-- SUB-PAINEL: VELOCIDADE DA ANIMAÇÃO -->
+              <div class="s-page" data-s-page="animation">
+                <div class="s-sub-card">
+                  <div class="slider-head">
+                    <span class="card-title">Duração ao soltar letra (90Hz)</span>
+                    <span class="slider-val" id="sOrgAnimVal">420 ms</span>
+                  </div>
+                  <input type="range" class="hud-slider" id="sOrgAnimSlider" min="180" max="600" step="20" value="420" />
+                  <div class="card-sub">Controla a suavidade da transição do Wave Scroller para a lista completa.</div>
+                </div>
+              </div>
+
+              <!-- SUB-PAINEL: USAGE BREAKER -->
+              <div class="s-page" data-s-page="usage">
+                <div class="s-sub-card">
+                  <div class="s-ctrl-row">
+                    <div><div class="card-title" style="font-size:12px;">Ativar Usage Breaker</div><div class="card-sub">Lembrete gentil de pausa</div></div>
+                    <button type="button" class="hud-switch" role="switch" aria-checked="true" data-sw></button>
+                  </div>
+                  <div class="slider-head" style="padding-top:6px;">
+                    <span class="card-sub">Intervalo de aviso</span>
+                    <span class="slider-val" id="sOrgUbVal">45 min</span>
+                  </div>
+                  <input type="range" class="hud-slider" id="sOrgUbSlider" min="15" max="90" step="5" value="45" />
+                </div>
+              </div>
+
+              <!-- SUB-PAINEL: APPS OCULTOS -->
+              <div class="s-page" data-s-page="hidden">
+                <div class="s-sub-card" id="sOrgHiddenBox"></div>
+              </div>
+
+              <!-- SUB-PAINEL: NOVIDADES v3.06 -->
+              <div class="s-page" data-s-page="whatsnew">
+                <div class="s-sub-card">
+                  <div class="card-title" style="color:var(--accent-primary);">Aincrad Launcher v3.06</div>
+                  <div class="card-sub">Configurações reorganizadas por categorias intuitivas, # antes de A–Z no Wave Scroller e animação suave de 420 ms.</div>
+                </div>
+                <div class="s-sub-card">
+                  <div class="card-title" style="font-size:12px;">12 Estilos de Relógio + Temas 1-Toque</div>
+                  <div class="card-sub">Combine Monochrome Dunes, fontes independentes e Widget Stack com fluidez em 90Hz.</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="gesture-bar-wrap"><div class="gesture-bar"></div></div>
+        </div>
+      </div>
+
+      <script>
+        (function () {
+          var slot = document.getElementById("settingsSlot");
+          var pages = slot.querySelectorAll(".s-page");
+          var titleEl = document.getElementById("sOrgTitle");
+          var backBtn = document.getElementById("sOrgBackBtn");
+          var newsBtn = document.getElementById("sOrgNewsBtn");
+          var currentPage = "root";
+
+          function openPage(pageId, titleText) {
+            currentPage = pageId;
+            pages.forEach(function (p) {
+              p.classList.toggle("active", p.getAttribute("data-s-page") === pageId);
+            });
+            titleEl.textContent = titleText || "Configurações";
+            newsBtn.style.display = pageId === "root" ? "inline-block" : "none";
+          }
+
+          slot.querySelectorAll("[data-open-page]").forEach(function (row) {
+            row.addEventListener("click", function () {
+              openPage(row.getAttribute("data-open-page"), row.getAttribute("data-page-title"));
+            });
+          });
+
+          backBtn.addEventListener("click", function () {
+            if (currentPage !== "root") openPage("root", "Configurações");
+          });
+
+          newsBtn.addEventListener("click", function () {
+            openPage("whatsnew", "Novidades v3.06");
+          });
+
+          /* RoleManager toggle */
+          var roleCard = document.getElementById("sOrgRoleCard");
+          var rolePill = document.getElementById("sOrgRolePill");
+          var roleSub = document.getElementById("sOrgRoleSub");
+          var isDefault = true;
+          roleCard.addEventListener("click", function () {
+            isDefault = !isDefault;
+            roleCard.classList.toggle("role-active", isDefault);
+            rolePill.textContent = isDefault ? "ATIVO" : "PENDENTE";
+            roleSub.textContent = isDefault ? "Ativo no Android 14 • ROLE_HOME" : "Não definido • Toque para ativar";
+          });
+
+          /* Temas 1-Toque */
+          var oneTapCards = slot.querySelectorAll("#sOrgOneTapGrid .one-tap-card");
+          oneTapCards.forEach(function (c) {
+            c.addEventListener("click", function () {
+              oneTapCards.forEach(function (x) { x.classList.remove("active"); });
+              c.classList.add("active");
+              document.documentElement.setAttribute("data-theme", c.getAttribute("data-t"));
+              document.documentElement.setAttribute("data-font", c.getAttribute("data-f"));
+              document.documentElement.setAttribute("data-icon-style", c.getAttribute("data-i"));
+              document.documentElement.setAttribute("data-wallpaper", c.getAttribute("data-w"));
+            });
+          });
+
+          /* Wallpapers & Scrim */
+          var wpBtns = slot.querySelectorAll("#sOrgWpPresets .wp-preset-btn");
+          wpBtns.forEach(function (b) {
+            b.addEventListener("click", function () {
+              wpBtns.forEach(function (x) { x.classList.remove("active"); });
+              b.classList.add("active");
+              document.documentElement.setAttribute("data-wallpaper", b.getAttribute("data-wp"));
+            });
+          });
+
+          var scrimSlider = document.getElementById("sOrgScrimSlider");
+          var scrimVal = document.getElementById("sOrgScrimVal");
+          var navWpSub = document.getElementById("sNavWpSub");
+          scrimSlider.addEventListener("input", function () {
+            scrimVal.textContent = scrimSlider.value + "%";
+            navWpSub.textContent = "Presets, Galeria, Scrim (" + scrimSlider.value + "%)";
+            document.documentElement.style.setProperty("--scrim-alpha", (scrimSlider.value / 100).toFixed(2));
+          });
+
+          /* Cores, Fonte, Relógio & Ícones */
+          function bindSegGrid(containerId, attrName, onSelect) {
+            var btns = slot.querySelectorAll("#" + containerId + " .s-opt-btn");
+            btns.forEach(function (b) {
+              b.addEventListener("click", function () {
+                btns.forEach(function (x) { x.classList.remove("active"); });
+                b.classList.add("active");
+                var val = b.getAttribute(attrName);
+                if (onSelect) onSelect(val);
+              });
+            });
+          }
+
+          bindSegGrid("sOrgColorGrid", "data-t", function (v) { document.documentElement.setAttribute("data-theme", v); });
+          bindSegGrid("sOrgFontGrid", "data-f", function (v) { document.documentElement.setAttribute("data-font", v); });
+          bindSegGrid("sOrgIconGrid", "data-i", function (v) { document.documentElement.setAttribute("data-icon-style", v); });
+          bindSegGrid("sOrgClockGrid", "data-c", function (v) {
+            var sel = document.getElementById("toolbarClockSelect");
+            if (sel) {
+              sel.value = v;
+              sel.dispatchEvent(new Event("change"));
+            }
+          });
+
+          /* Switches genéricos */
+          slot.querySelectorAll("[data-sw]").forEach(function (sw) {
+            sw.addEventListener("click", function () {
+              var next = sw.getAttribute("aria-checked") !== "true";
+              sw.setAttribute("aria-checked", String(next));
+            });
+          });
+
+          /* Sliders Animação & Usage Breaker */
+          var animSlider = document.getElementById("sOrgAnimSlider");
+          animSlider.addEventListener("input", function () {
+            var txt = animSlider.value + " ms";
+            document.getElementById("sOrgAnimVal").textContent = txt;
+            document.getElementById("sNavAnimSub").textContent = txt + " ao soltar letra";
+          });
+
+          var ubSlider = document.getElementById("sOrgUbSlider");
+          ubSlider.addEventListener("input", function () {
+            document.getElementById("sOrgUbVal").textContent = ubSlider.value + " min";
+          });
+
+          /* Gestos & Icon Pack */
+          var dtOpts = ["Bloquear Tela (Acessibilidade)", "Busca Rápida", "Desativado"];
+          var dtIdx = 0;
+          document.getElementById("sOrgDtBtn").addEventListener("click", function () {
+            dtIdx = (dtIdx + 1) % dtOpts.length;
+            document.getElementById("sOrgDtSub").textContent = dtOpts[dtIdx];
+          });
+
+          var packOpts = ["Padrão do Sistema", "Aincrad Line Pack", "Material You Icons"];
+          var packIdx = 0;
+          document.getElementById("sOrgPackBtn").addEventListener("click", function () {
+            packIdx = (packIdx + 1) % packOpts.length;
+            document.getElementById("sOrgPackSub").textContent = packOpts[packIdx];
+          });
+
+          /* Apps Ocultos */
+          var hiddenList = ["Bloatware Store", "Simulador SIM", "Diagnóstico"];
+          var hiddenBox = document.getElementById("sOrgHiddenBox");
+          var navHiddenSub = document.getElementById("sNavHiddenSub");
+
+          function renderOrgHidden() {
+            navHiddenSub.textContent = hiddenList.length ? (hiddenList.length + " apps ocultos") : "Nenhum app oculto";
+            if (!hiddenList.length) {
+              hiddenBox.innerHTML = '<div class="card-sub">Nenhum app oculto no momento.</div>';
+              return;
+            }
+            hiddenBox.innerHTML = "";
+            hiddenList.forEach(function (name) {
+              var r = document.createElement("div");
+              r.className = "hidden-app-row";
+              r.innerHTML = '<span>' + name + '</span><button type="button" class="restore-btn">RESTAURAR</button>';
+              r.querySelector("button").addEventListener("click", function () {
+                hiddenList = hiddenList.filter(function (x) { return x !== name; });
+                renderOrgHidden();
+              });
+              hiddenBox.appendChild(r);
+            });
+          }
+          renderOrgHidden();
+        })();
+      </script>
+    </section>
+  </main>
+
+  <script>
+    (function () {
+      var SVG_CHAT = '<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>';
+      var SVG_MUSIC = '<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>';
+      var SVG_GLOBE = '<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 0 20"/></svg>';
+      var SVG_CAM = '<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>';
+      var SVG_NOTE = '<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8"/></svg>';
+      var SVG_PHONE = '<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>';
+      var SVG_TERM = '<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg>';
+      var SVG_APP = '<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="4"/></svg>';
+
+      var ICONS = { chat: SVG_CHAT, music: SVG_MUSIC, globe: SVG_GLOBE, camera: SVG_CAM, note: SVG_NOTE, phone: SVG_PHONE, terminal: SVG_TERM, app: SVG_APP };
+
+      var FAVORITES = [
+        { name: "Comunicação", icon: "chat", brandBg: "#1D9B56", dot: "#4ADE80", notif: "3 apps na pasta • Toque ›", isFolder: true, hasNotif: true },
+        { name: "Spotify", icon: "music", brandBg: "#1DB954", dot: "#4ADE80" },
+        { name: "Navegador", icon: "globe", brandBg: "#2563EB", dot: "#60A5FA" },
+        { name: "Câmera", icon: "camera", brandBg: "#475569", dot: "#CBD5E1" },
+        { name: "Notas", icon: "note", brandBg: "#D97706", dot: "#FBBF24" },
+        { name: "Telefone", icon: "phone", brandBg: "#0284C7", dot: "#38BDF8" }
+      ];
+
+      var ALL_APPS = [
+        { name: "1Password", icon: "app", brandBg: "#0A66C2", dot: "#38BDF8" },
+        { name: "Agenda", icon: "note", brandBg: "#2563EB", dot: "#60A5FA" },
+        { name: "Arquivos", icon: "app", brandBg: "#0D9488", dot: "#2DD4BF" },
+        { name: "Banco Inter", icon: "app", brandBg: "#EA580C", dot: "#FB923C" },
+        { name: "Calculadora", icon: "terminal", brandBg: "#334155", dot: "#94A3B8" },
+        { name: "Câmera", icon: "camera", brandBg: "#475569", dot: "#CBD5E1" },
+        { name: "Discord", icon: "chat", brandBg: "#4F46E5", dot: "#818CF8", recent: true },
+        { name: "Drive", icon: "app", brandBg: "#16A34A", dot: "#4ADE80" },
+        { name: "E-mail", icon: "note", brandBg: "#DC2626", dot: "#F87171" },
+        { name: "Fotos", icon: "camera", brandBg: "#0284C7", dot: "#38BDF8" },
+        { name: "GitHub", icon: "terminal", brandBg: "#1F2937", dot: "#E5E7EB", recent: true },
+        { name: "Instagram", icon: "camera", brandBg: "#C026D3", dot: "#F472B6" },
+        { name: "Maps", icon: "globe", brandBg: "#15803D", dot: "#4ADE80" },
+        { name: "Mensagens", icon: "chat", brandBg: "#0284C7", dot: "#38BDF8" },
+        { name: "Navegador", icon: "globe", brandBg: "#2563EB", dot: "#60A5FA" },
+        { name: "Notas", icon: "note", brandBg: "#D97706", dot: "#FBBF24" },
+        { name: "Nubank", icon: "app", brandBg: "#7E22CE", dot: "#C084FC", recent: true },
+        { name: "Play Store", icon: "app", brandBg: "#059669", dot: "#34D399" },
+        { name: "Relógio", icon: "app", brandBg: "#334155", dot: "#94A3B8" },
+        { name: "Spotify", icon: "music", brandBg: "#1DB954", dot: "#4ADE80" },
+        { name: "Telegram", icon: "chat", brandBg: "#0EA5E9", dot: "#38BDF8", recent: true },
+        { name: "Telefone", icon: "phone", brandBg: "#0284C7", dot: "#38BDF8" },
+        { name: "WhatsApp", icon: "chat", brandBg: "#1D9B56", dot: "#4ADE80" },
+        { name: "X", icon: "globe", brandBg: "#18181B", dot: "#E4E4E7" },
+        { name: "YouTube", icon: "music", brandBg: "#DC2626", dot: "#F87171" },
+        { name: "ZArchiver", icon: "app", brandBg: "#16A34A", dot: "#4ADE80" }
+      ];
+
+      function buildIconHtml(app) {
+        var notifClass = app.hasNotif ? " has-notif" : "";
+        var svg = ICONS[app.icon] || SVG_APP;
+        return '<div class="app-icon-box has-brand' + notifClass + '" style="--brand-bg:' + app.brandBg + ';--dot-color:' + app.dot + ';">' +
+          '<span class="icon-svg">' + svg + '</span>' +
+          '<span class="icon-dot"></span>' +
+          '</div>';
+      }
+
+      /* Build mini Dot Matrix */
+      var dotMatrixEl = document.getElementById("homeDotMatrix");
+      var dmPatterns = [
+        [1,1,1, 0,0,1, 1,1,1, 1,0,0, 1,1,1],
+        [1,1,1, 0,0,1, 0,1,1, 0,0,1, 1,1,1],
+        [1,0,1, 1,0,1, 1,1,1, 0,0,1, 0,0,1],
+        [1,1,1, 1,0,1, 1,0,1, 1,0,1, 1,1,1]
+      ];
+      dmPatterns.forEach(function (pat) {
+        var d = document.createElement("div");
+        d.className = "dm-digit";
+        pat.forEach(function (bit) {
+          var s = document.createElement("span");
+          s.className = bit ? "dm-dot on" : "dm-dot";
+          d.appendChild(s);
+        });
+        dotMatrixEl.appendChild(d);
+      });
+
+      /* ==================== GLOBAL STATE SYNC ==================== */
+      var THEMES = [
+        { id: "aincrad-slate", label: "Aincrad Slate" },
+        { id: "niagara-midnight", label: "Niagara Midnight" },
+        { id: "obsidian-mono", label: "Obsidian Mono" },
+        { id: "sakura-dusk", label: "Sakura Dusk" },
+        { id: "claro-ips", label: "Claro (IPS)" },
+        { id: "material-you", label: "Material You" }
+      ];
+      var FONTS = [
+        { id: "sans", label: "Sans-Serif" },
+        { id: "sans-light", label: "Sans Light" },
+        { id: "mono", label: "Monospace" },
+        { id: "serif", label: "Serif" }
+      ];
+      var ICON_STYLES = [
+        { id: "squircle", label: "Squircle Uniforme" },
+        { id: "circle", label: "Círculo Uniforme" },
+        { id: "mono-hud", label: "Monocromático HUD" },
+        { id: "minimal-dots", label: "Minimal Dots" }
+      ];
+      var CLOCK_LIST = [
+        { id: "hud", label: "Minimal HUD", badge: "23:40" },
+        { id: "tall", label: "Condensed Tall", badge: "23 40" },
+        { id: "editorial", label: "Editorial Day", badge: "SEG" },
+        { id: "stacked", label: "Stacked", badge: "23/40" },
+        { id: "analog", label: "Minimal Analog", badge: "◯" },
+        { id: "compact", label: "Compacto", badge: "24sp" },
+        { id: "dotmatrix", label: "Dot Matrix", badge: "LED" },
+        { id: "hollow", label: "Hollow Outline", badge: "OUT" },
+        { id: "word", label: "Word Clock", badge: "TXT" },
+        { id: "flap", label: "Split-Flap", badge: "[23]" },
+        { id: "arc", label: "Concentric Arc", badge: "ARC" },
+        { id: "binary", label: "Binary Dots", badge: "010" },
+        { id: "hidden", label: "Oculto", badge: "OFF" }
+      ];
+
+      function setTheme(id) {
+        document.documentElement.setAttribute("data-theme", id);
+        document.querySelectorAll("#toolbarThemes .seg-btn").forEach(function (b) {
+          b.classList.toggle("active", b.getAttribute("data-theme") === id);
+        });
+        var t = THEMES.find(function (x) { return x.id === id; });
+        if (t) document.getElementById("sThemeLabel").textContent = t.label;
+      }
+
+      function setFont(id) {
+        document.documentElement.setAttribute("data-font", id);
+        document.querySelectorAll("#toolbarFonts .seg-btn").forEach(function (b) {
+          b.classList.toggle("active", b.getAttribute("data-font") === id);
+        });
+        var f = FONTS.find(function (x) { return x.id === id; });
+        if (f) document.getElementById("sFontLabel").textContent = f.label;
+      }
+
+      function setIconStyle(id) {
+        document.documentElement.setAttribute("data-icon-style", id);
+        document.querySelectorAll("#toolbarIcons .seg-btn").forEach(function (b) {
+          b.classList.toggle("active", b.getAttribute("data-icon-style") === id);
+        });
+        var s = ICON_STYLES.find(function (x) { return x.id === id; });
+        if (s) document.getElementById("sIconStyleLabel").textContent = s.label;
+      }
+
+      function setWallpaper(id) {
+        document.documentElement.setAttribute("data-wallpaper", id);
+        document.querySelectorAll("#toolbarWallpapers .seg-btn").forEach(function (b) {
+          b.classList.toggle("active", b.getAttribute("data-wp") === id);
+        });
+        document.querySelectorAll("#sWpPresets .wp-preset-btn").forEach(function (b) {
+          b.classList.toggle("active", b.getAttribute("data-wp") === id);
+        });
+      }
+
+      var clockSelect = document.getElementById("toolbarClockSelect");
+      function setClockStyle(id) {
+        clockSelect.value = id;
+        var slot = document.getElementById("homeClockSlot");
+        slot.style.display = id === "hidden" ? "none" : "flex";
+        document.querySelectorAll("#homeClockSlot .clock-mode").forEach(function (el) {
+          el.classList.toggle("active", el.getAttribute("data-cm") === id);
+        });
+        var c = CLOCK_LIST.find(function (x) { return x.id === id; });
+        if (c) {
+          document.getElementById("sClockLabel").textContent = c.label;
+          document.getElementById("sClockPreviewBadge").textContent = c.badge;
+        }
+      }
+
+      document.querySelectorAll("#toolbarThemes .seg-btn").forEach(function (b) {
+        b.addEventListener("click", function () { setTheme(b.getAttribute("data-theme")); });
+      });
+      document.querySelectorAll("#toolbarFonts .seg-btn").forEach(function (b) {
+        b.addEventListener("click", function () { setFont(b.getAttribute("data-font")); });
+      });
+      document.querySelectorAll("#toolbarIcons .seg-btn").forEach(function (b) {
+        b.addEventListener("click", function () { setIconStyle(b.getAttribute("data-icon-style")); });
+      });
+      document.querySelectorAll("#toolbarWallpapers .seg-btn").forEach(function (b) {
+        b.addEventListener("click", function () { setWallpaper(b.getAttribute("data-wp")); });
+      });
+      clockSelect.addEventListener("change", function () { setClockStyle(clockSelect.value); });
+
+      /* ==================== TELA 1: HOME, STACK & POP-UP FOLDER ==================== */
+      var homeFavList = document.getElementById("homeFavList");
+      var folderBackdrop = document.getElementById("homeFolderBackdrop");
+
+      FAVORITES.forEach(function (app) {
+        var row = document.createElement("div");
+        row.className = "fav-row";
+        var notifHtml = app.notif ? '<div class="fav-row-notif">' + app.notif + '</div>' : '';
+        var rightHtml = app.isFolder ? '<span class="folder-pill-tag">PASTA</span>' : '<span class="fav-dot-right"></span>';
+        row.innerHTML = buildIconHtml(app) +
+          '<div class="fav-row-text"><div class="fav-row-name">' + app.name + '</div>' + notifHtml + '</div>' +
+          rightHtml;
+        if (app.isFolder) {
+          row.addEventListener("click", function () { folderBackdrop.classList.add("open"); });
+        }
+        homeFavList.appendChild(row);
+      });
+
+      document.getElementById("closeHomeFolderBtn").addEventListener("click", function () {
+        folderBackdrop.classList.remove("open");
+      });
+      folderBackdrop.addEventListener("click", function (e) {
+        if (e.target === folderBackdrop) folderBackdrop.classList.remove("open");
+      });
+
+      /* # primeiro, depois A-Z */
+      var ALPHA_ALL = "#ABCDEFGHIJKLMNOPQRSTUVWXYZ".split("");
+      var homeAlphaRail = document.getElementById("homeAlphaRail");
+      ALPHA_ALL.forEach(function (ch) {
+        var sp = document.createElement("span");
+        sp.textContent = ch;
+        homeAlphaRail.appendChild(sp);
+      });
+
+      var stackCard = document.getElementById("homeWidgetStack");
+      var stackSlides = stackCard.querySelectorAll(".stack-slide");
+      var stackDots = document.querySelectorAll("#homeStackDots .stack-dot");
+      var stackIdx = 0;
+
+      function showStackSlide(idx) {
+        stackIdx = (idx + stackSlides.length) % stackSlides.length;
+        stackSlides.forEach(function (s, i) { s.classList.toggle("active", i === stackIdx); });
+        stackDots.forEach(function (d, i) { d.classList.toggle("active", i === stackIdx); });
+      }
+      stackDots.forEach(function (d) {
+        d.addEventListener("click", function () { showStackSlide(Number(d.getAttribute("data-idx"))); });
+      });
+      var stackStartX = null;
+      stackCard.addEventListener("pointerdown", function (e) { stackStartX = e.clientX; });
+      stackCard.addEventListener("pointerup", function (e) {
+        if (stackStartX === null) return;
+        var dx = e.clientX - stackStartX;
+        if (Math.abs(dx) > 22) showStackSlide(dx < 0 ? stackIdx + 1 : stackIdx - 1);
+        stackStartX = null;
+      });
+
+      var playing = true;
+      var homePlayBtn = document.getElementById("homePlayBtn");
+      var homePlayIcon = document.getElementById("homePlayIcon");
+      homePlayBtn.addEventListener("click", function (e) {
+        e.stopPropagation();
+        playing = !playing;
+        homePlayIcon.innerHTML = playing
+          ? '<rect x="6" y="4" width="4" height="16" rx="1"/><rect x="14" y="4" width="4" height="16" rx="1"/>'
+          : '<polygon points="6,4 20,12 6,20"/>';
+      });
+
+      /* ==================== TELA 2: WAVE & LISTA EM TELA INTEIRA (OFFSET 20% + REVEAL 240ms) ==================== */
+      var waveAppsScroll = document.getElementById("waveAppsScroll");
+      var waveModeLabel = document.getElementById("waveModeLabel");
+      var waveRail = document.getElementById("waveInteractiveRail");
+      var waveLeftEdge = document.getElementById("waveLeftEdge");
+      var waveResetBtn = document.getElementById("waveResetBtn");
+      var lastScrubbedLetter = null;
+
+      var railChars = ALPHA_ALL.map(function (ch) {
+        var sp = document.createElement("span");
+        sp.className = "wave-char";
+        sp.textContent = ch;
+        waveRail.appendChild(sp);
+        return sp;
+      });
+
+      function getAppSectionChar(app) {
+        var first = app.name[0].toUpperCase();
+        return (first >= "A" && first <= "Z") ? first : "#";
+      }
+
+      function renderFullAppsWithHeaders(targetLetter, animateReveal) {
+        waveModeLabel.textContent = "TODOS OS APPS";
+        waveAppsScroll.classList.remove("wave-scrubbing");
+        waveAppsScroll.innerHTML = "";
+
+        var lastSection = "";
+        var targetHeaderEl = null;
+        var currentSection = "";
+        var createdEls = [];
+
+        ALL_APPS.forEach(function (app) {
+          var sec = getAppSectionChar(app);
+          currentSection = sec;
+          if (sec !== lastSection) {
+            lastSection = sec;
+            var hdr = document.createElement("div");
+            hdr.className = "letter-section-header";
+            hdr.textContent = sec;
+            hdr.setAttribute("data-sec", sec);
+            waveAppsScroll.appendChild(hdr);
+            createdEls.push(hdr);
+            if (targetLetter && sec === targetLetter) {
+              targetHeaderEl = hdr;
+            }
+          }
+          var item = document.createElement("div");
+          item.className = "wave-app-item";
+          item.setAttribute("data-sec", currentSection);
+          item.innerHTML = buildIconHtml(app) + '<span class="fav-row-name">' + app.name + '</span>';
+          waveAppsScroll.appendChild(item);
+          createdEls.push(item);
+        });
+
+        if (targetHeaderEl) {
+          var desiredOffsetY = Math.round(waveAppsScroll.clientHeight * 0.20);
+          var maxScroll = Math.max(0, waveAppsScroll.scrollHeight - waveAppsScroll.clientHeight);
+          var idealScroll = Math.max(0, targetHeaderEl.offsetTop - desiredOffsetY);
+          waveAppsScroll.scrollTop = Math.min(maxScroll, idealScroll);
+        } else {
+          waveAppsScroll.scrollTop = 0;
+        }
+
+        if (animateReveal && targetLetter) {
+          var foundTarget = false;
+          var passedTarget = false;
+          createdEls.forEach(function (el) {
+            var sec = el.getAttribute("data-sec");
+            if (sec === targetLetter) {
+              foundTarget = true;
+            } else if (!foundTarget) {
+              el.classList.add("wave-reveal-above");
+            } else {
+              passedTarget = true;
+              el.classList.add("wave-reveal-below");
+            }
+          });
+        }
+      }
+
+      function renderFilteredByLetter(letter) {
+        lastScrubbedLetter = letter;
+        waveModeLabel.textContent = "TODOS OS APPS • " + letter;
+        waveAppsScroll.classList.remove("wave-reveal");
+        waveAppsScroll.classList.add("wave-scrubbing");
+        waveAppsScroll.scrollTop = 0;
+        waveAppsScroll.innerHTML = "";
+
+        var hdr = document.createElement("div");
+        hdr.className = "letter-section-header";
+        hdr.textContent = letter;
+        waveAppsScroll.appendChild(hdr);
+
+        var matches = ALL_APPS.filter(function (a) { return getAppSectionChar(a) === letter; });
+        if (!matches.length) {
+          var empty = document.createElement("div");
+          empty.style.cssText = "padding:10px 6px;font-size:12px;color:var(--on-surface-muted);";
+          empty.textContent = 'Nenhum app em "' + letter + '"';
+          waveAppsScroll.appendChild(empty);
+          return;
+        }
+        matches.forEach(function (app) {
+          var item = document.createElement("div");
+          item.className = "wave-app-item highlight";
+          item.innerHTML = buildIconHtml(app) + '<span class="fav-row-name">' + app.name + '</span>';
+          waveAppsScroll.appendChild(item);
+        });
+      }
+
+      function applyWave(idx) {
+        var sigma = 2.4;
+        var maxShift = 36;
+        railChars.forEach(function (el, i) {
+          var d = i - idx;
+          var w = Math.exp(-(d * d) / (2 * sigma * sigma));
+          el.style.transform = "translateX(" + (-(maxShift * w)).toFixed(1) + "px) scale(" + (1 + 0.55 * w).toFixed(2) + ")";
+          el.classList.toggle("active", i === idx);
+        });
+        renderFilteredByLetter(ALPHA_ALL[idx]);
+      }
+
+      function resetWaveToFullList(keepPosition) {
+        railChars.forEach(function (el) {
+          el.style.transform = "translateX(0) scale(1)";
+          el.classList.remove("active");
+        });
+        renderFullAppsWithHeaders(keepPosition ? lastScrubbedLetter : null, true);
+        if (!keepPosition) lastScrubbedLetter = null;
+      }
+
+      function handleWaveClientY(clientY, refEl) {
+        var rect = refEl.getBoundingClientRect();
+        var ratio = Math.max(0, Math.min(1, (clientY - rect.top) / rect.height));
+        var idx = Math.round(ratio * (ALPHA_ALL.length - 1));
+        applyWave(idx);
+      }
+
+      var draggingWave = false;
+      waveRail.addEventListener("pointerdown", function (e) {
+        draggingWave = true;
+        waveRail.setPointerCapture(e.pointerId);
+        handleWaveClientY(e.clientY, waveRail);
+      });
+      waveRail.addEventListener("pointermove", function (e) {
+        if (draggingWave || e.pointerType === "mouse") handleWaveClientY(e.clientY, waveRail);
+      });
+      waveRail.addEventListener("pointerup", function () {
+        draggingWave = false;
+        resetWaveToFullList(true);
+      });
+      waveRail.addEventListener("mouseleave", function () {
+        if (!draggingWave) resetWaveToFullList(true);
+      });
+      waveLeftEdge.addEventListener("pointermove", function (e) { handleWaveClientY(e.clientY, waveLeftEdge); });
+      waveLeftEdge.addEventListener("mouseleave", function () { resetWaveToFullList(true); });
+      waveResetBtn.addEventListener("click", function () { resetWaveToFullList(false); });
+
+      renderFullAppsWithHeaders(null, false);
+
+      /* ==================== TELA 3: POP-UP & MODAL ACESSIBILIDADE ==================== */
+      var popupFavLabel = document.getElementById("popupFavLabel");
+      var isFav = true;
+      document.getElementById("popupFavToggle").addEventListener("click", function () {
+        isFav = !isFav;
+        popupFavLabel.textContent = isFav ? "Remover dos Favoritos" : "Adicionar aos Favoritos";
+      });
+
+      var a11yBackdrop = document.getElementById("a11yModalBackdrop");
+      document.getElementById("openA11yModalBtn").addEventListener("click", function () { a11yBackdrop.classList.add("open"); });
+      document.getElementById("a11yDismissBtn").addEventListener("click", function () { a11yBackdrop.classList.remove("open"); });
+      document.getElementById("a11yEnableBtn").addEventListener("click", function () { a11yBackdrop.classList.remove("open"); });
+
+      /* ==================== TELA 4: PESQUISA ESTILO NIAGARA ==================== */
+      var niagaraInput = document.getElementById("niagaraSearchInput");
+      var niagaraClearBtn = document.getElementById("niagaraClearBtn");
+      var niagaraResults = document.getElementById("niagaraResultsTopDown");
+      var virtualKbd = document.getElementById("virtualKbd");
+
+      function safeMath(expr) {
+        var clean = expr.replace(/\s+/g, "");
+        if (!/^[0-9+\-*/().]+$/.test(clean) || !/[+\-*/]/.test(clean)) return null;
+        var pos = 0;
+        function peek() { return clean[pos]; }
+        function next() { return clean[pos++]; }
+        function exprFn() {
+          var v = termFn();
+          while (peek() === "+" || peek() === "-") {
+            var op = next();
+            var r = termFn();
+            v = op === "+" ? v + r : v - r;
+          }
+          return v;
+        }
+        function termFn() {
+          var v = factorFn();
+          while (peek() === "*" || peek() === "/") {
+            var op = next();
+            var r = factorFn();
+            if (op === "/" && r === 0) throw new Error("0");
+            v = op === "*" ? v * r : v / r;
+          }
+          return v;
+        }
+        function factorFn() {
+          if (peek() === "(") {
+            next();
+            var v = exprFn();
+            if (next() !== ")") throw new Error(")");
+            return v;
+          }
+          if (peek() === "-") {
+            next();
+            return -factorFn();
+          }
+          var s = pos;
+          while (/[0-9.]/.test(peek())) next();
+          if (s === pos) throw new Error("n");
+          return Number(clean.slice(s, pos));
+        }
+        try {
+          var res = exprFn();
+          if (pos !== clean.length || !Number.isFinite(res)) return null;
+          return Number.isInteger(res) ? String(res) : String(Number(res.toFixed(4)));
+        } catch (err) {
+          return null;
+        }
+      }
+
+      function renderNiagaraSearch() {
+        var q = niagaraInput.value.trim();
+        niagaraClearBtn.classList.toggle("visible", q.length > 0);
+        niagaraResults.innerHTML = "";
+
+        if (!q) {
+          var hdr = document.createElement("div");
+          hdr.className = "search-section-title";
+          hdr.textContent = "Instalado recentemente";
+          niagaraResults.appendChild(hdr);
+
+          ALL_APPS.filter(function (a) { return a.recent; }).forEach(function (app) {
+            var row = document.createElement("div");
+            row.className = "search-result-row";
+            row.innerHTML = buildIconHtml(app) + '<span class="fav-row-name">' + app.name + '</span>';
+            niagaraResults.appendChild(row);
+          });
+          return;
+        }
+
+        var mathRes = safeMath(q);
+        if (mathRes !== null) {
+          var calc = document.createElement("div");
+          calc.className = "calc-card";
+          calc.innerHTML = '<div><div style="font-size:10px;font-family:var(--font-mono);color:var(--on-surface-secondary);">CÁLCULO RÁPIDO</div><div class="calc-expr">' + q + '</div></div><div class="calc-res">= ' + mathRes + '</div>';
+          niagaraResults.appendChild(calc);
+        }
+
+        var matches = ALL_APPS.filter(function (a) { return a.name.toLowerCase().indexOf(q.toLowerCase()) !== -1; }).slice(0, 5);
+        matches.forEach(function (app) {
+          var row = document.createElement("div");
+          row.className = "search-result-row";
+          row.innerHTML = buildIconHtml(app) + '<span class="fav-row-name">' + app.name + '</span>';
+          niagaraResults.appendChild(row);
+        });
+
+        var safeQ = q.replace(/</g, "&lt;");
+        var web = document.createElement("div");
+        web.className = "web-search-row";
+        web.innerHTML = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="color:var(--accent-primary);flex-shrink:0;"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 0 20"/></svg>' +
+          '<span>Pesquisar na web por <strong style="color:var(--accent-primary);">\'' + safeQ + '\'</strong></span>';
+        niagaraResults.appendChild(web);
+      }
+
+      niagaraInput.addEventListener("input", renderNiagaraSearch);
+      niagaraClearBtn.addEventListener("click", function () {
+        niagaraInput.value = "";
+        renderNiagaraSearch();
+        niagaraInput.focus();
+      });
+
+      var KBD_ROWS = [
+        ["1", "2", "3", "4", "5", "6", "7", "8", "9", "0"],
+        ["q", "w", "e", "r", "t", "y", "u", "i", "o", "p"],
+        ["a", "s", "d", "f", "g", "h", "j", "k", "l", "*"],
+        ["+", "z", "x", "c", "v", "b", "n", "m", "-", "⌫"],
+        ["/", "Espaço", "Limpar", "OK"]
+      ];
+      KBD_ROWS.forEach(function (row) {
+        var r = document.createElement("div");
+        r.className = "kbd-row";
+        row.forEach(function (k) {
+          var b = document.createElement("button");
+          b.type = "button";
+          b.className = "kbd-key";
+          if (k === "Espaço") b.classList.add("space");
+          else if (k === "⌫" || k === "Limpar") b.classList.add("wide");
+          else if (k === "OK") b.classList.add("wide", "accent");
+          b.textContent = k;
+          b.addEventListener("click", function () {
+            if (k === "⌫") niagaraInput.value = niagaraInput.value.slice(0, -1);
+            else if (k === "Espaço") niagaraInput.value += " ";
+            else if (k === "Limpar") niagaraInput.value = "";
+            else if (k !== "OK") niagaraInput.value += k;
+            renderNiagaraSearch();
+          });
+          r.appendChild(b);
+        });
+        virtualKbd.appendChild(r);
+      });
+      renderNiagaraSearch();
+
+      /* ==================== TELA 5: CONFIGURAÇÕES v3.02 ==================== */
+      var roleActive = true;
+      var sRoleCard = document.getElementById("sRoleCard");
+      var sRoleBtn = document.getElementById("sRoleBtn");
+      var sRolePill = document.getElementById("sRolePill");
+      var sRoleSub = document.getElementById("sRoleSub");
+      sRoleBtn.addEventListener("click", function () {
+        roleActive = !roleActive;
+        sRoleCard.classList.toggle("role-active", roleActive);
+        sRolePill.textContent = roleActive ? "ATIVO" : "PENDENTE";
+        sRoleSub.textContent = roleActive ? "Ativo no Android 14 • ROLE_HOME" : "Não definido • RoleManager";
+        sRoleBtn.textContent = roleActive ? "Launcher Padrão Ativo ✓" : "Definir como Launcher Padrão";
+      });
+
+      var oneTapCards = document.querySelectorAll("#sOneTapGrid .one-tap-card");
+      oneTapCards.forEach(function (card) {
+        card.addEventListener("click", function () {
+          oneTapCards.forEach(function (c) { c.classList.remove("active"); });
+          card.classList.add("active");
+          setTheme(card.getAttribute("data-t"));
+          setFont(card.getAttribute("data-f"));
+          setIconStyle(card.getAttribute("data-i"));
+          setWallpaper(card.getAttribute("data-w"));
+        });
+      });
+
+      document.querySelectorAll("#sWpPresets .wp-preset-btn").forEach(function (b) {
+        b.addEventListener("click", function () { setWallpaper(b.getAttribute("data-wp")); });
+      });
+
+      var sScrimSlider = document.getElementById("sScrimSlider");
+      var sScrimVal = document.getElementById("sScrimVal");
+      sScrimSlider.addEventListener("input", function () {
+        sScrimVal.textContent = sScrimSlider.value + "%";
+        document.documentElement.style.setProperty("--scrim-alpha", (sScrimSlider.value / 100).toFixed(2));
+      });
+
+      var tIdx = 0;
+      document.getElementById("sThemeCycleBtn").addEventListener("click", function () {
+        tIdx = (tIdx + 1) % THEMES.length;
+        setTheme(THEMES[tIdx].id);
+      });
+
+      var fIdx = 0;
+      document.getElementById("sFontCycleBtn").addEventListener("click", function () {
+        fIdx = (fIdx + 1) % FONTS.length;
+        setFont(FONTS[fIdx].id);
+      });
+
+      var cIdx = 0;
+      document.getElementById("sClockCycleBtn").addEventListener("click", function () {
+        cIdx = (cIdx + 1) % CLOCK_LIST.length;
+        setClockStyle(CLOCK_LIST[cIdx].id);
+      });
+
+      var iIdx = 0;
+      document.getElementById("sIconStyleBtn").addEventListener("click", function () {
+        iIdx = (iIdx + 1) % ICON_STYLES.length;
+        setIconStyle(ICON_STYLES[iIdx].id);
+      });
+
+      var sMediaSwitch = document.getElementById("sMediaSwitch");
+      var homeStackWrap = document.querySelector(".widget-stack-wrap");
+      sMediaSwitch.addEventListener("click", function () {
+        var next = sMediaSwitch.getAttribute("aria-checked") !== "true";
+        sMediaSwitch.setAttribute("aria-checked", String(next));
+        homeStackWrap.style.display = next ? "flex" : "none";
+      });
+
+      var DT_OPTS = ["Bloquear Tela", "Busca Rápida", "Desativado"];
+      var dtIdx = 0;
+      document.getElementById("sDoubleTapBtn").addEventListener("click", function () {
+        dtIdx = (dtIdx + 1) % DT_OPTS.length;
+        document.getElementById("sDoubleTapLabel").textContent = DT_OPTS[dtIdx];
+      });
+
+      var hiddenApps = ["Bloatware Store", "Simulador SIM", "Diagnóstico"];
+      var sHiddenAppsList = document.getElementById("sHiddenAppsList");
+      function renderHiddenApps() {
+        if (!hiddenApps.length) {
+          sHiddenAppsList.innerHTML = '<div class="card-sub">Nenhum app oculto</div>';
+          return;
+        }
+        sHiddenAppsList.innerHTML = "";
+        hiddenApps.forEach(function (name) {
+          var row = document.createElement("div");
+          row.className = "hidden-app-row";
+          row.innerHTML = '<span>' + name + '</span><button type="button" class="restore-btn">RESTAURAR</button>';
+          row.querySelector("button").addEventListener("click", function () {
+            hiddenApps = hiddenApps.filter(function (x) { return x !== name; });
+            renderHiddenApps();
+          });
+          sHiddenAppsList.appendChild(row);
+        });
+      }
+      renderHiddenApps();
+
+      var wnOverlay = document.getElementById("whatsNewOverlay");
+      var wnCards = wnOverlay.querySelectorAll(".wn-card");
+      document.getElementById("openWhatsNewBtn").addEventListener("click", function () {
+        wnOverlay.classList.add("open");
+        wnCards.forEach(function (c, i) {
+          c.classList.remove("show");
+          setTimeout(function () { c.classList.add("show"); }, 60 * i + 40);
+        });
+      });
+      document.getElementById("closeWhatsNewBtn").addEventListener("click", function () {
+        wnOverlay.classList.remove("open");
+        wnCards.forEach(function (c) { c.classList.remove("show"); });
+      });
+    })();
+  </script>
+</body>
+</html>

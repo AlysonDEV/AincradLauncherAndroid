@@ -1,0 +1,224 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.aincrad.launcher"
+4    android:versionCode="14"
+5    android:versionName="3.07" >
+6
+7    <uses-sdk
+7-->INJECTED
+8        android:minSdkVersion="26"
+8-->INJECTED
+9        android:targetSdkVersion="35" />
+9-->INJECTED
+10
+11    <uses-permission android:name="android.permission.QUERY_ALL_PACKAGES" />
+11-->D:\Aincrad\Development\AincradLauncher\app\src\main\AndroidManifest.xml:4:5-77
+11-->D:\Aincrad\Development\AincradLauncher\app\src\main\AndroidManifest.xml:4:22-74
+12    <uses-permission android:name="android.permission.SET_WALLPAPER" />
+12-->D:\Aincrad\Development\AincradLauncher\app\src\main\AndroidManifest.xml:5:5-72
+12-->D:\Aincrad\Development\AincradLauncher\app\src\main\AndroidManifest.xml:5:22-69
+13
+14    <queries>
+14-->D:\Aincrad\Development\AincradLauncher\app\src\main\AndroidManifest.xml:7:5-14:15
+15        <intent>
+15-->D:\Aincrad\Development\AincradLauncher\app\src\main\AndroidManifest.xml:8:9-10:18
+16            <action android:name="org.adw.launcher.THEME" />
+16-->D:\Aincrad\Development\AincradLauncher\app\src\main\AndroidManifest.xml:9:13-61
+16-->D:\Aincrad\Development\AincradLauncher\app\src\main\AndroidManifest.xml:9:21-58
+17        </intent>
+18        <intent>
+18-->D:\Aincrad\Development\AincradLauncher\app\src\main\AndroidManifest.xml:11:9-13:18
+19            <action android:name="com.anddoes.launcher.THEME" />
+19-->D:\Aincrad\Development\AincradLauncher\app\src\main\AndroidManifest.xml:12:13-65
+19-->D:\Aincrad\Development\AincradLauncher\app\src\main\AndroidManifest.xml:12:21-62
+20        </intent>
+21    </queries>
+22
+23    <permission
+23-->[androidx.core:core:1.15.0] C:\Users\HOME\.gradle\caches\9.6.0\transforms\8456ad4d3e2710158b7fcb5a30d41a02\transformed\core-1.15.0\AndroidManifest.xml:22:5-24:47
+24        android:name="com.aincrad.launcher.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+24-->[androidx.core:core:1.15.0] C:\Users\HOME\.gradle\caches\9.6.0\transforms\8456ad4d3e2710158b7fcb5a30d41a02\transformed\core-1.15.0\AndroidManifest.xml:23:9-81
+25        android:protectionLevel="signature" />
+25-->[androidx.core:core:1.15.0] C:\Users\HOME\.gradle\caches\9.6.0\transforms\8456ad4d3e2710158b7fcb5a30d41a02\transformed\core-1.15.0\AndroidManifest.xml:24:9-44
+26
+27    <uses-permission android:name="com.aincrad.launcher.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+27-->[androidx.core:core:1.15.0] C:\Users\HOME\.gradle\caches\9.6.0\transforms\8456ad4d3e2710158b7fcb5a30d41a02\transformed\core-1.15.0\AndroidManifest.xml:26:5-97
+27-->[androidx.core:core:1.15.0] C:\Users\HOME\.gradle\caches\9.6.0\transforms\8456ad4d3e2710158b7fcb5a30d41a02\transformed\core-1.15.0\AndroidManifest.xml:26:22-94
+28
+29    <application
+29-->D:\Aincrad\Development\AincradLauncher\app\src\main\AndroidManifest.xml:16:5-78:19
+30        android:allowBackup="true"
+30-->D:\Aincrad\Development\AincradLauncher\app\src\main\AndroidManifest.xml:17:9-35
+31        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+31-->[androidx.core:core:1.15.0] C:\Users\HOME\.gradle\caches\9.6.0\transforms\8456ad4d3e2710158b7fcb5a30d41a02\transformed\core-1.15.0\AndroidManifest.xml:28:18-86
+32        android:extractNativeLibs="false"
+32-->INJECTED
+33        android:icon="@drawable/ic_launcher"
+33-->D:\Aincrad\Development\AincradLauncher\app\src\main\AndroidManifest.xml:18:9-45
+34        android:label="AincradLauncher"
+34-->D:\Aincrad\Development\AincradLauncher\app\src\main\AndroidManifest.xml:19:9-40
+35        android:roundIcon="@drawable/ic_launcher"
+35-->D:\Aincrad\Development\AincradLauncher\app\src\main\AndroidManifest.xml:20:9-50
+36        android:supportsRtl="true"
+36-->D:\Aincrad\Development\AincradLauncher\app\src\main\AndroidManifest.xml:21:9-35
+37        android:theme="@style/Theme.AincradLauncher" >
+37-->D:\Aincrad\Development\AincradLauncher\app\src\main\AndroidManifest.xml:22:9-53
+38        <activity
+38-->D:\Aincrad\Development\AincradLauncher\app\src\main\AndroidManifest.xml:24:9-41:20
+39            android:name="com.aincrad.launcher.MainActivity"
+39-->D:\Aincrad\Development\AincradLauncher\app\src\main\AndroidManifest.xml:25:13-41
+40            android:clearTaskOnLaunch="true"
+40-->D:\Aincrad\Development\AincradLauncher\app\src\main\AndroidManifest.xml:26:13-45
+41            android:excludeFromRecents="true"
+41-->D:\Aincrad\Development\AincradLauncher\app\src\main\AndroidManifest.xml:27:13-46
+42            android:exported="true"
+42-->D:\Aincrad\Development\AincradLauncher\app\src\main\AndroidManifest.xml:28:13-36
+43            android:launchMode="singleTask"
+43-->D:\Aincrad\Development\AincradLauncher\app\src\main\AndroidManifest.xml:29:13-44
+44            android:stateNotNeeded="true"
+44-->D:\Aincrad\Development\AincradLauncher\app\src\main\AndroidManifest.xml:30:13-42
+45            android:windowSoftInputMode="adjustResize" >
+45-->D:\Aincrad\Development\AincradLauncher\app\src\main\AndroidManifest.xml:31:13-55
+46            <intent-filter>
+46-->D:\Aincrad\Development\AincradLauncher\app\src\main\AndroidManifest.xml:32:13-35:29
+47                <action android:name="android.intent.action.MAIN" />
+47-->D:\Aincrad\Development\AincradLauncher\app\src\main\AndroidManifest.xml:33:17-69
+47-->D:\Aincrad\Development\AincradLauncher\app\src\main\AndroidManifest.xml:33:25-66
+48
+49                <category android:name="android.intent.category.LAUNCHER" />
+49-->D:\Aincrad\Development\AincradLauncher\app\src\main\AndroidManifest.xml:34:17-77
+49-->D:\Aincrad\Development\AincradLauncher\app\src\main\AndroidManifest.xml:34:27-74
+50            </intent-filter>
+51            <intent-filter>
+51-->D:\Aincrad\Development\AincradLauncher\app\src\main\AndroidManifest.xml:36:13-40:29
+52                <action android:name="android.intent.action.MAIN" />
+52-->D:\Aincrad\Development\AincradLauncher\app\src\main\AndroidManifest.xml:33:17-69
+52-->D:\Aincrad\Development\AincradLauncher\app\src\main\AndroidManifest.xml:33:25-66
+53
+54                <category android:name="android.intent.category.HOME" />
+54-->D:\Aincrad\Development\AincradLauncher\app\src\main\AndroidManifest.xml:38:17-73
+54-->D:\Aincrad\Development\AincradLauncher\app\src\main\AndroidManifest.xml:38:27-70
+55                <category android:name="android.intent.category.DEFAULT" />
+55-->D:\Aincrad\Development\AincradLauncher\app\src\main\AndroidManifest.xml:39:17-76
+55-->D:\Aincrad\Development\AincradLauncher\app\src\main\AndroidManifest.xml:39:27-73
+56            </intent-filter>
+57        </activity>
+58        <activity
+58-->D:\Aincrad\Development\AincradLauncher\app\src\main\AndroidManifest.xml:43:9-47:69
+59            android:name="com.aincrad.launcher.SettingsActivity"
+59-->D:\Aincrad\Development\AincradLauncher\app\src\main\AndroidManifest.xml:44:13-45
+60            android:exported="false"
+60-->D:\Aincrad\Development\AincradLauncher\app\src\main\AndroidManifest.xml:45:13-37
+61            android:label="Configurações"
+61-->D:\Aincrad\Development\AincradLauncher\app\src\main\AndroidManifest.xml:46:13-42
+62            android:theme="@style/Theme.AincradLauncher.Settings" />
+62-->D:\Aincrad\Development\AincradLauncher\app\src\main\AndroidManifest.xml:47:13-66
+63        <activity
+63-->D:\Aincrad\Development\AincradLauncher\app\src\main\AndroidManifest.xml:49:9-53:69
+64            android:name="com.aincrad.launcher.WhatsNewActivity"
+64-->D:\Aincrad\Development\AincradLauncher\app\src\main\AndroidManifest.xml:50:13-45
+65            android:exported="false"
+65-->D:\Aincrad\Development\AincradLauncher\app\src\main\AndroidManifest.xml:51:13-37
+66            android:label="Novidades v3.00"
+66-->D:\Aincrad\Development\AincradLauncher\app\src\main\AndroidManifest.xml:52:13-44
+67            android:theme="@style/Theme.AincradLauncher.Settings" />
+67-->D:\Aincrad\Development\AincradLauncher\app\src\main\AndroidManifest.xml:53:13-66
+68
+69        <service
+69-->D:\Aincrad\Development\AincradLauncher\app\src\main\AndroidManifest.xml:55:9-63:19
+70            android:name="com.aincrad.launcher.media.MediaNotificationListenerService"
+70-->D:\Aincrad\Development\AincradLauncher\app\src\main\AndroidManifest.xml:56:13-67
+71            android:exported="true"
+71-->D:\Aincrad\Development\AincradLauncher\app\src\main\AndroidManifest.xml:57:13-36
+72            android:label="Aincrad Mídia HUD"
+72-->D:\Aincrad\Development\AincradLauncher\app\src\main\AndroidManifest.xml:58:13-46
+73            android:permission="android.permission.BIND_NOTIFICATION_LISTENER_SERVICE" >
+73-->D:\Aincrad\Development\AincradLauncher\app\src\main\AndroidManifest.xml:59:13-87
+74            <intent-filter>
+74-->D:\Aincrad\Development\AincradLauncher\app\src\main\AndroidManifest.xml:60:13-62:29
+75                <action android:name="android.service.notification.NotificationListenerService" />
+75-->D:\Aincrad\Development\AincradLauncher\app\src\main\AndroidManifest.xml:61:17-99
+75-->D:\Aincrad\Development\AincradLauncher\app\src\main\AndroidManifest.xml:61:25-96
+76            </intent-filter>
+77        </service>
+78        <service
+78-->D:\Aincrad\Development\AincradLauncher\app\src\main\AndroidManifest.xml:65:9-76:19
+79            android:name="com.aincrad.launcher.service.ScreenLockAccessibilityService"
+79-->D:\Aincrad\Development\AincradLauncher\app\src\main\AndroidManifest.xml:66:13-67
+80            android:exported="true"
+80-->D:\Aincrad\Development\AincradLauncher\app\src\main\AndroidManifest.xml:67:13-36
+81            android:label="Aincrad Bloqueio de Tela"
+81-->D:\Aincrad\Development\AincradLauncher\app\src\main\AndroidManifest.xml:68:13-53
+82            android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE" >
+82-->D:\Aincrad\Development\AincradLauncher\app\src\main\AndroidManifest.xml:69:13-79
+83            <intent-filter>
+83-->D:\Aincrad\Development\AincradLauncher\app\src\main\AndroidManifest.xml:70:13-72:29
+84                <action android:name="android.accessibilityservice.AccessibilityService" />
+84-->D:\Aincrad\Development\AincradLauncher\app\src\main\AndroidManifest.xml:71:17-92
+84-->D:\Aincrad\Development\AincradLauncher\app\src\main\AndroidManifest.xml:71:25-89
+85            </intent-filter>
+86
+87            <meta-data
+87-->D:\Aincrad\Development\AincradLauncher\app\src\main\AndroidManifest.xml:73:13-75:69
+88                android:name="android.accessibilityservice"
+88-->D:\Aincrad\Development\AincradLauncher\app\src\main\AndroidManifest.xml:74:17-60
+89                android:resource="@xml/accessibility_lock_config" />
+89-->D:\Aincrad\Development\AincradLauncher\app\src\main\AndroidManifest.xml:75:17-66
+90        </service>
+91
+92        <provider
+92-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\HOME\.gradle\caches\9.6.0\transforms\6c5dc0176046dbc28c47474bd0887d4c\transformed\profileinstaller-1.3.0\AndroidManifest.xml:24:9-32:20
+93            android:name="androidx.startup.InitializationProvider"
+93-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\HOME\.gradle\caches\9.6.0\transforms\6c5dc0176046dbc28c47474bd0887d4c\transformed\profileinstaller-1.3.0\AndroidManifest.xml:25:13-67
+94            android:authorities="com.aincrad.launcher.androidx-startup"
+94-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\HOME\.gradle\caches\9.6.0\transforms\6c5dc0176046dbc28c47474bd0887d4c\transformed\profileinstaller-1.3.0\AndroidManifest.xml:26:13-68
+95            android:exported="false" >
+95-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\HOME\.gradle\caches\9.6.0\transforms\6c5dc0176046dbc28c47474bd0887d4c\transformed\profileinstaller-1.3.0\AndroidManifest.xml:27:13-37
+96            <meta-data
+96-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\HOME\.gradle\caches\9.6.0\transforms\6c5dc0176046dbc28c47474bd0887d4c\transformed\profileinstaller-1.3.0\AndroidManifest.xml:29:13-31:52
+97                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+97-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\HOME\.gradle\caches\9.6.0\transforms\6c5dc0176046dbc28c47474bd0887d4c\transformed\profileinstaller-1.3.0\AndroidManifest.xml:30:17-85
+98                android:value="androidx.startup" />
+98-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\HOME\.gradle\caches\9.6.0\transforms\6c5dc0176046dbc28c47474bd0887d4c\transformed\profileinstaller-1.3.0\AndroidManifest.xml:31:17-49
+99        </provider>
+100
+101        <receiver
+101-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\HOME\.gradle\caches\9.6.0\transforms\6c5dc0176046dbc28c47474bd0887d4c\transformed\profileinstaller-1.3.0\AndroidManifest.xml:34:9-52:20
+102            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+102-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\HOME\.gradle\caches\9.6.0\transforms\6c5dc0176046dbc28c47474bd0887d4c\transformed\profileinstaller-1.3.0\AndroidManifest.xml:35:13-76
+103            android:directBootAware="false"
+103-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\HOME\.gradle\caches\9.6.0\transforms\6c5dc0176046dbc28c47474bd0887d4c\transformed\profileinstaller-1.3.0\AndroidManifest.xml:36:13-44
+104            android:enabled="true"
+104-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\HOME\.gradle\caches\9.6.0\transforms\6c5dc0176046dbc28c47474bd0887d4c\transformed\profileinstaller-1.3.0\AndroidManifest.xml:37:13-35
+105            android:exported="true"
+105-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\HOME\.gradle\caches\9.6.0\transforms\6c5dc0176046dbc28c47474bd0887d4c\transformed\profileinstaller-1.3.0\AndroidManifest.xml:38:13-36
+106            android:permission="android.permission.DUMP" >
+106-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\HOME\.gradle\caches\9.6.0\transforms\6c5dc0176046dbc28c47474bd0887d4c\transformed\profileinstaller-1.3.0\AndroidManifest.xml:39:13-57
+107            <intent-filter>
+107-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\HOME\.gradle\caches\9.6.0\transforms\6c5dc0176046dbc28c47474bd0887d4c\transformed\profileinstaller-1.3.0\AndroidManifest.xml:40:13-42:29
+108                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+108-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\HOME\.gradle\caches\9.6.0\transforms\6c5dc0176046dbc28c47474bd0887d4c\transformed\profileinstaller-1.3.0\AndroidManifest.xml:41:17-91
+108-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\HOME\.gradle\caches\9.6.0\transforms\6c5dc0176046dbc28c47474bd0887d4c\transformed\profileinstaller-1.3.0\AndroidManifest.xml:41:25-88
+109            </intent-filter>
+110            <intent-filter>
+110-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\HOME\.gradle\caches\9.6.0\transforms\6c5dc0176046dbc28c47474bd0887d4c\transformed\profileinstaller-1.3.0\AndroidManifest.xml:43:13-45:29
+111                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+111-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\HOME\.gradle\caches\9.6.0\transforms\6c5dc0176046dbc28c47474bd0887d4c\transformed\profileinstaller-1.3.0\AndroidManifest.xml:44:17-85
+111-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\HOME\.gradle\caches\9.6.0\transforms\6c5dc0176046dbc28c47474bd0887d4c\transformed\profileinstaller-1.3.0\AndroidManifest.xml:44:25-82
+112            </intent-filter>
+113            <intent-filter>
+113-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\HOME\.gradle\caches\9.6.0\transforms\6c5dc0176046dbc28c47474bd0887d4c\transformed\profileinstaller-1.3.0\AndroidManifest.xml:46:13-48:29
+114                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+114-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\HOME\.gradle\caches\9.6.0\transforms\6c5dc0176046dbc28c47474bd0887d4c\transformed\profileinstaller-1.3.0\AndroidManifest.xml:47:17-88
+114-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\HOME\.gradle\caches\9.6.0\transforms\6c5dc0176046dbc28c47474bd0887d4c\transformed\profileinstaller-1.3.0\AndroidManifest.xml:47:25-85
+115            </intent-filter>
+116            <intent-filter>
+116-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\HOME\.gradle\caches\9.6.0\transforms\6c5dc0176046dbc28c47474bd0887d4c\transformed\profileinstaller-1.3.0\AndroidManifest.xml:49:13-51:29
+117                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+117-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\HOME\.gradle\caches\9.6.0\transforms\6c5dc0176046dbc28c47474bd0887d4c\transformed\profileinstaller-1.3.0\AndroidManifest.xml:50:17-95
+117-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\HOME\.gradle\caches\9.6.0\transforms\6c5dc0176046dbc28c47474bd0887d4c\transformed\profileinstaller-1.3.0\AndroidManifest.xml:50:25-92
+118            </intent-filter>
+119        </receiver>
+120    </application>
+121
+122</manifest>

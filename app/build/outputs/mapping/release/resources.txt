@@ -1,0 +1,378 @@
+attr:fastScrollEnabled:2130771969 reachable from int[] androidx.recyclerview.R$styleable.RecyclerView
+attr:fastScrollHorizontalThumbDrawable:2130771970 reachable from int[] androidx.recyclerview.R$styleable.RecyclerView
+attr:fastScrollHorizontalTrackDrawable:2130771971 reachable from int[] androidx.recyclerview.R$styleable.RecyclerView
+attr:fastScrollVerticalThumbDrawable:2130771972 reachable from int[] androidx.recyclerview.R$styleable.RecyclerView
+attr:fastScrollVerticalTrackDrawable:2130771973 reachable from int[] androidx.recyclerview.R$styleable.RecyclerView
+attr:layoutManager:2130771987 reachable from int[] androidx.recyclerview.R$styleable.RecyclerView
+attr:recyclerViewStyle:2130771990 reachable from from dex
+attr:reverseLayout:2130771991 reachable from int[] androidx.recyclerview.R$styleable.RecyclerView
+attr:spanCount:2130771993 reachable from int[] androidx.recyclerview.R$styleable.RecyclerView
+attr:stackFromEnd:2130771994 reachable from int[] androidx.recyclerview.R$styleable.RecyclerView
+color:accent_primary:2130837504 reachable from res/layout/activity_main.xml
+color:danger_soft:2130837509 reachable from res/layout/activity_main.xml
+color:divider_hairline:2130837510 reachable from res/layout/activity_main.xml
+color:on_surface_primary:2130837517 reachable from style:Theme_AincradLauncher_Settings:2131296262
+color:on_surface_secondary:2130837518 reachable from style:Theme_AincradLauncher_Settings:2131296262
+color:overlay_backdrop:2130837519 reachable from res/layout/activity_main.xml
+color:status_active:2130837520 reachable from res/layout/activity_settings.xml
+color:status_pending:2130837521 reachable from res/layout/activity_main.xml
+color:surface_elevated:2130837522 reachable from res/drawable/bg_popup_card.xml
+color:surface_primary:2130837523 reachable from style:Theme_AincradLauncher_Settings:2131296262
+dimen:fastscroll_default_thickness:2130903047 reachable from from dex
+dimen:fastscroll_margin:2130903048 reachable from from dex
+dimen:fastscroll_minimum_range:2130903049 reachable from from dex
+drawable:bg_chip_selected:2130968576 reachable from res/layout/activity_settings.xml
+drawable:bg_chip_unselected:2130968577 reachable from res/layout/activity_settings.xml
+drawable:bg_dot_circle:2130968578 reachable from res/layout/activity_main.xml
+drawable:bg_notif_badge:2130968579 reachable from res/layout/item_app.xml
+drawable:bg_popup_card:2130968580 reachable from res/layout/activity_main.xml
+drawable:bg_scrim:2130968581 reachable from res/layout/activity_main.xml
+drawable:bg_search_bar:2130968582 reachable from res/layout/activity_main.xml
+drawable:bg_settings_card:2130968583 reachable from res/layout/activity_settings.xml
+drawable:ic_back:2130968584 reachable from res/layout/activity_settings.xml
+drawable:ic_folder:2130968591 reachable from from dex
+drawable:ic_launcher:2130968592 reachable from AndroidManifest.xml
+drawable:ic_music_note:2130968593 reachable from res/layout/activity_main.xml
+drawable:ic_pause:2130968594 reachable from from dex
+drawable:ic_play:2130968595 reachable from res/layout/activity_main.xml
+drawable:ic_search:2130968596 reachable from res/layout/activity_main.xml
+drawable:ic_settings:2130968597 reachable from from dex
+drawable:ic_settings_clock:2130968598 reachable from res/layout/activity_settings.xml
+drawable:ic_settings_gesture:2130968599 reachable from res/layout/activity_settings.xml
+drawable:ic_settings_hidden:2130968600 reachable from res/layout/activity_settings.xml
+drawable:ic_settings_home:2130968601 reachable from res/layout/activity_settings.xml
+drawable:ic_settings_icons:2130968602 reachable from res/layout/activity_settings.xml
+drawable:ic_settings_notif:2130968603 reachable from res/layout/activity_settings.xml
+drawable:ic_settings_palette:2130968604 reachable from res/layout/activity_settings.xml
+drawable:ic_settings_speed:2130968605 reachable from res/layout/activity_settings.xml
+drawable:ic_settings_usage:2130968606 reachable from res/layout/activity_settings.xml
+drawable:ic_settings_wallpaper:2130968607 reachable from res/layout/activity_settings.xml
+drawable:ic_settings_widgets:2130968608 reachable from res/layout/activity_settings.xml
+drawable:ic_skip_next:2130968609 reachable from res/layout/activity_main.xml
+id:accessibility_action_clickable_span:2131034112 reachable from from dex
+id:accessibility_custom_action_0:2131034113 reachable from int androidx.core.R$id.accessibility_custom_action_0
+id:accessibility_custom_action_1:2131034114 reachable from int androidx.core.R$id.accessibility_custom_action_1
+id:accessibility_custom_action_10:2131034115 reachable from int androidx.core.R$id.accessibility_custom_action_10
+id:accessibility_custom_action_11:2131034116 reachable from int androidx.core.R$id.accessibility_custom_action_11
+id:accessibility_custom_action_12:2131034117 reachable from int androidx.core.R$id.accessibility_custom_action_12
+id:accessibility_custom_action_13:2131034118 reachable from int androidx.core.R$id.accessibility_custom_action_13
+id:accessibility_custom_action_14:2131034119 reachable from int androidx.core.R$id.accessibility_custom_action_14
+id:accessibility_custom_action_15:2131034120 reachable from int androidx.core.R$id.accessibility_custom_action_15
+id:accessibility_custom_action_16:2131034121 reachable from int androidx.core.R$id.accessibility_custom_action_16
+id:accessibility_custom_action_17:2131034122 reachable from int androidx.core.R$id.accessibility_custom_action_17
+id:accessibility_custom_action_18:2131034123 reachable from int androidx.core.R$id.accessibility_custom_action_18
+id:accessibility_custom_action_19:2131034124 reachable from int androidx.core.R$id.accessibility_custom_action_19
+id:accessibility_custom_action_2:2131034125 reachable from int androidx.core.R$id.accessibility_custom_action_2
+id:accessibility_custom_action_20:2131034126 reachable from int androidx.core.R$id.accessibility_custom_action_20
+id:accessibility_custom_action_21:2131034127 reachable from int androidx.core.R$id.accessibility_custom_action_21
+id:accessibility_custom_action_22:2131034128 reachable from int androidx.core.R$id.accessibility_custom_action_22
+id:accessibility_custom_action_23:2131034129 reachable from int androidx.core.R$id.accessibility_custom_action_23
+id:accessibility_custom_action_24:2131034130 reachable from int androidx.core.R$id.accessibility_custom_action_24
+id:accessibility_custom_action_25:2131034131 reachable from int androidx.core.R$id.accessibility_custom_action_25
+id:accessibility_custom_action_26:2131034132 reachable from int androidx.core.R$id.accessibility_custom_action_26
+id:accessibility_custom_action_27:2131034133 reachable from int androidx.core.R$id.accessibility_custom_action_27
+id:accessibility_custom_action_28:2131034134 reachable from int androidx.core.R$id.accessibility_custom_action_28
+id:accessibility_custom_action_29:2131034135 reachable from int androidx.core.R$id.accessibility_custom_action_29
+id:accessibility_custom_action_3:2131034136 reachable from int androidx.core.R$id.accessibility_custom_action_3
+id:accessibility_custom_action_30:2131034137 reachable from int androidx.core.R$id.accessibility_custom_action_30
+id:accessibility_custom_action_31:2131034138 reachable from int androidx.core.R$id.accessibility_custom_action_31
+id:accessibility_custom_action_4:2131034139 reachable from int androidx.core.R$id.accessibility_custom_action_4
+id:accessibility_custom_action_5:2131034140 reachable from int androidx.core.R$id.accessibility_custom_action_5
+id:accessibility_custom_action_6:2131034141 reachable from int androidx.core.R$id.accessibility_custom_action_6
+id:accessibility_custom_action_7:2131034142 reachable from int androidx.core.R$id.accessibility_custom_action_7
+id:accessibility_custom_action_8:2131034143 reachable from int androidx.core.R$id.accessibility_custom_action_8
+id:accessibility_custom_action_9:2131034144 reachable from int androidx.core.R$id.accessibility_custom_action_9
+id:btnBackSettings:2131034152 reachable from res/layout/activity_settings.xml
+id:btnClearSearch:2131034153 reachable from res/layout/activity_main.xml
+id:btnCloseSearch:2131034154 reachable from res/layout/activity_main.xml
+id:btnDismissMediaPermission:2131034155 reachable from res/layout/activity_main.xml
+id:btnDismissUsageBreaker:2131034156 reachable from res/layout/activity_main.xml
+id:btnExploreWhatsNew:2131034157 reachable from res/layout/activity_whats_new.xml
+id:btnGalleryWallpaper:2131034158 reachable from res/layout/activity_settings.xml
+id:btnMediaNext:2131034159 reachable from res/layout/activity_main.xml
+id:btnMediaNotificationAccess:2131034160 reachable from res/layout/activity_settings.xml
+id:btnMediaPlayPause:2131034161 reachable from res/layout/activity_main.xml
+id:btnPopupAppInfo:2131034162 reachable from res/layout/activity_main.xml
+id:btnPopupFavorite:2131034163 reachable from res/layout/activity_main.xml
+id:btnPopupFolder:2131034164 reachable from res/layout/activity_main.xml
+id:btnPopupHide:2131034165 reachable from res/layout/activity_main.xml
+id:btnQuickThemeAincrad:2131034166 reachable from res/layout/activity_settings.xml
+id:btnQuickThemeDunes:2131034167 reachable from res/layout/activity_settings.xml
+id:btnQuickThemeNiagara:2131034168 reachable from res/layout/activity_settings.xml
+id:btnQuickThemeSakura:2131034169 reachable from res/layout/activity_settings.xml
+id:btnSelectClockStyle:2131034170 reachable from res/layout/activity_settings.xml
+id:btnSelectFontStyle:2131034171 reachable from res/layout/activity_settings.xml
+id:btnSelectIconPack:2131034172 reachable from res/layout/activity_settings.xml
+id:btnSelectIconStyle:2131034173 reachable from res/layout/activity_settings.xml
+id:btnSelectStackWidgets:2131034174 reachable from res/layout/activity_settings.xml
+id:btnSelectTheme:2131034175 reachable from res/layout/activity_settings.xml
+id:btnSetDefaultLauncher:2131034176 reachable from res/layout/activity_settings.xml
+id:btnSystemWallpaper:2131034177 reachable from res/layout/activity_settings.xml
+id:btnToggleHideStatusBar:2131034178 reachable from res/layout/activity_settings.xml
+id:btnToggleInlineNotif:2131034179 reachable from res/layout/activity_settings.xml
+id:btnToggleMediaWidget:2131034180 reachable from res/layout/activity_settings.xml
+id:btnToggleUsageBreaker:2131034181 reachable from res/layout/activity_settings.xml
+id:btnToolAlarm:2131034182 reachable from res/layout/activity_main.xml
+id:btnToolCamera:2131034183 reachable from res/layout/activity_main.xml
+id:btnToolEditStack:2131034184 reachable from res/layout/activity_main.xml
+id:btnToolSettings:2131034185 reachable from res/layout/activity_main.xml
+id:btnUsageBreakerApps:2131034186 reachable from res/layout/activity_settings.xml
+id:btnUsageBreakerTime:2131034187 reachable from res/layout/activity_settings.xml
+id:btnWallAincrad:2131034188 reachable from res/layout/activity_settings.xml
+id:btnWallDusk:2131034189 reachable from res/layout/activity_settings.xml
+id:btnWallGlacier:2131034190 reachable from res/layout/activity_settings.xml
+id:btnWallMonochromeDunes:2131034191 reachable from res/layout/activity_settings.xml
+id:btnWallObsidian:2131034192 reachable from res/layout/activity_settings.xml
+id:btnWebSearch:2131034193 reachable from res/layout/activity_main.xml
+id:calcCard:2131034194 reachable from res/layout/activity_main.xml
+id:chipDoubleTapAllApps:2131034195 reachable from res/layout/activity_settings.xml
+id:chipDoubleTapSearch:2131034196 reachable from res/layout/activity_settings.xml
+id:dividerLine:2131034199 reachable from res/layout/activity_main.xml
+id:dotStack0:2131034200 reachable from res/layout/activity_main.xml
+id:dotStack1:2131034201 reachable from res/layout/activity_main.xml
+id:dotStack2:2131034202 reachable from res/layout/activity_main.xml
+id:dotStack3:2131034203 reachable from res/layout/activity_main.xml
+id:dotWrap0:2131034204 reachable from res/layout/activity_main.xml
+id:dotWrap1:2131034205 reachable from res/layout/activity_main.xml
+id:dotWrap2:2131034206 reachable from res/layout/activity_main.xml
+id:dotWrap3:2131034207 reachable from res/layout/activity_main.xml
+id:etSearch:2131034209 reachable from res/layout/activity_main.xml
+id:folderAppsContainer:2131034210 reachable from res/layout/activity_main.xml
+id:folderPopupOverlay:2131034211 reachable from res/layout/activity_main.xml
+id:headerContainer:2131034213 reachable from res/layout/activity_main.xml
+id:hiddenAppsContainer:2131034214 reachable from res/layout/activity_settings.xml
+id:homeContent:2131034216 reachable from res/layout/activity_main.xml
+id:is_pooling_container_tag:2131034220 reachable from from dex
+id:ivAppIcon:2131034223 reachable from res/layout/item_app.xml
+id:ivMediaArt:2131034224 reachable from res/layout/activity_main.xml
+id:ivPopupIcon:2131034225 reachable from res/layout/activity_main.xml
+id:launcherWallpaperView:2131034226 reachable from res/layout/activity_main.xml
+id:leftAlphabetTouchZone:2131034227 reachable from res/layout/activity_main.xml
+id:mediaHudCard:2131034230 reachable from res/layout/activity_main.xml
+id:mediaPermissionPill:2131034231 reachable from res/layout/activity_main.xml
+id:mediaProgressBar:2131034232 reachable from res/layout/activity_main.xml
+id:multiClockView:2131034233 reachable from res/layout/activity_main.xml
+id:panelAnimation:2131034238 reachable from res/layout/activity_settings.xml
+id:panelGestures:2131034239 reachable from res/layout/activity_settings.xml
+id:panelHidden:2131034240 reachable from res/layout/activity_settings.xml
+id:panelIcons:2131034241 reachable from res/layout/activity_settings.xml
+id:panelNotifications:2131034242 reachable from res/layout/activity_settings.xml
+id:panelRoot:2131034243 reachable from res/layout/activity_settings.xml
+id:panelThemes:2131034244 reachable from res/layout/activity_settings.xml
+id:panelTypography:2131034245 reachable from res/layout/activity_settings.xml
+id:panelUsage:2131034246 reachable from res/layout/activity_settings.xml
+id:panelWallpaper:2131034247 reachable from res/layout/activity_settings.xml
+id:panelWidgets:2131034248 reachable from res/layout/activity_settings.xml
+id:pooling_container_listener_holder_tag:2131034249 reachable from from dex
+id:popupCard:2131034250 reachable from res/layout/activity_main.xml
+id:popupOverlay:2131034251 reachable from res/layout/activity_main.xml
+id:popupShortcutsContainer:2131034252 reachable from res/layout/activity_main.xml
+id:previewLiveClock:2131034253 reachable from res/layout/activity_settings.xml
+id:previewQuickAincrad:2131034254 reachable from res/layout/activity_settings.xml
+id:previewQuickDunes:2131034255 reachable from res/layout/activity_settings.xml
+id:previewQuickNiagara:2131034256 reachable from res/layout/activity_settings.xml
+id:previewQuickSakura:2131034257 reachable from res/layout/activity_settings.xml
+id:rootContainer:2131034260 reachable from res/layout/activity_main.xml
+id:rowAnimation:2131034261 reachable from res/layout/activity_settings.xml
+id:rowGestures:2131034262 reachable from res/layout/activity_settings.xml
+id:rowHidden:2131034263 reachable from res/layout/activity_settings.xml
+id:rowIcons:2131034264 reachable from res/layout/activity_settings.xml
+id:rowNotifications:2131034265 reachable from res/layout/activity_settings.xml
+id:rowThemes:2131034266 reachable from res/layout/activity_settings.xml
+id:rowTypography:2131034267 reachable from res/layout/activity_settings.xml
+id:rowUsage:2131034268 reachable from res/layout/activity_settings.xml
+id:rowWallpaper:2131034269 reachable from res/layout/activity_settings.xml
+id:rowWidgets:2131034270 reachable from res/layout/activity_settings.xml
+id:rvApps:2131034271 reachable from res/layout/activity_main.xml
+id:rvSearchResults:2131034272 reachable from res/layout/activity_main.xml
+id:scrimOverlay:2131034273 reachable from res/layout/activity_main.xml
+id:searchOverlay:2131034274 reachable from res/layout/activity_main.xml
+id:seekDrawerAnimMs:2131034275 reachable from res/layout/activity_settings.xml
+id:seekScrim:2131034276 reachable from res/layout/activity_settings.xml
+id:settingsContentFrame:2131034277 reachable from res/layout/activity_settings.xml
+id:settingsRoot:2131034278 reachable from res/layout/activity_settings.xml
+id:settingsTopBar:2131034279 reachable from res/layout/activity_settings.xml
+id:stackPageMedia:2131034280 reachable from res/layout/activity_main.xml
+id:stackPageNotes:2131034281 reachable from res/layout/activity_main.xml
+id:stackPageSummary:2131034282 reachable from res/layout/activity_main.xml
+id:stackPageTools:2131034283 reachable from res/layout/activity_main.xml
+id:tag_accessibility_actions:2131034284 reachable from from dex
+id:tag_accessibility_clickable_spans:2131034285 reachable from from dex
+id:tag_accessibility_heading:2131034286 reachable from from dex
+id:tag_accessibility_pane_title:2131034287 reachable from from dex
+id:tag_on_apply_window_listener:2131034288 reachable from from dex
+id:tag_screen_reader_focusable:2131034291 reachable from from dex
+id:tag_state_description:2131034292 reachable from from dex
+id:tag_window_insets_animation_callback:2131034296 reachable from from dex
+id:tvAppName:2131034301 reachable from res/layout/item_app.xml
+id:tvAppNotifPreview:2131034302 reachable from res/layout/item_app.xml
+id:tvBackToFav:2131034303 reachable from res/layout/activity_main.xml
+id:tvCalcExpr:2131034304 reachable from res/layout/activity_main.xml
+id:tvCalcResult:2131034305 reachable from res/layout/activity_main.xml
+id:tvCurrentClockStyle:2131034306 reachable from res/layout/activity_settings.xml
+id:tvCurrentFontStyle:2131034307 reachable from res/layout/activity_settings.xml
+id:tvCurrentIconPack:2131034308 reachable from res/layout/activity_settings.xml
+id:tvCurrentIconStyle:2131034309 reachable from res/layout/activity_settings.xml
+id:tvCurrentTheme:2131034310 reachable from res/layout/activity_settings.xml
+id:tvDateLine:2131034311 reachable from res/layout/activity_main.xml
+id:tvDefaultStatus:2131034312 reachable from res/layout/activity_settings.xml
+id:tvDefaultSubtitle:2131034313 reachable from res/layout/activity_settings.xml
+id:tvDrawerAnimValue:2131034314 reachable from res/layout/activity_settings.xml
+id:tvFolderPopupTitle:2131034315 reachable from res/layout/activity_main.xml
+id:tvHiddenCount:2131034316 reachable from res/layout/activity_settings.xml
+id:tvMediaArtist:2131034317 reachable from res/layout/activity_main.xml
+id:tvMediaPermissionPrompt:2131034318 reachable from res/layout/activity_main.xml
+id:tvMediaPermissionStatus:2131034319 reachable from res/layout/activity_settings.xml
+id:tvMediaTitle:2131034320 reachable from res/layout/activity_main.xml
+id:tvMediaWidgetStatus:2131034321 reachable from res/layout/activity_settings.xml
+id:tvNoteContent:2131034322 reachable from res/layout/activity_main.xml
+id:tvNoteTitle:2131034323 reachable from res/layout/activity_main.xml
+id:tvNotifBadge:2131034324 reachable from res/layout/item_app.xml
+id:tvPopupTitle:2131034325 reachable from res/layout/activity_main.xml
+id:tvScrimValue:2131034326 reachable from res/layout/activity_settings.xml
+id:tvSearchSectionLabel:2131034327 reachable from res/layout/activity_main.xml
+id:tvSectionLabel:2131034328 reachable from res/layout/activity_main.xml
+id:tvSettingsTitle:2131034329 reachable from res/layout/activity_settings.xml
+id:tvSettingsVersion:2131034330 reachable from res/layout/activity_settings.xml
+id:tvSubAnimation:2131034331 reachable from res/layout/activity_settings.xml
+id:tvSubHidden:2131034332 reachable from res/layout/activity_settings.xml
+id:tvSubIcons:2131034333 reachable from res/layout/activity_settings.xml
+id:tvSubNotifications:2131034334 reachable from res/layout/activity_settings.xml
+id:tvSubTypography:2131034335 reachable from res/layout/activity_settings.xml
+id:tvSubUsage:2131034336 reachable from res/layout/activity_settings.xml
+id:tvSubWallpaper:2131034337 reachable from res/layout/activity_settings.xml
+id:tvSubWidgets:2131034338 reachable from res/layout/activity_settings.xml
+id:tvSummaryGreeting:2131034339 reachable from res/layout/activity_main.xml
+id:tvSummarySub:2131034340 reachable from res/layout/activity_main.xml
+id:tvUsageBreakerStatus:2131034341 reachable from res/layout/activity_settings.xml
+id:tvUsageBreakerText:2131034342 reachable from res/layout/activity_main.xml
+id:tvWebSearchLabel:2131034343 reachable from res/layout/activity_main.xml
+id:tvWhatsNewBadge:2131034344 reachable from res/layout/activity_whats_new.xml
+id:tvWhatsNewSubtitle:2131034345 reachable from res/layout/activity_whats_new.xml
+id:tvWhatsNewTitle:2131034346 reachable from res/layout/activity_whats_new.xml
+id:usageBreakerBanner:2131034347 reachable from res/layout/activity_main.xml
+id:vFavDot:2131034348 reachable from res/layout/item_app.xml
+id:waveAlphabet:2131034350 reachable from res/layout/activity_main.xml
+id:whatsNewCardsContainer:2131034351 reachable from res/layout/activity_whats_new.xml
+id:whatsNewRoot:2131034352 reachable from res/layout/activity_whats_new.xml
+id:widgetStackContainer:2131034353 reachable from res/layout/activity_main.xml
+id:widgetStackDots:2131034354 reachable from res/layout/activity_main.xml
+id:widgetStackFrame:2131034355 reachable from res/layout/activity_main.xml
+id:wnCard1:2131034356 reachable from res/layout/activity_whats_new.xml
+id:wnCard2:2131034357 reachable from res/layout/activity_whats_new.xml
+id:wnCard3:2131034358 reachable from res/layout/activity_whats_new.xml
+id:wnCard4:2131034359 reachable from res/layout/activity_whats_new.xml
+id:wnCard5:2131034360 reachable from res/layout/activity_whats_new.xml
+layout:activity_main:2131165184 reachable from from dex
+layout:activity_settings:2131165185 reachable from from dex
+layout:activity_whats_new:2131165186 reachable from from dex
+layout:item_app:2131165190 reachable from from dex
+string:accessibility_lock_desc:2131230720 reachable from res/xml/accessibility_lock_config.xml
+string:androidx_startup:2131230721 reachable from from dex
+style:Theme_AincradLauncher:2131296261 reachable from AndroidManifest.xml
+style:Theme_AincradLauncher_Settings:2131296262 reachable from AndroidManifest.xml
+xml:accessibility_lock_config:2131427328 reachable from AndroidManifest.xml
+attr:alpha:2130771968 is not reachable.
+attr:font:2130771974 is not reachable.
+attr:fontProviderAuthority:2130771975 is not reachable.
+attr:fontProviderCerts:2130771976 is not reachable.
+attr:fontProviderFallbackQuery:2130771977 is not reachable.
+attr:fontProviderFetchStrategy:2130771978 is not reachable.
+attr:fontProviderFetchTimeout:2130771979 is not reachable.
+attr:fontProviderPackage:2130771980 is not reachable.
+attr:fontProviderQuery:2130771981 is not reachable.
+attr:fontProviderSystemFontFamily:2130771982 is not reachable.
+attr:fontStyle:2130771983 is not reachable.
+attr:fontVariationSettings:2130771984 is not reachable.
+attr:fontWeight:2130771985 is not reachable.
+attr:lStar:2130771986 is not reachable.
+attr:nestedScrollViewStyle:2130771988 is not reachable.
+attr:queryPatterns:2130771989 is not reachable.
+attr:shortcutMatchRequired:2130771992 is not reachable.
+attr:ttcIndex:2130771995 is not reachable.
+color:androidx_core_ripple_material_light:2130837505 is not reachable.
+color:androidx_core_secondary_text_default_material_light:2130837506 is not reachable.
+color:call_notification_answer_color:2130837507 is not reachable.
+color:call_notification_decline_color:2130837508 is not reachable.
+color:light_accent_primary:2130837511 is not reachable.
+color:light_divider_hairline:2130837512 is not reachable.
+color:light_on_surface_primary:2130837513 is not reachable.
+color:light_on_surface_secondary:2130837514 is not reachable.
+color:notification_action_color_filter:2130837515 is not reachable.
+color:notification_icon_bg_color:2130837516 is not reachable.
+dimen:compat_button_inset_horizontal_material:2130903040 is not reachable.
+dimen:compat_button_inset_vertical_material:2130903041 is not reachable.
+dimen:compat_button_padding_horizontal_material:2130903042 is not reachable.
+dimen:compat_button_padding_vertical_material:2130903043 is not reachable.
+dimen:compat_control_corner_material:2130903044 is not reachable.
+dimen:compat_notification_large_icon_max_height:2130903045 is not reachable.
+dimen:compat_notification_large_icon_max_width:2130903046 is not reachable.
+dimen:item_touch_helper_max_drag_scroll_per_frame:2130903050 is not reachable.
+dimen:item_touch_helper_swipe_escape_max_velocity:2130903051 is not reachable.
+dimen:item_touch_helper_swipe_escape_velocity:2130903052 is not reachable.
+dimen:notification_action_icon_size:2130903053 is not reachable.
+dimen:notification_action_text_size:2130903054 is not reachable.
+dimen:notification_big_circle_margin:2130903055 is not reachable.
+dimen:notification_content_margin_start:2130903056 is not reachable.
+dimen:notification_large_icon_height:2130903057 is not reachable.
+dimen:notification_large_icon_width:2130903058 is not reachable.
+dimen:notification_main_column_padding_top:2130903059 is not reachable.
+dimen:notification_media_narrow_margin:2130903060 is not reachable.
+dimen:notification_right_icon_size:2130903061 is not reachable.
+dimen:notification_right_side_padding_top:2130903062 is not reachable.
+dimen:notification_small_icon_background_padding:2130903063 is not reachable.
+dimen:notification_small_icon_size_as_large:2130903064 is not reachable.
+dimen:notification_subtext_size:2130903065 is not reachable.
+dimen:notification_top_pad:2130903066 is not reachable.
+dimen:notification_top_pad_large_text:2130903067 is not reachable.
+drawable:ic_call_answer:2130968585 is not reachable.
+drawable:ic_call_answer_low:2130968586 is not reachable.
+drawable:ic_call_answer_video:2130968587 is not reachable.
+drawable:ic_call_answer_video_low:2130968588 is not reachable.
+drawable:ic_call_decline:2130968589 is not reachable.
+drawable:ic_call_decline_low:2130968590 is not reachable.
+drawable:notification_action_background:2130968610 is not reachable.
+drawable:notification_bg:2130968611 is not reachable.
+drawable:notification_bg_low:2130968612 is not reachable.
+drawable:notification_bg_low_normal:2130968613 is not reachable.
+drawable:notification_bg_low_pressed:2130968614 is not reachable.
+drawable:notification_bg_normal:2130968615 is not reachable.
+drawable:notification_bg_normal_pressed:2130968616 is not reachable.
+drawable:notification_icon_background:2130968617 is not reachable.
+drawable:notification_oversize_large_icon_bg:2130968618 is not reachable.
+drawable:notification_template_icon_bg:2130968619 is not reachable.
+drawable:notification_template_icon_low_bg:2130968620 is not reachable.
+drawable:notification_tile_bg:2130968621 is not reachable.
+drawable:notify_panel_notification_icon_bg:2130968622 is not reachable.
+integer:status_bar_notification_info_maxnum:2131099648 is not reachable.
+layout:custom_dialog:2131165187 is not reachable.
+layout:ime_base_split_test_activity:2131165188 is not reachable.
+layout:ime_secondary_split_test_activity:2131165189 is not reachable.
+layout:notification_action:2131165191 is not reachable.
+layout:notification_action_tombstone:2131165192 is not reachable.
+layout:notification_template_custom_big:2131165193 is not reachable.
+layout:notification_template_icon_group:2131165194 is not reachable.
+layout:notification_template_part_chronometer:2131165195 is not reachable.
+layout:notification_template_part_time:2131165196 is not reachable.
+string:call_notification_answer_action:2131230722 is not reachable.
+string:call_notification_answer_video_action:2131230723 is not reachable.
+string:call_notification_decline_action:2131230724 is not reachable.
+string:call_notification_hang_up_action:2131230725 is not reachable.
+string:call_notification_incoming_text:2131230726 is not reachable.
+string:call_notification_ongoing_text:2131230727 is not reachable.
+string:call_notification_screening_text:2131230728 is not reachable.
+string:status_bar_notification_info_overflow:2131230729 is not reachable.
+style:TextAppearance_Compat_Notification:2131296256 is not reachable.
+style:TextAppearance_Compat_Notification_Info:2131296257 is not reachable.
+style:TextAppearance_Compat_Notification_Line2:2131296258 is not reachable.
+style:TextAppearance_Compat_Notification_Time:2131296259 is not reachable.
+style:TextAppearance_Compat_Notification_Title:2131296260 is not reachable.
+style:Widget_Compat_NotificationActionContainer:2131296263 is not reachable.
+style:Widget_Compat_NotificationActionText:2131296264 is not reachable.
+styleable:Capability:2131361792 is not reachable.
+styleable:ColorStateListItem:2131361793 is not reachable.
+styleable:FontFamily:2131361794 is not reachable.
+styleable:FontFamilyFont:2131361795 is not reachable.
+styleable:GradientColor:2131361796 is not reachable.
+styleable:GradientColorItem:2131361797 is not reachable.
+styleable:RecyclerView:2131361798 is not reachable.

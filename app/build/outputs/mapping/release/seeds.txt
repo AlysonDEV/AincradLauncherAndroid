@@ -1,0 +1,688 @@
+androidx.annotation.Keep
+androidx.lifecycle.ReflectiveGenericLifecycleObserver
+androidx.core.graphics.drawable.IconCompat
+android.support.v4.graphics.drawable.IconCompatParcelizer
+androidx.core.app.RemoteActionCompatParcelizer
+com.aincrad.launcher.MainActivity
+com.aincrad.launcher.media.MediaNotificationListenerService
+androidx.core.app.CoreComponentFactory
+androidx.profileinstaller.ProfileInstallerInitializer
+androidx.versionedparcelable.CustomVersionedParcelable
+androidx.lifecycle.CompositeGeneratedAdaptersObserver
+android.support.v4.app.RemoteActionCompatParcelizer
+com.aincrad.launcher.WhatsNewActivity
+androidx.lifecycle.DefaultLifecycleObserverAdapter
+androidx.lifecycle.SingleGeneratedAdapterObserver
+androidx.versionedparcelable.ParcelImpl
+androidx.core.app.RemoteActionCompat
+androidx.recyclerview.widget.LinearLayoutManager
+com.aincrad.launcher.ui.clock.MultiStyleClockView
+androidx.recyclerview.widget.StaggeredGridLayoutManager
+androidx.startup.InitializationProvider
+com.aincrad.launcher.SettingsActivity
+androidx.profileinstaller.ProfileInstallReceiver
+androidx.core.graphics.drawable.IconCompatParcelizer
+com.aincrad.launcher.ui.SwipeStackFrameLayout
+com.aincrad.launcher.service.ScreenLockAccessibilityService
+com.aincrad.launcher.ui.WaveAlphabetView
+androidx.recyclerview.widget.GridLayoutManager
+androidx.lifecycle.LifecycleCoroutineScopeImpl
+androidx.recyclerview.widget.RecyclerView
+com.aincrad.launcher.MainActivity: kotlinx.coroutines.Job wallpaperLoadJob
+androidx.concurrent.futures.AbstractResolvableFuture: java.lang.Object value
+com.aincrad.launcher.MainActivity: android.widget.TextView btnToolEditStack
+com.aincrad.launcher.SettingsActivity: android.widget.TextView tvSubNotifications
+com.aincrad.launcher.MainActivity: android.view.View dotWrap0
+com.aincrad.launcher.MainActivity: int topBreathingPx
+kotlinx.coroutines.scheduling.WorkQueue: java.lang.Object lastScheduledTask$volatile
+kotlinx.coroutines.internal.LockFreeTaskQueueCore: java.lang.Object _next$volatile
+com.aincrad.launcher.MainActivity: android.view.View stackPageSummary
+com.aincrad.launcher.MainActivity: android.widget.LinearLayout popupShortcutsContainer
+com.aincrad.launcher.SettingsActivity: android.view.View panelWidgets
+androidx.versionedparcelable.ParcelImpl: android.os.Parcelable$Creator CREATOR
+androidx.concurrent.futures.AbstractResolvableFuture: androidx.concurrent.futures.AbstractResolvableFuture$Listener listeners
+com.aincrad.launcher.MainActivity: android.view.View dividerLine
+com.aincrad.launcher.MainActivity: android.widget.ImageView ivMediaArt
+com.aincrad.launcher.MainActivity: com.aincrad.launcher.ui.clock.ClockStyle lastAppliedClockStyle
+com.aincrad.launcher.MainActivity: android.widget.TextView btnToolSettings
+com.aincrad.launcher.SettingsActivity: android.widget.TextView btnWallGlacier
+com.aincrad.launcher.MainActivity: java.util.List rawAllApps
+kotlinx.coroutines.scheduling.CoroutineScheduler$Worker: int workerCtl$volatile
+com.aincrad.launcher.MainActivity: android.view.View mediaPermissionPill
+com.aincrad.launcher.MainActivity: com.aincrad.launcher.data.IconCache iconCache
+com.aincrad.launcher.MainActivity: android.widget.TextView tvCalcExpr
+com.aincrad.launcher.SettingsActivity: android.view.View panelHidden
+com.aincrad.launcher.SettingsActivity: android.widget.TextView btnToggleHideStatusBar
+com.aincrad.launcher.MainActivity: android.widget.TextView btnPopupHide
+kotlinx.coroutines.scheduling.WorkQueue: int blockingTasksInBuffer$volatile
+kotlinx.coroutines.scheduling.WorkQueue: int consumerIndex$volatile
+com.aincrad.launcher.SettingsActivity: android.view.animation.DecelerateInterpolator navInterpolator
+com.aincrad.launcher.SettingsActivity: android.widget.LinearLayout hiddenAppsContainer
+com.aincrad.launcher.MainActivity: com.aincrad.launcher.ui.WaveAlphabetView waveAlphabet
+kotlinx.coroutines.DefaultExecutor: int debugStatus
+com.aincrad.launcher.SettingsActivity: android.view.View settingsRoot
+com.aincrad.launcher.MainActivity: android.view.View leftAlphabetTouchZone
+com.aincrad.launcher.MainActivity: android.widget.TextView tvSearchSectionLabel
+com.aincrad.launcher.MainActivity: java.util.List allApps
+com.aincrad.launcher.SettingsActivity: android.widget.TextView tvCurrentFontStyle
+com.aincrad.launcher.SettingsActivity: android.view.View panelGestures
+com.aincrad.launcher.MainActivity: com.aincrad.launcher.data.PrefsStore$IconStyle lastAppliedIconStyle
+com.aincrad.launcher.SettingsActivity: kotlinx.coroutines.CoroutineScope scope
+com.aincrad.launcher.SettingsActivity: android.widget.TextView tvMediaPermissionStatus
+com.aincrad.launcher.SettingsActivity: android.widget.TextView tvSubAnimation
+com.aincrad.launcher.MainActivity: android.widget.EditText etSearch
+kotlinx.coroutines.android.AndroidExceptionPreHandler: java.lang.Object _preHandler
+kotlinx.coroutines.scheduling.WorkQueue: int producerIndex$volatile
+androidx.recyclerview.widget.StaggeredGridLayoutManager$SavedState: android.os.Parcelable$Creator CREATOR
+com.aincrad.launcher.MainActivity: java.util.List fullDrawerItems
+com.aincrad.launcher.SettingsActivity: android.widget.SeekBar seekScrim
+com.aincrad.launcher.MainActivity: com.aincrad.launcher.data.IconPackManager iconPackManager
+com.aincrad.launcher.MainActivity: android.view.View dotWrap1
+com.aincrad.launcher.MainActivity: android.widget.TextView tvFolderPopupTitle
+com.aincrad.launcher.SettingsActivity: android.widget.TextView tvSubWallpaper
+com.aincrad.launcher.SettingsActivity: android.widget.TextView btnSelectStackWidgets
+com.aincrad.launcher.MainActivity: int currentStackPage
+com.aincrad.launcher.SettingsActivity: android.widget.TextView btnUsageBreakerApps
+com.aincrad.launcher.SettingsActivity: android.view.View panelNotifications
+com.aincrad.launcher.MainActivity: android.view.View folderPopupOverlay
+com.aincrad.launcher.MainActivity: android.widget.TextView tvSectionLabel
+com.aincrad.launcher.SettingsActivity: android.widget.TextView tvDefaultSubtitle
+com.aincrad.launcher.MainActivity: boolean showingAllApps
+kotlinx.coroutines.EventLoopImplBase: java.lang.Object _delayed$volatile
+kotlinx.coroutines.scheduling.CoroutineScheduler$Worker: int indexInArray
+com.aincrad.launcher.SettingsActivity: android.view.View currentPanel
+com.aincrad.launcher.MainActivity: android.view.View mediaHudCard
+kotlinx.coroutines.UndispatchedCoroutine: boolean threadLocalIsSet
+kotlinx.coroutines.scheduling.CoroutineScheduler: long controlState$volatile
+com.aincrad.launcher.MainActivity: java.text.SimpleDateFormat dateFormat
+kotlinx.coroutines.JobSupport$Finishing: java.lang.Object _exceptionsHolder$volatile
+com.aincrad.launcher.SettingsActivity: com.aincrad.launcher.data.AppRepository appRepository
+com.aincrad.launcher.SettingsActivity: android.widget.TextView btnGalleryWallpaper
+com.aincrad.launcher.MainActivity: java.lang.String appliedIconPack
+com.aincrad.launcher.SettingsActivity: android.widget.TextView btnToggleUsageBreaker
+com.aincrad.launcher.SettingsActivity: android.widget.TextView tvCurrentClockStyle
+com.aincrad.launcher.MainActivity: android.view.View dotStack1
+com.aincrad.launcher.MainActivity: android.view.View searchOverlay
+com.aincrad.launcher.MainActivity: android.graphics.drawable.GradientDrawable scrimDrawable
+com.aincrad.launcher.SettingsActivity: android.view.View panelRoot
+com.aincrad.launcher.MainActivity: android.view.View widgetStackContainer
+com.aincrad.launcher.MainActivity: android.view.View popupOverlay
+com.aincrad.launcher.SettingsActivity: android.widget.TextView tvUsageBreakerStatus
+com.aincrad.launcher.SettingsActivity: android.view.View panelIcons
+com.aincrad.launcher.SettingsActivity: android.widget.TextView tvCurrentIconStyle
+com.aincrad.launcher.SettingsActivity: android.widget.TextView btnMediaNotificationAccess
+com.aincrad.launcher.MainActivity: android.widget.TextView tvWebSearchLabel
+com.aincrad.launcher.SettingsActivity: com.aincrad.launcher.ui.clock.MultiStyleClockView previewLiveClock
+com.aincrad.launcher.MainActivity: android.widget.TextView btnPopupAppInfo
+com.aincrad.launcher.SettingsActivity: android.widget.SeekBar seekDrawerAnimMs
+com.aincrad.launcher.MainActivity: com.aincrad.launcher.MainActivity$timeTickReceiver$1 timeTickReceiver
+androidx.concurrent.futures.AbstractResolvableFuture$Waiter: java.lang.Thread thread
+com.aincrad.launcher.SettingsActivity: android.widget.TextView tvScrimValue
+com.aincrad.launcher.MainActivity: com.aincrad.launcher.data.PrefsStore prefsStore
+com.aincrad.launcher.SettingsActivity: android.widget.TextView btnToggleMediaWidget
+com.aincrad.launcher.MainActivity: android.view.animation.DecelerateInterpolator decelerateInterpolator
+com.aincrad.launcher.MainActivity: android.view.View btnDismissMediaPermission
+com.aincrad.launcher.MainActivity: android.widget.TextView tvBackToFav
+com.aincrad.launcher.MainActivity: android.view.View dotWrap2
+kotlinx.coroutines.internal.LockFreeTaskQueue: java.lang.Object _cur$volatile
+com.aincrad.launcher.MainActivity: android.widget.TextView btnToolCamera
+androidx.customview.view.AbsSavedState: android.os.Parcelable$Creator CREATOR
+kotlinx.coroutines.internal.LockFreeLinkedListNode: java.lang.Object _next$volatile
+com.aincrad.launcher.SettingsActivity: android.widget.TextView tvDefaultStatus
+com.aincrad.launcher.MainActivity: android.widget.TextView btnPopupFavorite
+com.aincrad.launcher.SettingsActivity: java.util.List installedPacks
+kotlinx.coroutines.JobSupport: java.lang.Object _state$volatile
+kotlinx.coroutines.internal.ThreadSafeHeap: int _size$volatile
+com.aincrad.launcher.MainActivity: android.widget.TextView tvDateLine
+com.aincrad.launcher.MainActivity: android.view.View scrimOverlay
+com.aincrad.launcher.MainActivity: android.widget.TextView tvNoteTitle
+com.aincrad.launcher.MainActivity: com.aincrad.launcher.data.AppRepository repository
+com.aincrad.launcher.MainActivity: com.aincrad.launcher.data.FavoritesStore favoritesStore
+com.aincrad.launcher.MainActivity: com.aincrad.launcher.MainActivity$packageCallback$1 packageCallback
+com.aincrad.launcher.MainActivity: android.view.View dotStack3
+com.aincrad.launcher.SettingsActivity: android.widget.TextView tvSubHidden
+kotlinx.coroutines.internal.LockFreeLinkedListNode: java.lang.Object _removedRef$volatile
+com.aincrad.launcher.SettingsActivity: android.widget.TextView tvSubIcons
+com.aincrad.launcher.MainActivity: android.widget.TextView tvMediaArtist
+com.aincrad.launcher.MainActivity: android.widget.TextView btnPopupFolder
+com.aincrad.launcher.MainActivity: androidx.recyclerview.widget.RecyclerView rvSearchResults
+kotlinx.coroutines.InvokeOnCancelling: int _invoked$volatile
+com.aincrad.launcher.MainActivity: android.widget.TextView tvMediaTitle
+com.aincrad.launcher.MainActivity: android.view.View stackPageTools
+com.aincrad.launcher.MainActivity: java.util.List enabledStackWidgets
+com.aincrad.launcher.MainActivity: com.aincrad.launcher.ui.AppAdapter homeAdapter
+kotlinx.coroutines.CompletedExceptionally: int _handled$volatile
+com.aincrad.launcher.MainActivity: kotlinx.coroutines.Job popupShortcutsJob
+com.aincrad.launcher.SettingsActivity: com.aincrad.launcher.SettingsActivity$Companion Companion
+com.aincrad.launcher.MainActivity: android.view.View btnWebSearch
+androidx.concurrent.futures.AbstractResolvableFuture$Waiter: androidx.concurrent.futures.AbstractResolvableFuture$Waiter next
+com.aincrad.launcher.MainActivity: android.view.View rootContainer
+com.aincrad.launcher.SettingsActivity: android.view.View panelThemes
+com.aincrad.launcher.MainActivity: android.widget.TextView tvUsageBreakerText
+com.aincrad.launcher.MainActivity: android.view.View tvMediaPermissionPrompt
+com.aincrad.launcher.MainActivity: android.view.View headerContainer
+com.aincrad.launcher.SettingsActivity: android.view.View panelUsage
+com.aincrad.launcher.SettingsActivity: int REQ_PICK_WALLPAPER
+com.aincrad.launcher.MainActivity: androidx.recyclerview.widget.RecyclerView rvApps
+com.aincrad.launcher.MainActivity: android.widget.TextView tvPopupTitle
+com.aincrad.launcher.SettingsActivity: android.widget.TextView tvSubWidgets
+kotlinx.coroutines.DispatchedCoroutine: int _decision$volatile
+androidx.recyclerview.widget.RecyclerView$SavedState: android.os.Parcelable$Creator CREATOR
+com.aincrad.launcher.MainActivity: android.view.View stackPageMedia
+com.aincrad.launcher.MainActivity: android.view.View dotStack0
+com.aincrad.launcher.MainActivity: android.widget.TextView tvCalcResult
+com.aincrad.launcher.SettingsActivity: android.widget.TextView tvCurrentIconPack
+com.aincrad.launcher.SettingsActivity: android.widget.TextView tvSettingsVersion
+com.aincrad.launcher.MainActivity: android.widget.TextView btnToolAlarm
+com.aincrad.launcher.MainActivity: java.util.HashMap letterScrubGroups
+kotlinx.coroutines.internal.LimitedDispatcher: int runningWorkers$volatile
+com.aincrad.launcher.MainActivity: boolean statusBarShown
+com.aincrad.launcher.MainActivity: java.util.HashMap letterHeaderIndices
+com.aincrad.launcher.MainActivity: android.widget.ImageView ivPopupIcon
+com.aincrad.launcher.MainActivity: android.view.View stackPageNotes
+com.aincrad.launcher.SettingsActivity: com.aincrad.launcher.data.IconPackManager iconPackManager
+com.aincrad.launcher.MainActivity: android.widget.ProgressBar mediaProgressBar
+com.aincrad.launcher.MainActivity: android.widget.TextView tvNoteContent
+com.aincrad.launcher.MainActivity: long lastAppliedWallpaperVersion
+com.aincrad.launcher.SettingsActivity: android.widget.TextView tvHiddenCount
+com.aincrad.launcher.MainActivity: android.view.View btnDismissUsageBreaker
+com.aincrad.launcher.MainActivity: com.aincrad.launcher.data.PrefsStore$ThemeMode lastAppliedTheme
+com.aincrad.launcher.MainActivity: androidx.recyclerview.widget.LinearLayoutManager homeLayoutManager
+com.aincrad.launcher.SettingsActivity: android.widget.TextView btnWallMonochromeDunes
+androidx.recyclerview.widget.LinearLayoutManager$SavedState: android.os.Parcelable$Creator CREATOR
+com.aincrad.launcher.MainActivity: android.view.View homeContent
+com.aincrad.launcher.MainActivity: com.aincrad.launcher.ui.clock.MultiStyleClockView multiClockView
+kotlinx.coroutines.JobSupport$Finishing: int _isCompleting$volatile
+com.aincrad.launcher.MainActivity: android.widget.ImageButton btnMediaNext
+com.aincrad.launcher.SettingsActivity: android.view.View panelAnimation
+com.aincrad.launcher.SettingsActivity: com.aincrad.launcher.data.PrefsStore prefsStore
+kotlinx.coroutines.EventLoopImplBase: int _isCompleted$volatile
+com.aincrad.launcher.SettingsActivity: android.widget.TextView tvCurrentTheme
+com.aincrad.launcher.MainActivity: kotlin.jvm.functions.Function0 notifListener
+com.aincrad.launcher.MainActivity: int[] scrimColors
+com.aincrad.launcher.SettingsActivity: android.widget.TextView tvSubTypography
+androidx.recyclerview.widget.StaggeredGridLayoutManager$LazySpanLookup$FullSpanItem: android.os.Parcelable$Creator CREATOR
+com.aincrad.launcher.MainActivity: android.widget.TextView tvSummarySub
+com.aincrad.launcher.SettingsActivity: android.widget.TextView btnWallObsidian
+com.aincrad.launcher.MainActivity: android.view.View calcCard
+com.aincrad.launcher.MainActivity: int lastAppliedScrim
+com.aincrad.launcher.MainActivity: boolean initialIsSystemWallpaper
+com.aincrad.launcher.MainActivity: com.aincrad.launcher.ui.SwipeStackFrameLayout widgetStackFrame
+kotlinx.coroutines.JobSupport: java.lang.Object _parentHandle$volatile
+com.aincrad.launcher.MainActivity: com.aincrad.launcher.data.PrefsStore$FontStyle lastAppliedFontStyle
+com.aincrad.launcher.MainActivity: int sysTopInset
+kotlinx.coroutines.scheduling.CoroutineScheduler$Worker: java.lang.Object nextParkedWorker
+com.aincrad.launcher.SettingsActivity: int REQ_ROLE_HOME
+kotlinx.coroutines.EventLoopImplBase: java.lang.Object _queue$volatile
+kotlinx.coroutines.internal.LockFreeTaskQueueCore: long _state$volatile
+kotlinx.coroutines.DefaultExecutor: java.lang.Thread _thread
+com.aincrad.launcher.SettingsActivity: android.view.View panelWallpaper
+com.aincrad.launcher.SettingsActivity: android.widget.TextView btnWallDusk
+com.aincrad.launcher.MainActivity: com.aincrad.launcher.media.MediaHudController mediaHudController
+kotlinx.coroutines.scheduling.CoroutineScheduler: int _isTerminated$volatile
+com.aincrad.launcher.MainActivity: android.graphics.Bitmap galleryWallpaperBitmap
+com.aincrad.launcher.SettingsActivity: android.widget.TextView btnSystemWallpaper
+com.aincrad.launcher.SettingsActivity: android.widget.TextView tvDrawerAnimValue
+kotlinx.coroutines.scheduling.CoroutineScheduler: long parkedWorkersStack$volatile
+com.aincrad.launcher.SettingsActivity: android.widget.TextView tvSettingsTitle
+com.aincrad.launcher.MainActivity: java.lang.String currentSearchQuery
+kotlinx.coroutines.internal.ResizableAtomicArray: java.util.concurrent.atomic.AtomicReferenceArray array
+com.aincrad.launcher.MainActivity: com.aincrad.launcher.ui.AppAdapter searchAdapter
+com.aincrad.launcher.MainActivity: android.widget.LinearLayout folderAppsContainer
+com.aincrad.launcher.SettingsActivity: android.view.View btnSetDefaultLauncher
+com.aincrad.launcher.MainActivity: kotlinx.coroutines.CoroutineScope scope
+com.aincrad.launcher.MainActivity: android.view.View btnClearSearch
+com.aincrad.launcher.MainActivity: android.view.View dotWrap3
+com.aincrad.launcher.MainActivity: android.view.View dotStack2
+com.aincrad.launcher.MainActivity: int sysBottomInset
+com.aincrad.launcher.MainActivity: androidx.core.view.WindowInsetsControllerCompat insetsController
+com.aincrad.launcher.SettingsActivity: android.widget.TextView btnWallAincrad
+kotlinx.coroutines.internal.DispatchedContinuation: java.lang.Object _reusableCancellableContinuation$volatile
+com.aincrad.launcher.SettingsActivity: android.widget.TextView chipDoubleTapAllApps
+kotlinx.coroutines.JobSupport$Finishing: java.lang.Object _rootCause$volatile
+kotlinx.coroutines.android.HandlerDispatcherKt: android.view.Choreographer choreographer
+com.aincrad.launcher.SettingsActivity: android.widget.TextView tvSubUsage
+com.aincrad.launcher.MainActivity: android.view.animation.PathInterpolator emphasizedDecelerate
+com.aincrad.launcher.MainActivity: java.util.Locale localePtBr
+com.aincrad.launcher.SettingsActivity: android.widget.TextView btnToggleInlineNotif
+com.aincrad.launcher.SettingsActivity: android.widget.TextView btnUsageBreakerTime
+com.aincrad.launcher.SettingsActivity: android.view.View panelTypography
+com.aincrad.launcher.MainActivity: android.widget.ImageView launcherWallpaperView
+com.aincrad.launcher.MainActivity: android.widget.TextView tvSummaryGreeting
+androidx.concurrent.futures.AbstractResolvableFuture: androidx.concurrent.futures.AbstractResolvableFuture$Waiter waiters
+com.aincrad.launcher.MainActivity: android.widget.ImageButton btnMediaPlayPause
+com.aincrad.launcher.MainActivity: android.view.View usageBreakerBanner
+com.aincrad.launcher.SettingsActivity: android.widget.TextView tvMediaWidgetStatus
+kotlinx.coroutines.internal.LockFreeLinkedListNode: java.lang.Object _prev$volatile
+com.aincrad.launcher.SettingsActivity: android.widget.TextView chipDoubleTapSearch
+com.aincrad.launcher.SettingsActivity: void updateDefaultLauncherStatus()
+com.aincrad.launcher.data.WallpaperPresets$Preset: com.aincrad.launcher.data.WallpaperPresets$Preset[] values()
+com.aincrad.launcher.ui.WaveAlphabetView: void setOnLetterReleased(kotlin.jvm.functions.Function1)
+com.aincrad.launcher.MainActivity: void animateDrawerRelease$lambda$38(com.aincrad.launcher.MainActivity,long,char,float)
+androidx.core.view.WindowInsetsCompat$Impl: void setOverriddenInsets(androidx.core.graphics.Insets[])
+com.aincrad.launcher.SettingsActivity: void showIconStyleDialog()
+androidx.recyclerview.widget.RecyclerView: long getNanoTime()
+com.aincrad.launcher.MainActivity: void updateDateHeader()
+com.aincrad.launcher.MainActivity: kotlin.Unit setupLists$lambda$5(com.aincrad.launcher.MainActivity,com.aincrad.launcher.data.PrefsStore$PopupFolder)
+androidx.recyclerview.widget.RecyclerView: void setLayoutManager(androidx.recyclerview.widget.RecyclerView$LayoutManager)
+androidx.core.view.WindowInsetsCompat$BuilderImpl: androidx.core.view.WindowInsetsCompat build()
+com.aincrad.launcher.data.PrefsStore$IconStyle: com.aincrad.launcher.data.PrefsStore$IconStyle[] values()
+androidx.core.view.WindowInsetsCompat$Impl: void setRootWindowInsets(androidx.core.view.WindowInsetsCompat)
+androidx.core.view.WindowInsetsCompat$Impl21: void setStableInsets(androidx.core.graphics.Insets)
+com.aincrad.launcher.SettingsActivity: void access$renderHiddenApps(com.aincrad.launcher.SettingsActivity,java.util.Set,java.util.Map)
+com.aincrad.launcher.MainActivity: void onNewIntent(android.content.Intent)
+com.aincrad.launcher.MainActivity: void launchApp(com.aincrad.launcher.model.AppEntry)
+com.aincrad.launcher.SettingsActivity: void updateWallpaperChips()
+androidx.recyclerview.widget.RecyclerView: androidx.recyclerview.widget.RecyclerView$Adapter getAdapter()
+androidx.recyclerview.widget.RecyclerView: androidx.recyclerview.widget.RecyclerViewAccessibilityDelegate getCompatAccessibilityDelegate()
+com.aincrad.launcher.MainActivity: void showFolderPopup$lambda$56$lambda$55(com.aincrad.launcher.MainActivity,com.aincrad.launcher.model.AppEntry,android.view.View)
+com.aincrad.launcher.MainActivity: void setupInteractions$lambda$22(com.aincrad.launcher.MainActivity,android.view.View)
+com.aincrad.launcher.SettingsActivity: void setupListeners$lambda$30(com.aincrad.launcher.SettingsActivity,android.view.View)
+com.aincrad.launcher.MainActivity: void access$setGalleryWallpaperBitmap$p(com.aincrad.launcher.MainActivity,android.graphics.Bitmap)
+androidx.recyclerview.widget.RecyclerView: void setLayoutTransition(android.animation.LayoutTransition)
+androidx.recyclerview.widget.RecyclerView: void setOnFlingListener(androidx.recyclerview.widget.RecyclerView$OnFlingListener)
+androidx.core.view.WindowInsetsCompat$BuilderImpl20: void setSystemWindowInsets(androidx.core.graphics.Insets)
+com.aincrad.launcher.SettingsActivity: void updateIconPackLabel()
+androidx.core.view.ViewCompat$Api20Impl: void requestApplyInsets(android.view.View)
+com.aincrad.launcher.SettingsActivity: void access$setInstalledPacks$p(com.aincrad.launcher.SettingsActivity,java.util.List)
+com.aincrad.launcher.MainActivity: void access$syncIconPackIfNeeded(com.aincrad.launcher.MainActivity,boolean)
+com.aincrad.launcher.ui.clock.MultiStyleClockView: MultiStyleClockView(android.content.Context)
+androidx.recyclerview.widget.RecyclerView: androidx.recyclerview.widget.RecyclerView$OnFlingListener getOnFlingListener()
+androidx.core.view.WindowInsetsCompat$BuilderImpl29: void setTappableElementInsets(androidx.core.graphics.Insets)
+androidx.recyclerview.widget.RecyclerView: void setScrollState(int)
+com.aincrad.launcher.SettingsActivity: void setupListeners$lambda$33(com.aincrad.launcher.SettingsActivity,android.view.View)
+com.aincrad.launcher.SettingsActivity: void updateClockStyleLabel()
+com.aincrad.launcher.SettingsActivity: void setupListeners$lambda$34(com.aincrad.launcher.SettingsActivity,android.view.View)
+com.aincrad.launcher.data.PrefsStore$FontStyle: com.aincrad.launcher.data.PrefsStore$FontStyle[] values()
+com.aincrad.launcher.SettingsActivity: void syncUiState()
+com.aincrad.launcher.SettingsActivity: void onResume()
+com.aincrad.launcher.ui.WaveAlphabetView: kotlin.jvm.functions.Function1 getOnLetterReleased()
+com.aincrad.launcher.SettingsActivity: void applySettingsTheme()
+androidx.core.view.WindowInsetsCompat$Impl20: void copyRootViewBounds(android.view.View)
+androidx.recyclerview.widget.RecyclerView: void setAccessibilityDelegateCompat(androidx.recyclerview.widget.RecyclerViewAccessibilityDelegate)
+com.aincrad.launcher.MainActivity: void reloadApps()
+androidx.core.view.WindowInsetsCompat$BuilderImpl: WindowInsetsCompat$BuilderImpl(androidx.core.view.WindowInsetsCompat)
+kotlinx.coroutines.CoroutineStart: kotlinx.coroutines.CoroutineStart valueOf(java.lang.String)
+androidx.core.widget.EdgeEffectCompat$Api31Impl: float getDistance(android.widget.EdgeEffect)
+androidx.core.view.ViewCompat$Api23Impl: androidx.core.view.WindowInsetsCompat getRootWindowInsets(android.view.View)
+com.aincrad.launcher.SettingsActivity: void setupListeners$lambda$10(com.aincrad.launcher.SettingsActivity,android.view.View)
+com.aincrad.launcher.data.PrefsStore$IconStyle: com.aincrad.launcher.data.PrefsStore$IconStyle valueOf(java.lang.String)
+com.aincrad.launcher.ui.SwipeStackFrameLayout: void setOnSwipePrev(kotlin.jvm.functions.Function0)
+com.aincrad.launcher.SettingsActivity: void loadHiddenApps()
+com.aincrad.launcher.MainActivity: void setupInsets()
+com.aincrad.launcher.MainActivity: boolean setupGestures$lambda$34(kotlin.jvm.internal.Ref$BooleanRef,com.aincrad.launcher.MainActivity,android.view.GestureDetector,android.view.GestureDetector,android.view.View,android.view.MotionEvent)
+androidx.core.view.WindowInsetsCompat$Impl30: androidx.core.graphics.Insets getInsets(int)
+com.aincrad.launcher.MainActivity: kotlin.Unit setupLists$lambda$4(com.aincrad.launcher.MainActivity,com.aincrad.launcher.model.AppEntry)
+com.aincrad.launcher.data.PrefsStore$ThemeMode: com.aincrad.launcher.data.PrefsStore$ThemeMode[] values()
+com.aincrad.launcher.SettingsActivity: void access$updateIconStyleLabel(com.aincrad.launcher.SettingsActivity)
+com.aincrad.launcher.ui.clock.ClockStyle: com.aincrad.launcher.ui.clock.ClockStyle valueOf(java.lang.String)
+com.aincrad.launcher.MainActivity: boolean setupGestures$lambda$36(android.view.GestureDetector,android.view.View,android.view.MotionEvent)
+androidx.core.view.WindowInsetsCompat$Impl21: boolean isConsumed()
+com.aincrad.launcher.SettingsActivity: void setupListeners$lambda$4(com.aincrad.launcher.SettingsActivity,android.view.View)
+androidx.core.view.WindowInsetsCompat$Impl21: androidx.core.graphics.Insets getStableInsets()
+androidx.recyclerview.widget.RecyclerView: void setLayoutFrozen(boolean)
+com.aincrad.launcher.MainActivity: kotlin.Unit setupInteractions$lambda$8(com.aincrad.launcher.MainActivity,char)
+com.aincrad.launcher.MainActivity: java.util.List access$getRawAllApps$p(com.aincrad.launcher.MainActivity)
+com.aincrad.launcher.SettingsActivity: void access$updateUsageBreakerStatus(com.aincrad.launcher.SettingsActivity)
+com.aincrad.launcher.MainActivity: void setupInteractions$lambda$26(com.aincrad.launcher.MainActivity,android.view.View)
+androidx.startup.InitializationProvider: InitializationProvider()
+android.support.v4.graphics.drawable.IconCompatParcelizer: void write(androidx.core.graphics.drawable.IconCompat,androidx.versionedparcelable.VersionedParcel)
+androidx.core.graphics.drawable.IconCompatParcelizer: void write(androidx.core.graphics.drawable.IconCompat,androidx.versionedparcelable.VersionedParcel)
+androidx.core.view.WindowInsetsCompat$Impl20: androidx.core.graphics.Insets getSystemWindowInsets()
+androidx.core.view.ViewCompat$Api21Impl: void stopNestedScroll(android.view.View)
+com.aincrad.launcher.MainActivity: void syncIconPackIfNeeded(boolean)
+com.aincrad.launcher.ui.SwipeStackFrameLayout: void setOnSwipeNext(kotlin.jvm.functions.Function0)
+androidx.core.view.WindowInsetsCompat$Impl: androidx.core.graphics.Insets getStableInsets()
+androidx.core.view.WindowInsetsCompat$Impl29: androidx.core.graphics.Insets getTappableElementInsets()
+com.aincrad.launcher.MainActivity: void animateDrawerRelease(char)
+androidx.recyclerview.widget.RecyclerView$Adapter$StateRestorationPolicy: androidx.recyclerview.widget.RecyclerView$Adapter$StateRestorationPolicy[] values()
+com.aincrad.launcher.SettingsActivity: void setupListeners$lambda$25(com.aincrad.launcher.SettingsActivity,android.view.View)
+androidx.core.view.ViewCompat$Api28Impl: boolean isScreenReaderFocusable(android.view.View)
+androidx.core.graphics.drawable.IconCompatParcelizer: IconCompatParcelizer()
+androidx.core.view.WindowInsetsCompat$BuilderImpl: void applyInsetTypes()
+com.aincrad.launcher.MainActivity: void setupGestures()
+androidx.recyclerview.widget.RecyclerView: boolean isLayoutSuppressed()
+androidx.core.view.WindowInsetsCompat$Impl30: WindowInsetsCompat$Impl30(androidx.core.view.WindowInsetsCompat,android.view.WindowInsets)
+androidx.core.view.WindowInsetsCompat$Impl21: androidx.core.view.WindowInsetsCompat consumeSystemWindowInsets()
+androidx.core.view.WindowInsetsCompat$BuilderImpl: void setSystemWindowInsets(androidx.core.graphics.Insets)
+com.aincrad.launcher.SettingsActivity: void showStackWidgetsDialog()
+androidx.recyclerview.widget.RecyclerView: int getMaxFlingVelocity()
+kotlinx.coroutines.scheduling.CoroutineScheduler$WorkerState: kotlinx.coroutines.scheduling.CoroutineScheduler$WorkerState valueOf(java.lang.String)
+com.aincrad.launcher.data.PrefsStore$WallpaperSource: com.aincrad.launcher.data.PrefsStore$WallpaperSource[] values()
+com.aincrad.launcher.ui.clock.MultiStyleClockView: void setClockTypeface(android.graphics.Typeface)
+androidx.recyclerview.widget.RecyclerView: void setClipToPadding(boolean)
+androidx.core.view.WindowInsetsCompat$BuilderImpl: void setMandatorySystemGestureInsets(androidx.core.graphics.Insets)
+com.aincrad.launcher.MainActivity: void enterAllAppsHeaderLayout()
+com.aincrad.launcher.SettingsActivity: void requestDefaultLauncher()
+com.aincrad.launcher.MainActivity: void checkUsageBreaker()
+androidx.profileinstaller.ProfileInstallerInitializer: ProfileInstallerInitializer()
+com.aincrad.launcher.MainActivity: void access$showFavoritesMode(com.aincrad.launcher.MainActivity)
+kotlin.coroutines.intrinsics.CoroutineSingletons: kotlin.coroutines.intrinsics.CoroutineSingletons[] values()
+androidx.core.widget.EdgeEffectCompat$Api31Impl: float onPullDistance(android.widget.EdgeEffect,float,float)
+com.aincrad.launcher.MainActivity: androidx.recyclerview.widget.RecyclerView access$getRvApps$p(com.aincrad.launcher.MainActivity)
+com.aincrad.launcher.MainActivity: void closeSearch()
+androidx.core.view.WindowInsetsCompat$Impl28: int hashCode()
+com.aincrad.launcher.SettingsActivity: void updateHideStatusBarToggle()
+com.aincrad.launcher.MainActivity: void showAppPopup$lambda$48(com.aincrad.launcher.MainActivity,com.aincrad.launcher.model.AppEntry,android.view.View)
+kotlin.coroutines.intrinsics.CoroutineSingletons: kotlin.coroutines.intrinsics.CoroutineSingletons valueOf(java.lang.String)
+com.aincrad.launcher.SettingsActivity: void showStackWidgetsDialog$lambda$55(kotlin.enums.EnumEntries,com.aincrad.launcher.SettingsActivity,java.util.Set,android.content.DialogInterface,int)
+androidx.recyclerview.widget.RecyclerView: boolean getPreserveFocusAfterLayout()
+com.aincrad.launcher.MainActivity: void setupInteractions$lambda$11(com.aincrad.launcher.MainActivity,android.view.View)
+com.aincrad.launcher.SettingsActivity: void setupInsets()
+com.aincrad.launcher.SettingsActivity: void showStackWidgetsDialog$lambda$53(kotlin.enums.EnumEntries,java.util.Set,android.content.DialogInterface,int,boolean)
+com.aincrad.launcher.MainActivity: boolean setupGestures$lambda$35(android.view.GestureDetector,android.view.View,android.view.MotionEvent)
+com.aincrad.launcher.ui.SwipeStackFrameLayout: kotlin.jvm.functions.Function0 getOnSwipeNext()
+com.aincrad.launcher.MainActivity: void onBackPressed()
+com.aincrad.launcher.ui.WaveAlphabetView: void setOnLetterSelected(kotlin.jvm.functions.Function1)
+com.aincrad.launcher.SettingsActivity: void setupListeners$lambda$14(com.aincrad.launcher.SettingsActivity,android.view.View)
+com.aincrad.launcher.SettingsActivity: void bindQuickThemePreviews()
+androidx.recyclerview.widget.RecyclerView: androidx.core.view.NestedScrollingChildHelper getScrollingChildHelper()
+androidx.core.app.RemoteActionCompatParcelizer: androidx.core.app.RemoteActionCompat read(androidx.versionedparcelable.VersionedParcel)
+androidx.core.view.WindowInsetsCompat$Impl: void setStableInsets(androidx.core.graphics.Insets)
+androidx.core.view.WindowInsetsCompat$Impl: void setRootViewData(androidx.core.graphics.Insets)
+com.aincrad.launcher.MainActivity: void access$closeSearch(com.aincrad.launcher.MainActivity)
+androidx.core.view.WindowInsetsCompat$Impl: androidx.core.view.WindowInsetsCompat consumeStableInsets()
+com.aincrad.launcher.SettingsActivity: void updateIconStyleLabel()
+com.aincrad.launcher.SettingsActivity: void setupListeners$lambda$7(com.aincrad.launcher.SettingsActivity,android.view.View)
+com.aincrad.launcher.SettingsActivity: com.aincrad.launcher.data.AppRepository access$getAppRepository$p(com.aincrad.launcher.SettingsActivity)
+com.aincrad.launcher.SettingsActivity: void setupListeners$lambda$37(com.aincrad.launcher.SettingsActivity,android.view.View)
+com.aincrad.launcher.SettingsActivity: void setupListeners()
+androidx.core.view.WindowInsetsCompat$Impl: androidx.core.graphics.Insets getInsets(int)
+androidx.core.view.WindowInsetsCompat$Impl20: void setRootWindowInsets(androidx.core.view.WindowInsetsCompat)
+com.aincrad.launcher.SettingsActivity: void setupListeners$lambda$20(com.aincrad.launcher.SettingsActivity,android.view.View)
+com.aincrad.launcher.SettingsActivity: void access$updateClockStyleLabel(com.aincrad.launcher.SettingsActivity)
+com.aincrad.launcher.SettingsActivity: void bindViews()
+com.aincrad.launcher.MainActivity: void showQuickNoteDialog$lambda$43(com.aincrad.launcher.MainActivity,android.widget.EditText,android.content.DialogInterface,int)
+androidx.core.graphics.drawable.IconCompatParcelizer: androidx.core.graphics.drawable.IconCompat read(androidx.versionedparcelable.VersionedParcel)
+com.aincrad.launcher.MainActivity: void showAppPopup$lambda$46(com.aincrad.launcher.MainActivity,com.aincrad.launcher.model.AppEntry,android.view.View)
+com.aincrad.launcher.MainActivity: void onCreate(android.os.Bundle)
+android.support.v4.app.RemoteActionCompatParcelizer: androidx.core.app.RemoteActionCompat read(androidx.versionedparcelable.VersionedParcel)
+com.aincrad.launcher.MainActivity: kotlin.Unit setupLists$lambda$3(com.aincrad.launcher.MainActivity,com.aincrad.launcher.model.AppEntry)
+com.aincrad.launcher.data.PrefsStore$DoubleTapAction: com.aincrad.launcher.data.PrefsStore$DoubleTapAction valueOf(java.lang.String)
+com.aincrad.launcher.SettingsActivity: void renderHiddenApps(java.util.Set,java.util.Map)
+com.aincrad.launcher.MainActivity: void access$filterSearch(com.aincrad.launcher.MainActivity,java.lang.String)
+com.aincrad.launcher.SettingsActivity: void showClockStyleDialog()
+com.aincrad.launcher.MainActivity: void showMoveToFolderDialog$lambda$52$lambda$51(android.widget.EditText,com.aincrad.launcher.MainActivity,com.aincrad.launcher.model.AppEntry,android.content.DialogInterface,int)
+com.aincrad.launcher.MainActivity: void showAllAppsMode()
+com.aincrad.launcher.MainActivity: void setStatusBarShown(boolean)
+androidx.core.view.WindowInsetsCompat$Impl20: androidx.core.graphics.Insets getRootStableInsets()
+com.aincrad.launcher.SettingsActivity: void setupListeners$lambda$24(com.aincrad.launcher.SettingsActivity,android.view.View)
+androidx.core.view.ViewCompat$Api21Impl: void callCompatInsetAnimationCallback(android.view.WindowInsets,android.view.View)
+android.support.v4.graphics.drawable.IconCompatParcelizer: IconCompatParcelizer()
+androidx.core.view.WindowInsetsCompat$Impl: androidx.core.graphics.Insets getSystemWindowInsets()
+androidx.core.view.WindowInsetsCompat$BuilderImpl20: androidx.core.view.WindowInsetsCompat build()
+com.aincrad.launcher.MainActivity: void showMoveToFolderDialog$lambda$52(java.util.List,com.aincrad.launcher.MainActivity,com.aincrad.launcher.model.AppEntry,android.content.DialogInterface,int)
+com.aincrad.launcher.MainActivity: void onStop()
+androidx.core.view.ViewCompat$Api26Impl: void setImportantForAutofill(android.view.View,int)
+com.aincrad.launcher.MainActivity: void showLockAccessibilityModal()
+com.aincrad.launcher.MainActivity: void access$openSearch(com.aincrad.launcher.MainActivity)
+androidx.profileinstaller.ProfileVerifier$Api33Impl: android.content.pm.PackageInfo getPackageInfo(android.content.pm.PackageManager,android.content.Context)
+android.support.v4.app.RemoteActionCompatParcelizer: RemoteActionCompatParcelizer()
+com.aincrad.launcher.MainActivity: void applyHiddenFilterAndRefresh()
+androidx.core.view.WindowInsetsCompat$BuilderImpl20: android.view.WindowInsets createWindowInsetsInstance()
+com.aincrad.launcher.SettingsActivity: void openSubPanel(android.view.View,java.lang.String)
+com.aincrad.launcher.SettingsActivity: void setupListeners$lambda$15(com.aincrad.launcher.SettingsActivity,android.view.View)
+com.aincrad.launcher.MainActivity: com.aincrad.launcher.ui.clock.MultiStyleClockView access$getMultiClockView$p(com.aincrad.launcher.MainActivity)
+androidx.recyclerview.widget.RecyclerView$Adapter$StateRestorationPolicy: androidx.recyclerview.widget.RecyclerView$Adapter$StateRestorationPolicy valueOf(java.lang.String)
+com.aincrad.launcher.MainActivity: void updateNoteCard()
+com.aincrad.launcher.SettingsActivity: void setupListeners$lambda$26(com.aincrad.launcher.SettingsActivity,android.view.View)
+androidx.recyclerview.widget.RecyclerView: androidx.recyclerview.widget.RecyclerView$RecycledViewPool getRecycledViewPool()
+androidx.recyclerview.widget.RecyclerView: int getItemDecorationCount()
+androidx.recyclerview.widget.RecyclerView: void setScrollingTouchSlop(int)
+androidx.recyclerview.widget.RecyclerView: androidx.recyclerview.widget.RecyclerView$LayoutManager getLayoutManager()
+com.aincrad.launcher.SettingsActivity: void setupListeners$lambda$13(com.aincrad.launcher.SettingsActivity,android.view.View)
+androidx.core.view.WindowInsetsCompat$Impl20: WindowInsetsCompat$Impl20(androidx.core.view.WindowInsetsCompat,androidx.core.view.WindowInsetsCompat$Impl20)
+com.aincrad.launcher.SettingsActivity: void setupListeners$lambda$21(com.aincrad.launcher.SettingsActivity,android.view.View)
+com.aincrad.launcher.SettingsActivity: void onActivityResult(int,int,android.content.Intent)
+com.aincrad.launcher.SettingsActivity: com.aincrad.launcher.data.IconPackManager access$getIconPackManager$p(com.aincrad.launcher.SettingsActivity)
+com.aincrad.launcher.MainActivity: void showAppPopup(com.aincrad.launcher.model.AppEntry)
+androidx.recyclerview.widget.RecyclerView: void suppressLayout(boolean)
+androidx.recyclerview.widget.RecyclerView: RecyclerView(android.content.Context)
+com.aincrad.launcher.SettingsActivity: void setupListeners$lambda$42(com.aincrad.launcher.SettingsActivity,android.view.View)
+com.aincrad.launcher.SettingsActivity: void setupListeners$lambda$32(com.aincrad.launcher.SettingsActivity,android.view.View)
+androidx.recyclerview.widget.RecyclerView: void setChildDrawingOrderCallback(androidx.recyclerview.widget.RecyclerView$ChildDrawingOrderCallback)
+com.aincrad.launcher.data.PrefsStore$StackWidgetType: com.aincrad.launcher.data.PrefsStore$StackWidgetType[] values()
+androidx.recyclerview.widget.RecyclerView: void setRecycledViewPool(androidx.recyclerview.widget.RecyclerView$RecycledViewPool)
+com.aincrad.launcher.SettingsActivity: void setupListeners$lambda$41(com.aincrad.launcher.SettingsActivity,android.view.View)
+com.aincrad.launcher.MainActivity: void showMoveToFolderDialog(com.aincrad.launcher.model.AppEntry)
+com.aincrad.launcher.MainActivity: void showFolderPopup(com.aincrad.launcher.data.PrefsStore$PopupFolder)
+com.aincrad.launcher.MainActivity: void showFavoritesMode()
+com.aincrad.launcher.MainActivity: com.aincrad.launcher.data.IconPackManager access$getIconPackManager$p(com.aincrad.launcher.MainActivity)
+androidx.tracing.TraceApi29Impl: boolean isEnabled()
+androidx.core.view.WindowInsetsCompat$Impl20: androidx.core.graphics.Insets getInsets(int)
+androidx.core.view.WindowInsetsCompat$Impl20: WindowInsetsCompat$Impl20(androidx.core.view.WindowInsetsCompat,android.view.WindowInsets)
+androidx.recyclerview.widget.RecyclerView: void setVerboseLoggingEnabled(boolean)
+androidx.core.view.WindowInsetsCompat$Impl: WindowInsetsCompat$Impl(androidx.core.view.WindowInsetsCompat)
+com.aincrad.launcher.MainActivity: void onDestroy()
+androidx.core.view.WindowInsetsCompat$Impl: boolean isConsumed()
+androidx.recyclerview.widget.RecyclerView: boolean getClipToPadding()
+com.aincrad.launcher.MainActivity: void showFolderPopup$lambda$58$lambda$57(com.aincrad.launcher.MainActivity,com.aincrad.launcher.data.PrefsStore$PopupFolder,java.lang.String,android.view.View)
+com.aincrad.launcher.MainActivity: kotlin.Unit setupLists$lambda$6(com.aincrad.launcher.MainActivity,com.aincrad.launcher.model.AppEntry)
+androidx.core.view.WindowInsetsCompat$Impl20: boolean isRound()
+androidx.core.view.WindowInsetsCompat$BuilderImpl: void setTappableElementInsets(androidx.core.graphics.Insets)
+com.aincrad.launcher.SettingsActivity: void setupListeners$lambda$27(com.aincrad.launcher.SettingsActivity,android.view.View)
+androidx.core.view.ViewCompat$Api21Impl$1: android.view.WindowInsets onApplyWindowInsets(android.view.View,android.view.WindowInsets)
+com.aincrad.launcher.SettingsActivity: SettingsActivity()
+androidx.core.view.WindowInsetsCompat$Impl28: androidx.core.view.WindowInsetsCompat consumeDisplayCutout()
+androidx.core.view.WindowInsetsCompat$Impl29: androidx.core.graphics.Insets getMandatorySystemGestureInsets()
+androidx.core.view.WindowInsetsCompat$Impl: boolean isRound()
+androidx.core.view.WindowInsetsCompat$Impl: void copyWindowDataInto(androidx.core.view.WindowInsetsCompat)
+com.aincrad.launcher.MainActivity: void access$handleDoubleTapLockScreen(com.aincrad.launcher.MainActivity)
+androidx.core.view.WindowInsetsCompat$Impl21: WindowInsetsCompat$Impl21(androidx.core.view.WindowInsetsCompat,android.view.WindowInsets)
+com.aincrad.launcher.MainActivity: void access$updateSummaryCard(com.aincrad.launcher.MainActivity)
+androidx.recyclerview.widget.RecyclerView: java.lang.CharSequence getAccessibilityClassName()
+com.aincrad.launcher.MainActivity: android.widget.ImageView access$getLauncherWallpaperView$p(com.aincrad.launcher.MainActivity)
+com.aincrad.launcher.ui.WaveAlphabetView: void setThemeTypeface(android.graphics.Typeface)
+androidx.core.view.WindowInsetsCompat$Impl28: WindowInsetsCompat$Impl28(androidx.core.view.WindowInsetsCompat,android.view.WindowInsets)
+androidx.recyclerview.widget.RecyclerView: void setItemViewCacheSize(int)
+androidx.core.view.WindowInsetsCompat$Impl30: void copyRootViewBounds(android.view.View)
+androidx.core.view.WindowInsetsCompat$BuilderImpl29: void setSystemGestureInsets(androidx.core.graphics.Insets)
+com.aincrad.launcher.MainActivity: void syncStackWidgets()
+com.aincrad.launcher.data.PrefsStore$ThemeMode: com.aincrad.launcher.data.PrefsStore$ThemeMode valueOf(java.lang.String)
+com.aincrad.launcher.MainActivity: void switchStackPage(int,int)
+com.aincrad.launcher.SettingsActivity: void setupListeners$lambda$31(com.aincrad.launcher.SettingsActivity,android.view.View)
+androidx.recyclerview.widget.RecyclerView: androidx.recyclerview.widget.RecyclerView$ItemAnimator getItemAnimator()
+com.aincrad.launcher.MainActivity: void access$applyHiddenFilterAndRefresh(com.aincrad.launcher.MainActivity)
+androidx.core.view.WindowInsetsCompat$Impl28: WindowInsetsCompat$Impl28(androidx.core.view.WindowInsetsCompat,androidx.core.view.WindowInsetsCompat$Impl28)
+androidx.core.view.WindowInsetsCompat$Impl: androidx.core.view.WindowInsetsCompat consumeSystemWindowInsets()
+com.aincrad.launcher.SettingsActivity: void applyChipState(android.widget.TextView,boolean)
+com.aincrad.launcher.SettingsActivity: void setupListeners$lambda$38(com.aincrad.launcher.SettingsActivity,android.view.View)
+com.aincrad.launcher.MainActivity: void onStart()
+com.aincrad.launcher.ui.SwipeStackFrameLayout: kotlin.jvm.functions.Function0 getOnSwipePrev()
+androidx.core.view.WindowInsetsCompat$Impl20: void setOverriddenInsets(androidx.core.graphics.Insets[])
+com.aincrad.launcher.SettingsActivity: void setupListeners$lambda$36(com.aincrad.launcher.SettingsActivity,android.view.View)
+com.aincrad.launcher.MainActivity: kotlin.Unit setupLists$lambda$7(com.aincrad.launcher.MainActivity,com.aincrad.launcher.model.AppEntry)
+androidx.core.view.WindowInsetsCompat$Impl20: androidx.core.graphics.Insets getInsets(int,boolean)
+androidx.core.view.WindowInsetsCompat$Impl: androidx.core.graphics.Insets getMandatorySystemGestureInsets()
+androidx.core.view.WindowInsetsCompat$Impl21: WindowInsetsCompat$Impl21(androidx.core.view.WindowInsetsCompat,androidx.core.view.WindowInsetsCompat$Impl21)
+com.aincrad.launcher.WhatsNewActivity: WhatsNewActivity()
+androidx.core.view.ViewCompat$Api30Impl: java.lang.CharSequence getStateDescription(android.view.View)
+com.aincrad.launcher.MainActivity: com.aincrad.launcher.data.AppRepository access$getRepository$p(com.aincrad.launcher.MainActivity)
+com.aincrad.launcher.SettingsActivity: void navigateBackToRoot()
+androidx.core.view.WindowInsetsCompat$BuilderImpl29: androidx.core.view.WindowInsetsCompat build()
+com.aincrad.launcher.MainActivity: androidx.core.view.WindowInsetsCompat setupInsets$lambda$2(com.aincrad.launcher.MainActivity,float,android.view.View,androidx.core.view.WindowInsetsCompat)
+androidx.profileinstaller.FileSectionType: androidx.profileinstaller.FileSectionType valueOf(java.lang.String)
+com.aincrad.launcher.SettingsActivity: com.aincrad.launcher.data.PrefsStore access$getPrefsStore$p(com.aincrad.launcher.SettingsActivity)
+com.aincrad.launcher.SettingsActivity: void showUsageBreakerAppsDialog()
+com.aincrad.launcher.MainActivity: void onTrimMemory(int)
+androidx.core.view.WindowInsetsCompat$Impl20: void setRootViewData(androidx.core.graphics.Insets)
+com.aincrad.launcher.SettingsActivity: androidx.core.view.WindowInsetsCompat setupInsets$lambda$0(android.view.View,androidx.core.view.WindowInsetsCompat)
+com.aincrad.launcher.MainActivity: void bindViews()
+com.aincrad.launcher.MainActivity: void setupInteractions$lambda$16(com.aincrad.launcher.MainActivity,android.view.View)
+com.aincrad.launcher.SettingsActivity: void setupListeners$lambda$29(com.aincrad.launcher.SettingsActivity,android.view.View)
+com.aincrad.launcher.MainActivity: void syncWallpaperIfNeeded()
+com.aincrad.launcher.ui.clock.ClockStyle: com.aincrad.launcher.ui.clock.ClockStyle[] values()
+androidx.core.app.RemoteActionCompatParcelizer: RemoteActionCompatParcelizer()
+com.aincrad.launcher.MainActivity: void updateMediaPermissionPill()
+androidx.profileinstaller.FileSectionType: androidx.profileinstaller.FileSectionType[] values()
+androidx.core.view.WindowInsetsCompat$Impl29: WindowInsetsCompat$Impl29(androidx.core.view.WindowInsetsCompat,androidx.core.view.WindowInsetsCompat$Impl29)
+com.aincrad.launcher.MainActivity: boolean setupGestures$lambda$32(android.view.GestureDetector,android.view.View,android.view.MotionEvent)
+com.aincrad.launcher.SettingsActivity: void setupListeners$lambda$6(com.aincrad.launcher.SettingsActivity,android.view.View)
+androidx.profileinstaller.ProfileInstallerInitializer$Choreographer16Impl: void postFrameCallback(java.lang.Runnable)
+com.aincrad.launcher.SettingsActivity: void updateDoubleTapChips()
+androidx.recyclerview.widget.StaggeredGridLayoutManager: StaggeredGridLayoutManager(android.content.Context,android.util.AttributeSet,int,int)
+androidx.core.view.WindowInsetsCompat$BuilderImpl: WindowInsetsCompat$BuilderImpl()
+com.aincrad.launcher.ui.WaveAlphabetView: WaveAlphabetView(android.content.Context,android.util.AttributeSet)
+androidx.core.view.WindowInsetsCompat$Impl20: void loadReflectionField()
+com.aincrad.launcher.MainActivity: void openSearch()
+com.aincrad.launcher.ui.clock.MultiStyleClockView: MultiStyleClockView(android.content.Context,android.util.AttributeSet)
+com.aincrad.launcher.MainActivity: androidx.recyclerview.widget.RecyclerView access$getRvSearchResults$p(com.aincrad.launcher.MainActivity)
+androidx.recyclerview.widget.RecyclerView: void setRecyclerListener(androidx.recyclerview.widget.RecyclerView$RecyclerListener)
+com.aincrad.launcher.ui.clock.MultiStyleClockView: void setStyle(com.aincrad.launcher.ui.clock.ClockStyle)
+com.aincrad.launcher.MainActivity: void onResume()
+com.aincrad.launcher.MainActivity: boolean setupGestures$lambda$33(android.view.GestureDetector,android.view.View,android.view.MotionEvent)
+com.aincrad.launcher.MainActivity: void filterSearch(java.lang.String)
+com.aincrad.launcher.SettingsActivity: boolean isDefaultLauncher()
+com.aincrad.launcher.MainActivity: MainActivity()
+androidx.recyclerview.widget.RecyclerView: int getScrollState()
+kotlinx.coroutines.android.AndroidExceptionPreHandler: AndroidExceptionPreHandler()
+com.aincrad.launcher.SettingsActivity: void onCreate(android.os.Bundle)
+androidx.core.view.ViewCompat$Api28Impl: boolean isAccessibilityHeading(android.view.View)
+com.aincrad.launcher.MainActivity: com.aincrad.launcher.data.IconCache access$getIconCache$p(com.aincrad.launcher.MainActivity)
+com.aincrad.launcher.SettingsActivity: void access$applySettingsTheme(com.aincrad.launcher.SettingsActivity)
+com.aincrad.launcher.SettingsActivity: void setupListeners$lambda$17(com.aincrad.launcher.SettingsActivity,android.view.View)
+com.aincrad.launcher.MainActivity: void setupInteractions$lambda$21(com.aincrad.launcher.MainActivity,android.view.View)
+com.aincrad.launcher.MainActivity: void setupInteractions$lambda$23(com.aincrad.launcher.MainActivity,android.view.View)
+com.aincrad.launcher.MainActivity: void setupLists()
+com.aincrad.launcher.SettingsActivity: void setupListeners$lambda$18(com.aincrad.launcher.SettingsActivity,android.view.View)
+androidx.core.view.WindowInsetsCompat$Impl20: androidx.core.graphics.Insets getVisibleInsets(android.view.View)
+androidx.core.view.WindowInsetsCompat$BuilderImpl29: WindowInsetsCompat$BuilderImpl29()
+com.aincrad.launcher.SettingsActivity: android.widget.TextView access$getTvDrawerAnimValue$p(com.aincrad.launcher.SettingsActivity)
+com.aincrad.launcher.SettingsActivity: void updateRootSubtitles()
+androidx.core.view.WindowInsetsCompat$Impl28: boolean equals(java.lang.Object)
+com.aincrad.launcher.SettingsActivity: void setupListeners$lambda$35(com.aincrad.launcher.SettingsActivity,android.view.View)
+com.aincrad.launcher.ui.WaveAlphabetView: WaveAlphabetView(android.content.Context)
+com.aincrad.launcher.MainActivity: void access$reloadApps(com.aincrad.launcher.MainActivity)
+androidx.core.view.ViewCompat$Api21Impl: void setOnApplyWindowInsetsListener(android.view.View,androidx.core.view.OnApplyWindowInsetsListener)
+com.aincrad.launcher.data.PrefsStore$StackWidgetType: com.aincrad.launcher.data.PrefsStore$StackWidgetType valueOf(java.lang.String)
+androidx.core.view.WindowInsetsCompat$Impl20: boolean equals(java.lang.Object)
+com.aincrad.launcher.MainActivity: void setupInteractions$lambda$25(com.aincrad.launcher.MainActivity,android.view.View)
+androidx.core.view.ViewCompat$Api26Impl: int getImportantForAutofill(android.view.View)
+com.aincrad.launcher.SettingsActivity: void setupListeners$lambda$5(com.aincrad.launcher.SettingsActivity,android.view.View)
+androidx.core.view.WindowInsetsCompat$Impl: androidx.core.view.DisplayCutoutCompat getDisplayCutout()
+androidx.core.view.WindowInsetsCompat$Impl20: void copyWindowDataInto(androidx.core.view.WindowInsetsCompat)
+com.aincrad.launcher.MainActivity: void setupInteractions$lambda$14(com.aincrad.launcher.MainActivity,android.view.View)
+androidx.core.view.WindowInsetsCompat$Impl28: androidx.core.view.DisplayCutoutCompat getDisplayCutout()
+com.aincrad.launcher.MainActivity: void setupInteractions$lambda$15(com.aincrad.launcher.MainActivity,android.view.View)
+com.aincrad.launcher.SettingsActivity: void setupListeners$lambda$9(com.aincrad.launcher.SettingsActivity,android.view.View)
+com.aincrad.launcher.MainActivity: void showAppPopup$lambda$47(com.aincrad.launcher.MainActivity,com.aincrad.launcher.model.AppEntry,android.view.View)
+androidx.recyclerview.widget.RecyclerView: int getBaseline()
+androidx.recyclerview.widget.RecyclerView: void setAdapter(androidx.recyclerview.widget.RecyclerView$Adapter)
+com.aincrad.launcher.MainActivity: void setupInteractions$lambda$30(com.aincrad.launcher.MainActivity,android.view.View)
+com.aincrad.launcher.media.MediaNotificationListenerService: MediaNotificationListenerService()
+com.aincrad.launcher.MainActivity: android.widget.LinearLayout access$getPopupShortcutsContainer$p(com.aincrad.launcher.MainActivity)
+com.aincrad.launcher.MainActivity: void setupInteractions$lambda$31(com.aincrad.launcher.MainActivity,android.view.View)
+androidx.core.view.WindowInsetsCompat$Impl29: androidx.core.graphics.Insets getSystemGestureInsets()
+com.aincrad.launcher.SettingsActivity: void setupListeners$lambda$16(com.aincrad.launcher.SettingsActivity,android.view.View)
+com.aincrad.launcher.SettingsActivity: void onDestroy()
+androidx.core.view.WindowInsetsCompat$Impl: boolean equals(java.lang.Object)
+androidx.recyclerview.widget.RecyclerView: void setEdgeEffectFactory(androidx.recyclerview.widget.RecyclerView$EdgeEffectFactory)
+androidx.core.view.WindowInsetsCompat$Impl21: androidx.core.view.WindowInsetsCompat consumeStableInsets()
+com.aincrad.launcher.data.PrefsStore$FontStyle: com.aincrad.launcher.data.PrefsStore$FontStyle valueOf(java.lang.String)
+androidx.core.view.WindowInsetsCompat$BuilderImpl20: WindowInsetsCompat$BuilderImpl20()
+androidx.core.view.WindowInsetsCompat$TypeImpl30: int toPlatformType(int)
+com.aincrad.launcher.MainActivity: void access$setRawAllApps$p(com.aincrad.launcher.MainActivity,java.util.List)
+com.aincrad.launcher.data.PrefsStore$WallpaperSource: com.aincrad.launcher.data.PrefsStore$WallpaperSource valueOf(java.lang.String)
+com.aincrad.launcher.MainActivity: android.view.View access$getPopupOverlay$p(com.aincrad.launcher.MainActivity)
+com.aincrad.launcher.MainActivity: boolean setupInteractions$lambda$10(com.aincrad.launcher.MainActivity,android.view.View,android.view.MotionEvent)
+com.aincrad.launcher.ui.WaveAlphabetView: kotlin.jvm.functions.Function1 getOnLetterSelected()
+androidx.core.view.WindowInsetsCompat$BuilderImpl29: void setMandatorySystemGestureInsets(androidx.core.graphics.Insets)
+com.aincrad.launcher.SettingsActivity: void setupListeners$lambda$41$lambda$40(com.aincrad.launcher.SettingsActivity,int[],android.content.DialogInterface,int)
+com.aincrad.launcher.SettingsActivity: void setupListeners$lambda$3(com.aincrad.launcher.SettingsActivity,android.view.View)
+com.aincrad.launcher.SettingsActivity: void applyPresetPreviewButton(android.widget.TextView,com.aincrad.launcher.data.WallpaperPresets$Preset,boolean)
+com.aincrad.launcher.MainActivity: void restoreFavoritesHeaderLayout()
+androidx.recyclerview.widget.RecyclerView: void setOnScrollListener(androidx.recyclerview.widget.RecyclerView$OnScrollListener)
+com.aincrad.launcher.SettingsActivity: void renderHiddenApps$lambda$65$lambda$64(com.aincrad.launcher.SettingsActivity,java.lang.String,android.view.View)
+com.aincrad.launcher.MainActivity: void setupInteractions$lambda$24(com.aincrad.launcher.MainActivity,android.view.View)
+androidx.core.view.ViewCompat$Api21Impl$1: ViewCompat$Api21Impl$1(android.view.View,androidx.core.view.OnApplyWindowInsetsListener)
+androidx.core.view.WindowInsetsCompat$Impl29: WindowInsetsCompat$Impl29(androidx.core.view.WindowInsetsCompat,android.view.WindowInsets)
+com.aincrad.launcher.SettingsActivity: void access$updateRootSubtitles(com.aincrad.launcher.SettingsActivity)
+com.aincrad.launcher.SettingsActivity: void onBackPressed()
+com.aincrad.launcher.SettingsActivity: void showFontStyleDialog()
+com.aincrad.launcher.MainActivity: kotlin.Unit setupInteractions$lambda$9(com.aincrad.launcher.MainActivity,java.lang.Character)
+androidx.recyclerview.widget.RecyclerView: RecyclerView(android.content.Context,android.util.AttributeSet)
+com.aincrad.launcher.MainActivity: kotlin.Unit setupInteractions$lambda$28(com.aincrad.launcher.MainActivity)
+androidx.core.view.WindowInsetsCompat$Impl: void copyRootViewBounds(android.view.View)
+androidx.core.app.CoreComponentFactory: CoreComponentFactory()
+androidx.core.view.ViewCompat$Api28Impl: java.lang.CharSequence getAccessibilityPaneTitle(android.view.View)
+com.aincrad.launcher.SettingsActivity: void applyPresetWallpaper(com.aincrad.launcher.data.WallpaperPresets$Preset)
+androidx.recyclerview.widget.RecyclerView: void setHasFixedSize(boolean)
+androidx.recyclerview.widget.RecyclerView: void setViewCacheExtension(androidx.recyclerview.widget.RecyclerView$ViewCacheExtension)
+androidx.core.view.WindowInsetsCompat$BuilderImpl30: WindowInsetsCompat$BuilderImpl30()
+androidx.recyclerview.widget.RecyclerView: void setNestedScrollingEnabled(boolean)
+androidx.core.view.WindowInsetsCompat$Impl20: androidx.core.graphics.Insets getInsetsForType(int,boolean)
+androidx.recyclerview.widget.RecyclerView: int getMinFlingVelocity()
+com.aincrad.launcher.MainActivity: kotlin.Unit setupInteractions$lambda$29(com.aincrad.launcher.MainActivity)
+com.aincrad.launcher.MainActivity: void updateSummaryCard()
+com.aincrad.launcher.SettingsActivity: android.widget.TextView access$getTvScrimValue$p(com.aincrad.launcher.SettingsActivity)
+com.aincrad.launcher.service.ScreenLockAccessibilityService: ScreenLockAccessibilityService()
+androidx.core.widget.EdgeEffectCompat$Api21Impl: void onPull(android.widget.EdgeEffect,float,float)
+com.aincrad.launcher.SettingsActivity: void setupListeners$lambda$1(com.aincrad.launcher.SettingsActivity,android.view.View)
+androidx.recyclerview.widget.RecyclerView: void setDebugAssertionsEnabled(boolean)
+com.aincrad.launcher.ui.SwipeStackFrameLayout: SwipeStackFrameLayout(android.content.Context,android.util.AttributeSet)
+androidx.core.view.WindowInsetsCompat$Impl: androidx.core.graphics.Insets getTappableElementInsets()
+com.aincrad.launcher.MainActivity: void setupInteractions$lambda$12(com.aincrad.launcher.MainActivity,android.view.View)
+kotlinx.coroutines.scheduling.CoroutineScheduler$WorkerState: kotlinx.coroutines.scheduling.CoroutineScheduler$WorkerState[] values()
+com.aincrad.launcher.MainActivity: void refreshCurrentList()
+com.aincrad.launcher.SettingsActivity: void updateUsageBreakerStatus()
+com.aincrad.launcher.MainActivity: android.view.View pageViewForType(com.aincrad.launcher.data.PrefsStore$StackWidgetType)
+com.aincrad.launcher.SettingsActivity: void setupQuickThemePreview(int,com.aincrad.launcher.data.WallpaperPresets$Preset,com.aincrad.launcher.data.PrefsStore$ThemeMode,com.aincrad.launcher.data.PrefsStore$FontStyle)
+com.aincrad.launcher.MainActivity: void setupInteractions$lambda$27(com.aincrad.launcher.MainActivity,android.view.View)
+com.aincrad.launcher.data.PrefsStore$DoubleTapAction: com.aincrad.launcher.data.PrefsStore$DoubleTapAction[] values()
+com.aincrad.launcher.SettingsActivity: void access$updateWallpaperChips(com.aincrad.launcher.SettingsActivity)
+com.aincrad.launcher.MainActivity: void setupInteractions$lambda$19(com.aincrad.launcher.MainActivity,android.view.View)
+com.aincrad.launcher.MainActivity: void setupInteractions()
+com.aincrad.launcher.SettingsActivity: void showThemeDialog()
+androidx.recyclerview.widget.LinearLayoutManager: LinearLayoutManager(android.content.Context,android.util.AttributeSet,int,int)
+com.aincrad.launcher.SettingsActivity: void updateMediaHudStatus()
+com.aincrad.launcher.MainActivity: kotlin.Unit notifListener$lambda$1(com.aincrad.launcher.MainActivity)
+androidx.core.app.RemoteActionCompatParcelizer: void write(androidx.core.app.RemoteActionCompat,androidx.versionedparcelable.VersionedParcel)
+com.aincrad.launcher.SettingsActivity: void setupListeners$lambda$12(com.aincrad.launcher.SettingsActivity,android.view.View)
+androidx.recyclerview.widget.RecyclerView: void setPreserveFocusAfterLayout(boolean)
+androidx.core.view.ViewCompat$Api29Impl: android.view.View$AccessibilityDelegate getAccessibilityDelegate(android.view.View)
+androidx.recyclerview.widget.RecyclerView: void setItemAnimator(androidx.recyclerview.widget.RecyclerView$ItemAnimator)
+kotlinx.coroutines.android.AndroidDispatcherFactory: AndroidDispatcherFactory()
+com.aincrad.launcher.MainActivity: void syncIconPackIfNeeded$default(com.aincrad.launcher.MainActivity,boolean,int,java.lang.Object)
+com.aincrad.launcher.SettingsActivity: void setupListeners$lambda$19(com.aincrad.launcher.SettingsActivity,android.view.View)
+androidx.profileinstaller.ProfileInstallReceiver: ProfileInstallReceiver()
+android.support.v4.graphics.drawable.IconCompatParcelizer: androidx.core.graphics.drawable.IconCompat read(androidx.versionedparcelable.VersionedParcel)
+com.aincrad.launcher.MainActivity: void access$refreshCurrentList(com.aincrad.launcher.MainActivity)
+com.aincrad.launcher.SettingsActivity: void setupListeners$lambda$11(com.aincrad.launcher.SettingsActivity,android.view.View)
+androidx.core.view.WindowInsetsCompat$Impl30: WindowInsetsCompat$Impl30(androidx.core.view.WindowInsetsCompat,androidx.core.view.WindowInsetsCompat$Impl30)
+com.aincrad.launcher.MainActivity: void updateStackDots(int,int)
+com.aincrad.launcher.MainActivity: void applyVisualPreferences()
+androidx.core.view.ViewCompat$Api29Impl: void saveAttributeDataForStyleable(android.view.View,android.content.Context,int[],android.util.AttributeSet,android.content.res.TypedArray,int,int)
+com.aincrad.launcher.MainActivity: void setupInteractions$lambda$17(com.aincrad.launcher.MainActivity,android.view.View)
+com.aincrad.launcher.MainActivity: void setupInteractions$lambda$20(com.aincrad.launcher.MainActivity,android.view.View)
+com.aincrad.launcher.MainActivity: void showAppPopup$lambda$45(com.aincrad.launcher.MainActivity,com.aincrad.launcher.model.AppEntry,android.view.View)
+com.aincrad.launcher.MainActivity: void showLockAccessibilityModal$lambda$37(com.aincrad.launcher.MainActivity,android.content.DialogInterface,int)
+com.aincrad.launcher.SettingsActivity: void applyQuickTheme(com.aincrad.launcher.data.WallpaperPresets$Preset,com.aincrad.launcher.data.PrefsStore$ThemeMode,com.aincrad.launcher.data.PrefsStore$FontStyle,com.aincrad.launcher.data.PrefsStore$IconStyle,int)
+com.aincrad.launcher.MainActivity: android.graphics.Bitmap access$getGalleryWallpaperBitmap$p(com.aincrad.launcher.MainActivity)
+android.support.v4.app.RemoteActionCompatParcelizer: void write(androidx.core.app.RemoteActionCompat,androidx.versionedparcelable.VersionedParcel)
+androidx.core.view.WindowInsetsCompat$Impl: int hashCode()
+com.aincrad.launcher.MainActivity: com.aincrad.launcher.data.FavoritesStore access$getFavoritesStore$p(com.aincrad.launcher.MainActivity)
+com.aincrad.launcher.ui.SwipeStackFrameLayout: SwipeStackFrameLayout(android.content.Context)
+com.aincrad.launcher.SettingsActivity: void showIconPackDialog()
+androidx.core.view.WindowInsetsCompat$Impl29: void setStableInsets(androidx.core.graphics.Insets)
+com.aincrad.launcher.MainActivity: void jumpToStackPage(int)
+com.aincrad.launcher.MainActivity: void rebuildDrawerStructures()
+com.aincrad.launcher.data.WallpaperPresets$Preset: com.aincrad.launcher.data.WallpaperPresets$Preset valueOf(java.lang.String)
+com.aincrad.launcher.SettingsActivity: java.util.List access$getInstalledPacks$p(com.aincrad.launcher.SettingsActivity)
+com.aincrad.launcher.MainActivity: void setupInteractions$lambda$13(com.aincrad.launcher.MainActivity,android.view.View)
+com.aincrad.launcher.SettingsActivity: void setupListeners$lambda$2(com.aincrad.launcher.SettingsActivity,android.view.View)
+androidx.core.view.WindowInsetsCompat$BuilderImpl29: void setSystemWindowInsets(androidx.core.graphics.Insets)
+kotlinx.coroutines.CoroutineStart: kotlinx.coroutines.CoroutineStart[] values()
+com.aincrad.launcher.SettingsActivity: void setupListeners$lambda$8(com.aincrad.launcher.SettingsActivity,android.view.View)
+com.aincrad.launcher.MainActivity: void setupInteractions$lambda$18(com.aincrad.launcher.MainActivity,android.view.View)
+com.aincrad.launcher.SettingsActivity: void access$updateIconPackLabel(com.aincrad.launcher.SettingsActivity)
+androidx.recyclerview.widget.GridLayoutManager: GridLayoutManager(android.content.Context,android.util.AttributeSet,int,int)
+androidx.recyclerview.widget.RecyclerView: androidx.recyclerview.widget.RecyclerView$EdgeEffectFactory getEdgeEffectFactory()
+androidx.core.view.WindowInsetsCompat$Impl: androidx.core.view.WindowInsetsCompat consumeDisplayCutout()
+androidx.core.view.WindowInsetsCompat$BuilderImpl: void setSystemGestureInsets(androidx.core.graphics.Insets)
+com.aincrad.launcher.MainActivity: void handleDoubleTapLockScreen()
+com.aincrad.launcher.SettingsActivity: void setupListeners$lambda$22(com.aincrad.launcher.SettingsActivity,android.view.View)
+androidx.profileinstaller.ProfileInstallerInitializer$Handler28Impl: android.os.Handler createAsync(android.os.Looper)
+com.aincrad.launcher.SettingsActivity: void updateInlineNotifToggle()
+androidx.core.view.WindowInsetsCompat$Impl: androidx.core.graphics.Insets getSystemGestureInsets()
+com.aincrad.launcher.MainActivity: void showQuickNoteDialog()
+com.aincrad.launcher.SettingsActivity: void setupListeners$lambda$28(com.aincrad.launcher.SettingsActivity,android.view.View)

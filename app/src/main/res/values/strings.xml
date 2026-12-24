@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="accessibility_lock_desc">Permite bloquear a tela com dois toques na área vazia da tela inicial. Não lê nem coleta dados da tela.</string>
+</resources>

@@ -1,0 +1,138 @@
+[
+    {
+        "merged": "com.aincrad.launcher.app-release-14:/drawable_ic_settings_usage.xml.flat",
+        "source": "com.aincrad.launcher.app-main-15:/drawable/ic_settings_usage.xml"
+    },
+    {
+        "merged": "com.aincrad.launcher.app-release-14:/drawable_ic_settings_palette.xml.flat",
+        "source": "com.aincrad.launcher.app-main-15:/drawable/ic_settings_palette.xml"
+    },
+    {
+        "merged": "com.aincrad.launcher.app-release-14:/layout_activity_settings.xml.flat",
+        "source": "com.aincrad.launcher.app-main-15:/layout/activity_settings.xml"
+    },
+    {
+        "merged": "C:\\Users\\HOME\\.gradle\\daemon\\9.6.0\\com.aincrad.launcher.app-release-14:\\drawable_bg_notif_badge.xml.flat",
+        "source": "C:\\Users\\HOME\\.gradle\\daemon\\9.6.0\\com.aincrad.launcher.app-main-15:\\drawable\\bg_notif_badge.xml"
+    },
+    {
+        "merged": "com.aincrad.launcher.app-release-14:/drawable_ic_settings_wallpaper.xml.flat",
+        "source": "com.aincrad.launcher.app-main-15:/drawable/ic_settings_wallpaper.xml"
+    },
+    {
+        "merged": "C:\\Users\\HOME\\.gradle\\daemon\\9.6.0\\com.aincrad.launcher.app-release-14:\\drawable_ic_pause.xml.flat",
+        "source": "C:\\Users\\HOME\\.gradle\\daemon\\9.6.0\\com.aincrad.launcher.app-main-15:\\drawable\\ic_pause.xml"
+    },
+    {
+        "merged": "com.aincrad.launcher.app-release-14:/drawable_ic_settings_hidden.xml.flat",
+        "source": "com.aincrad.launcher.app-main-15:/drawable/ic_settings_hidden.xml"
+    },
+    {
+        "merged": "C:\\Users\\HOME\\.gradle\\daemon\\9.6.0\\com.aincrad.launcher.app-release-14:\\drawable_bg_popup_card.xml.flat",
+        "source": "C:\\Users\\HOME\\.gradle\\daemon\\9.6.0\\com.aincrad.launcher.app-main-15:\\drawable\\bg_popup_card.xml"
+    },
+    {
+        "merged": "C:\\Users\\HOME\\.gradle\\daemon\\9.6.0\\com.aincrad.launcher.app-release-14:\\drawable_bg_dot_circle.xml.flat",
+        "source": "C:\\Users\\HOME\\.gradle\\daemon\\9.6.0\\com.aincrad.launcher.app-main-15:\\drawable\\bg_dot_circle.xml"
+    },
+    {
+        "merged": "C:\\Users\\HOME\\.gradle\\daemon\\9.6.0\\com.aincrad.launcher.app-release-14:\\drawable_ic_skip_next.xml.flat",
+        "source": "C:\\Users\\HOME\\.gradle\\daemon\\9.6.0\\com.aincrad.launcher.app-main-15:\\drawable\\ic_skip_next.xml"
+    },
+    {
+        "merged": "com.aincrad.launcher.app-release-14:/drawable_ic_settings_speed.xml.flat",
+        "source": "com.aincrad.launcher.app-main-15:/drawable/ic_settings_speed.xml"
+    },
+    {
+        "merged": "C:\\Users\\HOME\\.gradle\\daemon\\9.6.0\\com.aincrad.launcher.app-release-14:\\xml_accessibility_lock_config.xml.flat",
+        "source": "C:\\Users\\HOME\\.gradle\\daemon\\9.6.0\\com.aincrad.launcher.app-main-15:\\xml\\accessibility_lock_config.xml"
+    },
+    {
+        "merged": "C:\\Users\\HOME\\.gradle\\daemon\\9.6.0\\com.aincrad.launcher.app-release-14:\\drawable_ic_play.xml.flat",
+        "source": "C:\\Users\\HOME\\.gradle\\daemon\\9.6.0\\com.aincrad.launcher.app-main-15:\\drawable\\ic_play.xml"
+    },
+    {
+        "merged": "com.aincrad.launcher.app-release-14:/drawable_ic_settings_home.xml.flat",
+        "source": "com.aincrad.launcher.app-main-15:/drawable/ic_settings_home.xml"
+    },
+    {
+        "merged": "C:\\Users\\HOME\\.gradle\\daemon\\9.6.0\\com.aincrad.launcher.app-release-14:\\drawable_ic_music_note.xml.flat",
+        "source": "C:\\Users\\HOME\\.gradle\\daemon\\9.6.0\\com.aincrad.launcher.app-main-15:\\drawable\\ic_music_note.xml"
+    },
+    {
+        "merged": "C:\\Users\\HOME\\.gradle\\daemon\\9.6.0\\com.aincrad.launcher.app-release-14:\\drawable_bg_chip_selected.xml.flat",
+        "source": "C:\\Users\\HOME\\.gradle\\daemon\\9.6.0\\com.aincrad.launcher.app-main-15:\\drawable\\bg_chip_selected.xml"
+    },
+    {
+        "merged": "com.aincrad.launcher.app-release-14:/drawable_ic_settings_icons.xml.flat",
+        "source": "com.aincrad.launcher.app-main-15:/drawable/ic_settings_icons.xml"
+    },
+    {
+        "merged": "C:\\Users\\HOME\\.gradle\\daemon\\9.6.0\\com.aincrad.launcher.app-release-14:\\drawable_ic_launcher.xml.flat",
+        "source": "C:\\Users\\HOME\\.gradle\\daemon\\9.6.0\\com.aincrad.launcher.app-main-15:\\drawable\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\HOME\\.gradle\\daemon\\9.6.0\\com.aincrad.launcher.app-release-14:\\drawable_bg_search_bar.xml.flat",
+        "source": "C:\\Users\\HOME\\.gradle\\daemon\\9.6.0\\com.aincrad.launcher.app-main-15:\\drawable\\bg_search_bar.xml"
+    },
+    {
+        "merged": "C:\\Users\\HOME\\.gradle\\daemon\\9.6.0\\com.aincrad.launcher.app-release-14:\\drawable_ic_settings.xml.flat",
+        "source": "C:\\Users\\HOME\\.gradle\\daemon\\9.6.0\\com.aincrad.launcher.app-main-15:\\drawable\\ic_settings.xml"
+    },
+    {
+        "merged": "com.aincrad.launcher.app-release-14:/drawable_ic_settings_notif.xml.flat",
+        "source": "com.aincrad.launcher.app-main-15:/drawable/ic_settings_notif.xml"
+    },
+    {
+        "merged": "C:\\Users\\HOME\\.gradle\\daemon\\9.6.0\\com.aincrad.launcher.app-release-14:\\drawable_bg_chip_unselected.xml.flat",
+        "source": "C:\\Users\\HOME\\.gradle\\daemon\\9.6.0\\com.aincrad.launcher.app-main-15:\\drawable\\bg_chip_unselected.xml"
+    },
+    {
+        "merged": "C:\\Users\\HOME\\.gradle\\daemon\\9.6.0\\com.aincrad.launcher.app-release-14:\\layout_activity_settings.xml.flat",
+        "source": "C:\\Users\\HOME\\.gradle\\daemon\\9.6.0\\com.aincrad.launcher.app-main-15:\\layout\\activity_settings.xml"
+    },
+    {
+        "merged": "C:\\Users\\HOME\\.gradle\\daemon\\9.6.0\\com.aincrad.launcher.app-release-14:\\drawable_ic_search.xml.flat",
+        "source": "C:\\Users\\HOME\\.gradle\\daemon\\9.6.0\\com.aincrad.launcher.app-main-15:\\drawable\\ic_search.xml"
+    },
+    {
+        "merged": "com.aincrad.launcher.app-release-14:/drawable_ic_settings_gesture.xml.flat",
+        "source": "com.aincrad.launcher.app-main-15:/drawable/ic_settings_gesture.xml"
+    },
+    {
+        "merged": "C:\\Users\\HOME\\.gradle\\daemon\\9.6.0\\com.aincrad.launcher.app-release-14:\\drawable_ic_back.xml.flat",
+        "source": "C:\\Users\\HOME\\.gradle\\daemon\\9.6.0\\com.aincrad.launcher.app-main-15:\\drawable\\ic_back.xml"
+    },
+    {
+        "merged": "C:\\Users\\HOME\\.gradle\\daemon\\9.6.0\\com.aincrad.launcher.app-release-14:\\drawable_ic_folder.xml.flat",
+        "source": "C:\\Users\\HOME\\.gradle\\daemon\\9.6.0\\com.aincrad.launcher.app-main-15:\\drawable\\ic_folder.xml"
+    },
+    {
+        "merged": "com.aincrad.launcher.app-release-14:/drawable_ic_settings_clock.xml.flat",
+        "source": "com.aincrad.launcher.app-main-15:/drawable/ic_settings_clock.xml"
+    },
+    {
+        "merged": "C:\\Users\\HOME\\.gradle\\daemon\\9.6.0\\com.aincrad.launcher.app-release-14:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\HOME\\.gradle\\daemon\\9.6.0\\com.aincrad.launcher.app-main-15:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "com.aincrad.launcher.app-release-14:/drawable_ic_settings_widgets.xml.flat",
+        "source": "com.aincrad.launcher.app-main-15:/drawable/ic_settings_widgets.xml"
+    },
+    {
+        "merged": "C:\\Users\\HOME\\.gradle\\daemon\\9.6.0\\com.aincrad.launcher.app-release-14:\\drawable_bg_settings_card.xml.flat",
+        "source": "C:\\Users\\HOME\\.gradle\\daemon\\9.6.0\\com.aincrad.launcher.app-main-15:\\drawable\\bg_settings_card.xml"
+    },
+    {
+        "merged": "C:\\Users\\HOME\\.gradle\\daemon\\9.6.0\\com.aincrad.launcher.app-release-14:\\layout_item_app.xml.flat",
+        "source": "C:\\Users\\HOME\\.gradle\\daemon\\9.6.0\\com.aincrad.launcher.app-main-15:\\layout\\item_app.xml"
+    },
+    {
+        "merged": "C:\\Users\\HOME\\.gradle\\daemon\\9.6.0\\com.aincrad.launcher.app-release-14:\\drawable_bg_scrim.xml.flat",
+        "source": "C:\\Users\\HOME\\.gradle\\daemon\\9.6.0\\com.aincrad.launcher.app-main-15:\\drawable\\bg_scrim.xml"
+    },
+    {
+        "merged": "C:\\Users\\HOME\\.gradle\\daemon\\9.6.0\\com.aincrad.launcher.app-release-14:\\layout_activity_whats_new.xml.flat",
+        "source": "C:\\Users\\HOME\\.gradle\\daemon\\9.6.0\\com.aincrad.launcher.app-main-15:\\layout\\activity_whats_new.xml"
+    }
+]
