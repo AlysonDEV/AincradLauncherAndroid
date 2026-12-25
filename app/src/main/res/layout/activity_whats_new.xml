@@ -20,7 +20,7 @@
         android:paddingTop="4dp"
         android:paddingEnd="10dp"
         android:paddingBottom="4dp"
-        android:text="NOVIDADES • v3.00"
+        android:text="NOVIDADES • v3.08"
         android:textColor="@color/accent_primary"
         android:textSize="11sp"
         android:textStyle="bold" />
@@ -30,7 +30,7 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginTop="12dp"
-        android:text="Aincrad Launcher 3.0"
+        android:text="Aincrad Launcher v3.08"
         android:textColor="@color/on_surface_primary"
         android:textSize="26sp"
         android:textStyle="bold" />
@@ -40,7 +40,7 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_marginTop="4dp"
-        android:text="Mais expressão visual, organização rápida e foco em 90 Hz."
+        android:text="Mais estabilidade em retrato, acesso direto ao player e configurações organizadas."
         android:textColor="@color/on_surface_secondary"
         android:textSize="13sp" />
 
@@ -70,7 +70,7 @@
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="12 Estilos de Relógio"
+                    android:text="Bloqueio em Retrato Estável"
                     android:textColor="@color/accent_primary"
                     android:textSize="15sp"
                     android:textStyle="bold" />
@@ -79,7 +79,7 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="4dp"
-                    android:text="Minimal HUD, Condensed Tall, Editorial Day, Analógico, Dot Matrix, Split Flap, Binário e muito mais."
+                    android:text="Orientação travada em retrato na Home, Configurações e Novidades, evitando distorções ao voltar de jogos ou vídeos em paisagem."
                     android:textColor="@color/on_surface_secondary"
                     android:textSize="13sp" />
             </LinearLayout>
@@ -97,7 +97,7 @@
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="Monochrome Dunes &amp; Temas 1-Toque"
+                    android:text="Novidades a Cada Atualização"
                     android:textColor="@color/accent_primary"
                     android:textSize="15sp"
                     android:textStyle="bold" />
@@ -106,7 +106,7 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="4dp"
-                    android:text="Novo papel de parede procedural P&amp;B e galeria instantânea que aplica wallpaper, cores, fonte e ícones juntos."
+                    android:text="Exibição automática desta tela sempre que uma nova versão do Aincrad Launcher for instalada."
                     android:textColor="@color/on_surface_secondary"
                     android:textSize="13sp" />
             </LinearLayout>
@@ -124,7 +124,7 @@
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="Widget Stack no Cabeçalho"
+                    android:text="Atalho no Player HUD"
                     android:textColor="@color/accent_primary"
                     android:textSize="15sp"
                     android:textStyle="bold" />
@@ -133,7 +133,7 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="4dp"
-                    android:text="Deslize horizontalmente abaixo da data para alternar entre Mídia HUD, Resumo do Dia e Notas Rápidas."
+                    android:text="Toque no cartão de mídia do Widget Stack para abrir diretamente o aplicativo de música em reprodução."
                     android:textColor="@color/on_surface_secondary"
                     android:textSize="13sp" />
             </LinearLayout>
@@ -151,7 +151,7 @@
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="Pop-up Folders"
+                    android:text="Configurações em Grupos"
                     android:textColor="@color/accent_primary"
                     android:textSize="15sp"
                     android:textStyle="bold" />
@@ -160,7 +160,7 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="4dp"
-                    android:text="Agrupe apps em pastas limpas nos favoritos com abertura flutuante instantânea."
+                    android:text="Menu de ajustes reorganizado em categorias e sub-painéis claros para navegar mais rápido."
                     android:textColor="@color/on_surface_secondary"
                     android:textSize="13sp" />
             </LinearLayout>
@@ -178,7 +178,7 @@
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="Usage Breaker"
+                    android:text="Fluidez 90 Hz &amp; Leveza"
                     android:textColor="@color/accent_primary"
                     android:textSize="15sp"
                     android:textStyle="bold" />
@@ -187,7 +187,7 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="4dp"
-                    android:text="Lembrete gentil e discreto na Home após uso contínuo dos aplicativos que você escolher."
+                    android:text="Renderização enxuta com zero alocações extras no Canvas, mantendo o launcher rápido e leve no dia a dia."
                     android:textColor="@color/on_surface_secondary"
                     android:textSize="13sp" />
             </LinearLayout>

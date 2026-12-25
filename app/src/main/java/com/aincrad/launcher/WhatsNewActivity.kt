@@ -28,10 +28,12 @@ class WhatsNewActivity : Activity() {
             root.setBackgroundColor(spec.bgPrimary)
         }
         findViewById<TextView>(R.id.tvWhatsNewBadge).apply {
+            text = "NOVIDADES • v${BuildConfig.VERSION_NAME}"
             setTextColor(spec.accent)
             typeface = Typeface.create(tf, Typeface.BOLD)
         }
         findViewById<TextView>(R.id.tvWhatsNewTitle).apply {
+            text = "Aincrad Launcher v${BuildConfig.VERSION_NAME}"
             if (!spec.isLight) setTextColor(spec.textPrimary)
             typeface = Typeface.create(tf, Typeface.BOLD)
         }

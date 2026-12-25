@@ -10,8 +10,12 @@ android {
         applicationId = "com.aincrad.launcher"
         minSdk = 26
         targetSdk = 35
-        versionCode = 14
-        versionName = "3.07"
+        versionCode = 15
+        versionName = "3.08"
+    }
+
+    buildFeatures {
+        buildConfig = true
     }
 
     buildTypes {

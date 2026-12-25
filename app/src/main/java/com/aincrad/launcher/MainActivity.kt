@@ -7,8 +7,10 @@ import android.content.ComponentCallbacks2
 import android.content.Context
 import android.content.Intent
 import android.content.IntentFilter
+import android.content.pm.ActivityInfo
 import android.content.pm.LauncherApps
 import android.content.res.ColorStateList
+import android.content.res.Configuration
 import android.graphics.Bitmap
 import android.graphics.Color
 import android.graphics.Typeface
@@ -238,6 +240,7 @@ class MainActivity : Activity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        requestedOrientation = ActivityInfo.SCREEN_ORIENTATION_PORTRAIT
         WindowCompat.setDecorFitsSystemWindows(window, false)
         prefsStore = PrefsStore(this)
         initialIsSystemWallpaper = prefsStore.wallpaperSource == PrefsStore.WallpaperSource.SYSTEM
@@ -284,8 +287,9 @@ class MainActivity : Activity() {
         repository.registerCallback(packageCallback)
         reloadApps()
 
-        if (prefsStore.lastSeenVersionCode < 7) {
-            prefsStore.lastSeenVersionCode = 7
+        val currentVersion = BuildConfig.VERSION_CODE
+        if (prefsStore.lastSeenVersionCode < currentVersion) {
+            prefsStore.lastSeenVersionCode = currentVersion
             startActivity(Intent(this, WhatsNewActivity::class.java))
         }
     }
@@ -299,6 +303,7 @@ class MainActivity : Activity() {
 
     override fun onResume() {
         super.onResume()
+        requestedOrientation = ActivityInfo.SCREEN_ORIENTATION_PORTRAIT
         val nowSystemWallpaper = prefsStore.wallpaperSource == PrefsStore.WallpaperSource.SYSTEM
         if (nowSystemWallpaper != initialIsSystemWallpaper) {
             recreate()
@@ -319,6 +324,16 @@ class MainActivity : Activity() {
         syncIconPackIfNeeded()
         if (rawAllApps.isNotEmpty()) {
             applyHiddenFilterAndRefresh()
+        }
+    }
+
+    override fun onConfigurationChanged(newConfig: Configuration) {
+        super.onConfigurationChanged(newConfig)
+        if (newConfig.orientation != Configuration.ORIENTATION_PORTRAIT) {
+            requestedOrientation = ActivityInfo.SCREEN_ORIENTATION_PORTRAIT
+            if (::rootContainer.isInitialized) {
+                ViewCompat.requestApplyInsets(rootContainer)
+            }
         }
     }
 
